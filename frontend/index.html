@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner Pro | AI Travel Itinerary</title>
+    <meta name="description" content="AI-powered travel itinerary planner with rich descriptions and insider tips">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <!-- ── CONFIG PANEL ───────────────────────────────────── -->
+    <section id="config-panel" class="panel">
+        <div class="panel-inner">
+            <div class="logo-header">
+                <div class="logo-icon">✈</div>
+                <h1>Travel Planner Pro</h1>
+                <p class="subtitle">Next-Generation AI Intelligence</p>
+            </div>
+
+            <form id="trip-form" autocomplete="off">
+                <div class="form-group">
+                    <label for="city">Destination City</label>
+                    <input type="text" id="city" placeholder="e.g. Jaipur, Mumbai, Delhi" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="days">Days</label>
+                        <input type="number" id="days" value="3" min="1" max="7">
+                    </div>
+                    <div class="form-group">
+                        <label for="travelers">Travelers</label>
+                        <input type="number" id="travelers" value="2" min="1" max="10">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="traveler-type">Traveler Type</label>
+                        <select id="traveler-type">
+                            <option value="solo">Solo</option>
+                            <option value="couple" selected>Couple</option>
+                            <option value="family">Family</option>
+                            <option value="backpacker">Backpacker</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pace">Pace</label>
+                        <select id="pace">
+                            <option value="relaxed">Relaxed</option>
+                            <option value="moderate" selected>Moderate</option>
+                            <option value="energetic">Energetic</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="interests">Interests <span class="optional">(comma separated)</span></label>
+                    <input type="text" id="interests" placeholder="heritage, food, shopping, adventure">
+                </div>
+
+                <button type="submit" id="generate-btn" class="primary-btn">
+                    <span class="btn-icon">⚡</span>
+                    <span class="btn-text">Generate Itinerary</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ── LOADING OVERLAY ────────────────────────────────── -->
+    <div id="loading-overlay" class="hidden">
+        <div class="loading-content">
+            <div class="loading-ring">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="42" class="ring-bg" />
+                    <circle cx="50" cy="50" r="42" class="ring-progress" />
+                </svg>
+            </div>
+            <p id="loading-text">Building your itinerary...</p>
+            <p class="loading-sub">Planning routes, scoring POIs, generating descriptions</p>
+        </div>
+    </div>
+
+    <!-- ── RESULTS PANEL ──────────────────────────────────── -->
+    <section id="results-panel" class="panel hidden">
+        <div class="results-inner">
+            <!-- Header -->
+            <div class="results-header">
+                <div class="header-left">
+                    <button id="back-btn" class="icon-btn" title="New trip">←</button>
+                    <div>
+                        <h2 id="trip-title">Your Itinerary</h2>
+                        <div id="trip-meta" class="meta-row"></div>
+                    </div>
+                </div>
+                <button id="regenerate-btn" class="action-btn" title="Regenerate">
+                    <span>↻</span> Regenerate
+                </button>
+            </div>
+
+            <!-- Day Tabs -->
+            <div id="day-tabs" class="day-tabs"></div>
+
+            <!-- Day Content (one day at a time) -->
+            <div id="day-content" class="day-content"></div>
+
+            <!-- Day Navigation -->
+            <div id="day-nav" class="day-nav">
+                <button id="prev-day" class="nav-btn">← Previous day</button>
+                <span id="day-counter" class="day-counter">1 / 3</span>
+                <button id="next-day" class="nav-btn">Next day →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── ERROR ──────────────────────────────────────────── -->
+    <div id="error-panel" class="error-panel hidden">
+        <div class="error-content">
+            <span class="error-icon">⚠</span>
+            <p id="error-message"></p>
+            <button id="error-dismiss" class="text-btn">Dismiss</button>
+        </div>
+    </div>
+
+    <!-- ── STATUS BAR ─────────────────────────────────────── -->
+    <div id="status-bar" class="status-bar">
+        <span class="status-dot"></span>
+        <span id="status-text">Checking backend...</span>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

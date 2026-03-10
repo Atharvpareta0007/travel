@@ -1,0 +1,203 @@
+{
+  "destination": "Varanasi",
+  "title": "Your 2-Day Trip to Varanasi",
+  "tagline": "A curated solo itinerary for Varanasi",
+  "overview": "Experience the best of Varanasi with this carefully crafted 2-day itinerary designed for solo travelers. Covering heritage & spirituality, this trip balances must-see landmarks with hidden gems.",
+  "traveler_type": "solo",
+  "bestFor": [
+    "Solo",
+    "AI Enhanced",
+    "Fresh"
+  ],
+  "summary": {
+    "trip_theme": "Heritage & Spirituality in Varanasi",
+    "traveler_type": "solo",
+    "total_days": 2,
+    "interests": [
+      "heritage",
+      "spirituality"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "title": "Day 1: Local Experiences",
+      "theme": "Local Experiences \u2014 Varanasi",
+      "activities": [
+        {
+          "time": "09:00",
+          "end_time": "10:30",
+          "name": "Cafe Exploration",
+          "place_name": "Cafe Exploration",
+          "location": "Cafe Exploration",
+          "description": "Discover a charming local cafe and enjoy the atmosphere.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "10:45",
+          "end_time": "12:15",
+          "name": "Evening Stroll",
+          "place_name": "Evening Stroll",
+          "location": "Evening Stroll",
+          "description": "Take a leisurely evening stroll through the city center.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "12:30",
+          "end_time": "14:00",
+          "name": "Photo Walk",
+          "place_name": "Photo Walk",
+          "location": "Photo Walk",
+          "description": "Capture the city's most photogenic spots on a dedicated walk.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "14:15",
+          "end_time": "15:45",
+          "name": "Local Market Visit",
+          "place_name": "Local Market Visit",
+          "location": "Local Market Visit",
+          "description": "Browse through local shops and markets for unique finds.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "16:00",
+          "end_time": "17:30",
+          "name": "Neighborhood Discovery",
+          "place_name": "Neighborhood Discovery",
+          "location": "Neighborhood Discovery",
+          "description": "Wander through a lively neighborhood and soak in the local vibe.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Day 2: Local Experiences",
+      "theme": "Local Experiences \u2014 Varanasi",
+      "activities": [
+        {
+          "time": "09:00",
+          "end_time": "10:30",
+          "name": "Cafe Exploration (Day 2)",
+          "place_name": "Cafe Exploration (Day 2)",
+          "location": "Cafe Exploration (Day 2)",
+          "description": "Discover a charming local cafe and enjoy the atmosphere.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "10:45",
+          "end_time": "12:15",
+          "name": "Evening Stroll (Day 2)",
+          "place_name": "Evening Stroll (Day 2)",
+          "location": "Evening Stroll (Day 2)",
+          "description": "Take a leisurely evening stroll through the city center.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "12:30",
+          "end_time": "14:00",
+          "name": "Photo Walk (Day 2)",
+          "place_name": "Photo Walk (Day 2)",
+          "location": "Photo Walk (Day 2)",
+          "description": "Capture the city's most photogenic spots on a dedicated walk.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "14:15",
+          "end_time": "15:45",
+          "name": "Local Market Visit (Day 2)",
+          "place_name": "Local Market Visit (Day 2)",
+          "location": "Local Market Visit (Day 2)",
+          "description": "Browse through local shops and markets for unique finds.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        },
+        {
+          "time": "16:00",
+          "end_time": "17:30",
+          "name": "Neighborhood Discovery (Day 2)",
+          "place_name": "Neighborhood Discovery (Day 2)",
+          "location": "Neighborhood Discovery (Day 2)",
+          "description": "Wander through a lively neighborhood and soak in the local vibe.",
+          "category": "entertainment",
+          "lat": 0,
+          "lon": 0,
+          "duration": "1.5 hours",
+          "is_meal": false,
+          "tip": "Enjoy your time exploring Varanasi!",
+          "is_experience": true
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "icon": "\ud83d\udca1",
+      "tip": "Carry water and comfortable shoes for exploring Varanasi."
+    },
+    {
+      "icon": "\ud83c\udf24\ufe0f",
+      "tip": "Check weather before outdoor activities."
+    },
+    {
+      "icon": "\ud83d\udcf1",
+      "tip": "Download offline maps for navigation in areas with weak signal."
+    }
+  ],
+  "_note": "Fallback itinerary - no POIs found from OSM",
+  "version": "v14.1-fallback"
+}

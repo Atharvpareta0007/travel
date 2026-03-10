@@ -1,0 +1,10 @@
+{
+  "city": "Bangkok",
+  "fetched_at": "2026-03-06T10:11:37.734410",
+  "pois": [],
+  "metadata": {
+    "count": 0,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

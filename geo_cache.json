@@ -1,0 +1,36 @@
+{
+  "nominatim_d6c14539511da5ad2e33b47c4bc82028": {
+    "data": {
+      "place_id": 224998835,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 287687798,
+      "lat": "25.3356491",
+      "lon": "83.0076292",
+      "class": "place",
+      "type": "city",
+      "place_rank": 16,
+      "importance": 0.6205184179981118,
+      "addresstype": "city",
+      "name": "Varanasi",
+      "display_name": "Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+      "address": {
+        "city": "Varanasi",
+        "county": "Sadar",
+        "state_district": "Varanasi",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "221001",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "25.1756491",
+        "25.4956491",
+        "82.8476292",
+        "83.1676292"
+      ]
+    },
+    "timestamp": 1773044184.9198122
+  }
+}

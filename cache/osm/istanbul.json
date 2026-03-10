@@ -1,0 +1,10 @@
+{
+  "city": "Istanbul",
+  "fetched_at": "2026-03-06T10:11:25.366873",
+  "pois": [],
+  "metadata": {
+    "count": 0,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

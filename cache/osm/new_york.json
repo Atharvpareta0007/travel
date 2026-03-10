@@ -1,0 +1,10 @@
+{
+  "city": "New York",
+  "fetched_at": "2026-03-06T10:24:42.829016",
+  "pois": [],
+  "metadata": {
+    "count": 0,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

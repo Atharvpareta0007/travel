@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Eiffel Tower",
+    "travel_priority": null,
+    "v8_final_score": null
+  },
+  {
+    "name": "Louvre Museum",
+    "travel_priority": null,
+    "v8_final_score": null
+  },
+  {
+    "name": "Montmartre",
+    "travel_priority": null,
+    "v8_final_score": null
+  },
+  {
+    "name": "Seine River Walk",
+    "travel_priority": null,
+    "v8_final_score": null
+  },
+  {
+    "name": "Notre Dame",
+    "travel_priority": "ICON",
+    "v8_final_score": 177.73
+  },
+  {
+    "name": "Mus\u00e9e du Vin",
+    "travel_priority": "MAJOR_ATTRACTION",
+    "v8_final_score": 123.14
+  },
+  {
+    "name": "Conciergerie",
+    "travel_priority": "MAJOR_ATTRACTION",
+    "v8_final_score": 123.14
+  },
+  {
+    "name": "Mus\u00e9e Gr\u00e9vin",
+    "travel_priority": "MAJOR_ATTRACTION",
+    "v8_final_score": 123.14
+  }
+]

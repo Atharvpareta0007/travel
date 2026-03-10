@@ -1,0 +1,10 @@
+{
+  "city": "Delhi",
+  "fetched_at": "2026-03-06T10:11:49.969374",
+  "pois": [],
+  "metadata": {
+    "count": 0,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

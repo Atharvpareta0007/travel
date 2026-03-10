@@ -1,0 +1,491 @@
+"""
+Tourism Scheduler — Deterministic geo-aware itinerary builder with validation.
+
+Features:
+  - Anchor enforcement: top N attractions guaranteed in itinerary
+  - Category diversity: each day has cultural + shopping/nightlife + experience
+  - Restaurant proximity: lunch/dinner within 3km of cluster centroid
+  - Haversine routing with nearest-neighbor optimization
+  - Strict validation: no banks, no dupes, >=5 activities per day
+
+Timeline:
+  08:00–21:00 | POI = 90 min | Travel = 30 min | Meal = 60 min
+"""
+
+import math
+import logging
+from typing import List, Dict, Any, Optional, Set, Tuple
+from collections import Counter
+from sklearn.cluster import KMeans
+import numpy as np
+
+logger = logging.getLogger(__name__)
+
+# ── Constants ─────────────────────────────────────────────────
+DAY_START_MIN = 8 * 60      # 08:00
+DAY_END_MIN = 21 * 60       # 21:00
+POI_DURATION = 90
+TRAVEL_BUFFER = 30
+MEAL_DURATION = 60
+LUNCH_WINDOW = (12 * 60, 14 * 60)   # 12:00–14:00
+DINNER_WINDOW = (18 * 60 + 30, 20 * 60)  # 18:30–20:00
+MIN_ACTIVITIES_PER_DAY = 5
+
+# Category groups for diversity enforcement
+CULTURAL_CATS = {"monument", "fort", "palace", "heritage", "museum", "memorial",
+                 "archaeological_site", "temple", "mosque", "church", "place_of_worship"}
+SHOPPING_CATS = {"market", "bazaar", "shopping_mall"}
+NIGHTLIFE_CATS = {"nightlife"}
+NATURE_CATS = {"park", "garden", "viewpoint", "waterfall", "lake", "beach"}
+EXPERIENCE_CATS = {"zoo", "aquarium", "theme_park", "art_gallery", "gallery", "attraction",
+                   "artwork", "sculpture", "tourism"}
+
+# Reject categories
+BLOCKED_CATS = {"bank", "atm", "finance", "office", "industrial", "warehouse",
+                "company", "school", "college", "university", "hospital", "pharmacy"}
+
+BLOCKED_NAMES = {"atm", "bank", "sbi", "icici", "hdfc", "axis bank", "punjab national",
+                 "post office", "police", "hospital", "petrol", "warehouse", "factory",
+                 "export", "pvt ltd", "pvt. ltd", "limited", "school", "college"}
+
+
+def _haversine(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    R = 6371
+    dlat = math.radians(lat2 - lat1)
+    dlon = math.radians(lon2 - lon1)
+    a = (math.sin(dlat / 2) ** 2
+         + math.cos(math.radians(lat1)) * math.cos(math.radians(lat2))
+         * math.sin(dlon / 2) ** 2)
+    return R * 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
+
+
+def _time_str(minutes: int) -> str:
+    return f"{minutes // 60:02d}:{minutes % 60:02d}"
+
+
+def _is_blocked(poi: Dict) -> bool:
+    """Check if a POI should be rejected."""
+    cat = (poi.get("category") or "").lower().strip()
+    if cat in BLOCKED_CATS:
+        return True
+    name_lower = (poi.get("name") or "").lower()
+    return any(term in name_lower for term in BLOCKED_NAMES)
+
+
+# ════════════════════════════════════════════════════════════════
+# ANCHOR SELECTION
+# ════════════════════════════════════════════════════════════════
+
+def select_anchors(attractions: List[Dict], num_days: int) -> List[Dict]:
+    """
+    Select top N attractions as anchors.
+    1 day = 1 anchor, 2-3 days = 2 anchors, 4+ days = 3 anchors.
+    """
+    if num_days <= 1:
+        n_anchors = 1
+    elif num_days <= 3:
+        n_anchors = 2
+    else:
+        n_anchors = 3
+        
+    valid = [a for a in attractions if not _is_blocked(a)]
+    # Already sorted by authority_score from discovery pipeline
+    return valid[:n_anchors]
+
+
+# ════════════════════════════════════════════════════════════════
+# GEOGRAPHIC CLUSTERING
+# ════════════════════════════════════════════════════════════════
+
+def cluster_attractions(
+    attractions: List[Dict],
+    anchors: List[Dict],
+    num_days: int,
+) -> List[List[Dict]]:
+    """
+    Cluster attractions into N days using KMeans on coordinates.
+    Anchors are pulled out FIRST, KMeans is run on the rest, and
+    one anchor is injected per cluster.
+    """
+    if num_days <= 0:
+        return []
+    if num_days == 1:
+        return [attractions]
+
+    valid_pois = [p for p in attractions if not _is_blocked(p)]
+    anchor_names = {a.get("name") for a in anchors}
+    
+    # 1. Remove anchors from pool
+    remaining_pois = [p for p in valid_pois if p.get("name") not in anchor_names]
+    
+    clusters = [[] for _ in range(num_days)]
+    
+    # 2. KMeans cluster remaining POIs
+    if remaining_pois:
+        coords = np.array([[p["lat"], p["lon"]] for p in remaining_pois])
+        num_clusters = min(num_days, len(remaining_pois))
+        
+        kmeans = KMeans(n_clusters=num_clusters, n_init=10, random_state=42)
+        labels = kmeans.fit_predict(coords)
+        
+        for idx, poi in enumerate(remaining_pois):
+            cluster_id = labels[idx]
+            clusters[cluster_id].append(poi)
+            
+    # 3. Inject one anchor per cluster manually
+    for i, anchor in enumerate(anchors):
+        if i < num_days:
+            # Safely add the anchor to the i-th cluster
+            clusters[i].insert(0, anchor)
+            
+    # 4. Ensure no empty clusters
+    for i in range(num_days):
+        if not clusters[i]:
+            largest = max(range(num_days), key=lambda j: len(clusters[j]))
+            if len(clusters[largest]) > 2:
+                clusters[i].append(clusters[largest].pop())
+
+    return clusters
+
+
+# ════════════════════════════════════════════════════════════════
+# NEAREST-NEIGHBOR SORT
+# ════════════════════════════════════════════════════════════════
+
+def sort_by_proximity(pois: List[Dict]) -> List[Dict]:
+    """Sort POIs within a day by nearest-neighbor routing."""
+    if len(pois) <= 1:
+        return pois
+
+    remaining = list(pois)
+    # Start with highest authority score
+    remaining.sort(key=lambda p: -(p.get("authority_score", 0) or 0))
+    ordered = [remaining.pop(0)]
+
+    while remaining:
+        last = ordered[-1]
+        best_idx = 0
+        best_dist = float("inf")
+        for i, p in enumerate(remaining):
+            d = _haversine(last["lat"], last["lon"], p["lat"], p["lon"])
+            if d < best_dist:
+                best_dist = d
+                best_idx = i
+        ordered.append(remaining.pop(best_idx))
+    return ordered
+
+
+# ════════════════════════════════════════════════════════════════
+# CLUSTER CENTROID
+# ════════════════════════════════════════════════════════════════
+
+def _centroid(pois: List[Dict]) -> Tuple[float, float]:
+    """Compute geographic centroid of a list of POIs."""
+    if not pois:
+        return 0.0, 0.0
+    lat = sum(p["lat"] for p in pois) / len(pois)
+    lon = sum(p["lon"] for p in pois) / len(pois)
+    return lat, lon
+
+
+# ════════════════════════════════════════════════════════════════
+# DAY BUILDER
+# ════════════════════════════════════════════════════════════════
+
+def build_day(
+    day_number: int,
+    city: str,
+    pois: List[Dict],
+    restaurants: List[Dict],
+    used_poi_names: Set[str],
+    used_restaurant_ids: Set[int],
+) -> Dict[str, Any]:
+    """
+    Build one day's schedule:
+    - Route POIs by proximity
+    - Insert lunch in 12:00–14:00 window
+    - Insert dinner in 18:30–20:00 window
+    - Track used IDs for no-duplicate enforcement
+    """
+    activities: List[Dict] = []
+    current_min = DAY_START_MIN
+    lunch_done = False
+    dinner_done = False
+
+    # Centroid for restaurant proximity
+    c_lat, c_lon = _centroid(pois)
+    day_pois_used: List[Dict] = []
+
+    for poi in pois:
+        name_key = poi.get("name", "").lower().strip()
+        if name_key in used_poi_names:
+            continue
+        if _is_blocked(poi):
+            continue
+
+        # ── Lunch insertion ──
+        if not lunch_done and current_min >= LUNCH_WINDOW[0]:
+            lunch = _pick_restaurant(restaurants, c_lat, c_lon, used_restaurant_ids)
+            if lunch:
+                end = current_min + MEAL_DURATION
+                activities.append({
+                    "time": _time_str(current_min),
+                    "end_time": _time_str(end),
+                    "place_name": lunch["name"],
+                    "type": "restaurant", "category": "food",
+                    "lat": lunch["lat"], "lon": lunch["lon"],
+                    "poi_id": lunch["id"], "is_meal": True,
+                })
+                used_restaurant_ids.add(lunch["id"])
+                current_min = end + TRAVEL_BUFFER
+                lunch_done = True
+
+        if current_min + POI_DURATION > DAY_END_MIN:
+            break
+
+        # ── Add POI ──
+        end = current_min + POI_DURATION
+        activities.append({
+            "time": _time_str(current_min),
+            "end_time": _time_str(end),
+            "place_name": poi["name"],
+            "type": "poi",
+            "category": (poi.get("category") or "attraction").lower(),
+            "lat": poi["lat"], "lon": poi["lon"],
+            "poi_id": None, "is_meal": False,
+            "authority_score": poi.get("authority_score", 0),
+            "wikipedia_score": poi.get("wikipedia_score", 0),
+        })
+        used_poi_names.add(name_key)
+        day_pois_used.append(poi)
+        current_min = end + TRAVEL_BUFFER
+
+        # ── Dinner insertion ──
+        if not dinner_done and current_min >= DINNER_WINDOW[0]:
+            dinner = _pick_restaurant(restaurants, poi["lat"], poi["lon"], used_restaurant_ids)
+            if dinner:
+                end = current_min + MEAL_DURATION
+                activities.append({
+                    "time": _time_str(current_min),
+                    "end_time": _time_str(end),
+                    "place_name": dinner["name"],
+                    "type": "restaurant", "category": "food",
+                    "lat": dinner["lat"], "lon": dinner["lon"],
+                    "poi_id": dinner["id"], "is_meal": True,
+                })
+                used_restaurant_ids.add(dinner["id"])
+                current_min = end + TRAVEL_BUFFER
+                dinner_done = True
+
+    # Ensure dinner at end if not yet inserted
+    if not dinner_done and current_min + MEAL_DURATION <= DAY_END_MIN + 60:
+        last_lat = day_pois_used[-1]["lat"] if day_pois_used else c_lat
+        last_lon = day_pois_used[-1]["lon"] if day_pois_used else c_lon
+        dinner = _pick_restaurant(restaurants, last_lat, last_lon, used_restaurant_ids)
+        if dinner:
+            end = current_min + MEAL_DURATION
+            activities.append({
+                "time": _time_str(current_min),
+                "end_time": _time_str(end),
+                "place_name": dinner["name"],
+                "type": "restaurant", "category": "food",
+                "lat": dinner["lat"], "lon": dinner["lon"],
+                "poi_id": dinner["id"], "is_meal": True,
+            })
+            used_restaurant_ids.add(dinner["id"])
+
+    return {"day": day_number, "city": city, "activities": activities}
+
+
+def _pick_restaurant(
+    restaurants: List[Dict],
+    lat: float, lon: float,
+    used_ids: Set[int],
+    radius_km: float = 2.0,
+) -> Optional[Dict]:
+    """Pick the nearest unused restaurant within radius."""
+    best = None
+    best_dist = float("inf")
+    for r in restaurants:
+        rid = r.get("id")
+        if rid in used_ids:
+            continue
+        r_lat = r.get("lat")
+        r_lon = r.get("lon")
+        if not r_lat or not r_lon:
+            continue
+        dist = _haversine(lat, lon, r_lat, r_lon)
+        if dist <= radius_km and dist < best_dist:
+            best_dist = dist
+            best = r
+    # If nothing within 3km, pick the closest overall
+    if not best:
+        for r in restaurants:
+            if r.get("id") in used_ids:
+                continue
+            r_lat = r.get("lat")
+            r_lon = r.get("lon")
+            if not r_lat or not r_lon:
+                continue
+            dist = _haversine(lat, lon, r_lat, r_lon)
+            if dist < best_dist:
+                best_dist = dist
+                best = r
+    return best
+
+
+# ════════════════════════════════════════════════════════════════
+# VALIDATION
+# ════════════════════════════════════════════════════════════════
+
+def validate_itinerary(schedule: Dict, anchors: List[Dict] = None) -> Tuple[bool, List[str]]:
+    """
+    Validate the generated itinerary:
+    1. No bank/ATM/company names or categories
+    2. No duplicate POIs across entire trip
+    3. No duplicate restaurants on same day
+    4. Each day >= 5 activities
+    5. Anchors are present
+    6. At least 1 wikipedia_score > 0 per day
+    """
+    errors: List[str] = []
+    all_poi_names: Set[str] = set()
+    anchors = anchors or []
+    required_anchor_names = {a.get("name", "").lower() for a in anchors}
+    found_anchor_names: Set[str] = set()
+
+    for day in schedule.get("days", []):
+        acts = day.get("activities", [])
+
+        # Check minimum activities
+        if len(acts) < MIN_ACTIVITIES_PER_DAY:
+            errors.append(f"Day {day['day']}: only {len(acts)} activities (min {MIN_ACTIVITIES_PER_DAY})")
+
+        day_restaurant_ids: Set[int] = set()
+        day_has_wiki_score = False
+
+        for act in acts:
+            name = (act.get("place_name") or "").lower()
+            cat = (act.get("category") or "").lower()
+
+            # Blocked check
+            if cat in BLOCKED_CATS or any(t in name for t in BLOCKED_NAMES):
+                errors.append(f"Day {day['day']}: blocked POI '{act.get('place_name')}'")
+
+            # Duplicate POI check
+            if not act.get("is_meal"):
+                if act.get("wikipedia_score", 0) > 0:
+                    day_has_wiki_score = True
+                    
+                if name in all_poi_names:
+                    errors.append(f"Duplicate POI: '{act.get('place_name')}'")
+                all_poi_names.add(name)
+                
+                if name in required_anchor_names:
+                    found_anchor_names.add(name)
+
+            # Same-day restaurant duplicate
+            if act.get("is_meal") and act.get("poi_id"):
+                if act["poi_id"] in day_restaurant_ids:
+                    errors.append(f"Day {day['day']}: duplicate restaurant ID {act['poi_id']}")
+                day_restaurant_ids.add(act["poi_id"])
+                
+        if not day_has_wiki_score:
+            errors.append(f"Day {day['day']}: missing authoritative POI (wikipedia_score > 0)")
+
+    # Check anchors
+    for anchor_name in required_anchor_names:
+        if anchor_name not in found_anchor_names:
+            errors.append(f"Missing anchor: '{anchor_name}'")
+
+    is_valid = len(errors) == 0
+    if not is_valid:
+        logger.warning(f"Validation failed: {errors}")
+    return is_valid, errors
+
+
+# ════════════════════════════════════════════════════════════════
+# MAIN SCHEDULER
+# ════════════════════════════════════════════════════════════════
+
+def generate_schedule(
+    city: str,
+    attractions: List[Dict],
+    restaurants: List[Dict],
+    num_days: int,
+    interests: List[str] = None,
+    max_attempts: int = 2,
+) -> Dict[str, Any]:
+    """
+    Full scheduling pipeline:
+    1. Select anchors
+    2. Cluster by geography (anchor-seeded)
+    3. Sort each cluster by proximity
+    4. Build day schedules with restaurant injection
+    5. Validate — retry if invalid
+    """
+    if not attractions:
+        return {"error": "NO_ATTRACTIONS", "city": city}
+
+    # Filter out any blocked POIs
+    clean = [a for a in attractions if not _is_blocked(a)]
+    if not clean:
+        return {"error": "ALL_ATTRACTIONS_BLOCKED", "city": city}
+
+    for attempt in range(max_attempts):
+        # 1. Anchor selection
+        anchors = select_anchors(clean, num_days)
+        if not anchors:
+            return {"error": "NO_VALID_ANCHORS", "city": city}
+
+        # 2. Cluster
+        clusters = cluster_attractions(clean, anchors, num_days)
+
+        # 3. Sort each cluster by proximity
+        sorted_clusters = [sort_by_proximity(c) for c in clusters]
+
+        # 4. Build days
+        used_poi_names: Set[str] = set()
+        used_restaurant_ids: Set[int] = set()
+        days: List[Dict] = []
+
+        for i, cluster in enumerate(sorted_clusters):
+            day = build_day(
+                day_number=i + 1,
+                city=city,
+                pois=cluster,
+                restaurants=restaurants,
+                used_poi_names=used_poi_names,
+                used_restaurant_ids=used_restaurant_ids,
+            )
+            days.append(day)
+
+        schedule = {"city": city, "num_days": num_days, "days": days}
+
+        # 5. Validate
+        valid, errors = validate_itinerary(schedule, anchors)
+        if valid:
+            logger.info(f"Schedule valid on attempt {attempt + 1}")
+            return schedule
+        else:
+            logger.warning(f"Schedule attempt {attempt + 1} invalid: {errors}")
+
+    # Return best effort after max attempts
+    return schedule
+
+
+def regenerate_single_day(
+    day_number: int,
+    city: str,
+    attractions: List[Dict],
+    restaurants: List[Dict],
+    exclude_names: Set[str] = None,
+    interests: List[str] = None,
+) -> Dict[str, Any]:
+    """Regenerate a single day for day-wise editing."""
+    exclude = exclude_names or set()
+    available = [a for a in attractions if a.get("name", "").lower() not in exclude and not _is_blocked(a)]
+    sorted_pois = sort_by_proximity(available[:10])
+    used_names = set(exclude)
+    used_rids: Set[int] = set()
+    return build_day(day_number, city, sorted_pois, restaurants, used_names, used_rids)

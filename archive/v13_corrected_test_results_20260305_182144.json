@@ -1,0 +1,4313 @@
+{
+  "test_suite": "V13.0-Stable-Semantic-Corrected-TestSuite",
+  "start_time": "2026-03-05T18:21:26.719545",
+  "test_results": {
+    "llm_itinerary_generation": {
+      "success": true,
+      "duration": 6.5826146602630615,
+      "result": {
+        "total_tests": 5,
+        "successful_tests": 5,
+        "failed_tests": 0,
+        "success_rate": 1.0,
+        "performance": {
+          "avg_generation_time": 1.3156957149505615,
+          "min_generation_time": 0.003796100616455078,
+          "max_generation_time": 1.8971188068389893
+        },
+        "quality": {
+          "avg_llm_quality": 0.8,
+          "avg_semantic_relevance": 0.2
+        },
+        "test_results": [
+          {
+            "destination": "Paris",
+            "days": 2,
+            "traveler_type": "solo",
+            "interests": [
+              "culture",
+              "heritage"
+            ],
+            "success": true,
+            "generation_time": 1.8971188068389893,
+            "performance_ok": true,
+            "validation": {
+              "valid": false,
+              "issues": [
+                "Days count mismatch: expected 2, got 0"
+              ]
+            },
+            "llm_validation": {
+              "valid": true,
+              "issues": [],
+              "quality_score": 0.0
+            },
+            "semantic_validation": {
+              "valid": true,
+              "issues": [],
+              "relevance_score": 0.0
+            },
+            "result": {
+              "destination": "Paris",
+              "version": "v13.0-stable-semantic",
+              "itinerary_id": "56c7383e-ba88-4cb6-8ec8-d5759a806e06",
+              "_backend_ms": 1897.1188068389893,
+              "_attractions_discovered": 10,
+              "performance": {
+                "timestamp": "2026-03-05T18:21:28.616664",
+                "cache_stats": {
+                  "hit_rate": 0.0,
+                  "total_requests": 0,
+                  "hits": 0,
+                  "misses": 0
+                },
+                "stage_stats": {
+                  "semantic_search": {
+                    "count": 1,
+                    "avg_time": 0.3533358573913574,
+                    "min_time": 0.3533358573913574,
+                    "max_time": 0.3533358573913574,
+                    "total_time": 0.3533358573913574
+                  },
+                  "poi_intelligence_processing": {
+                    "count": 1,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  },
+                  "wiki_scoring": {
+                    "count": 1,
+                    "avg_time": 0.003908872604370117,
+                    "min_time": 0.003908872604370117,
+                    "max_time": 0.003908872604370117,
+                    "total_time": 0.003908872604370117
+                  },
+                  "authority_scoring": {
+                    "count": 1,
+                    "avg_time": 0.004548788070678711,
+                    "min_time": 0.004548788070678711,
+                    "max_time": 0.004548788070678711,
+                    "total_time": 0.004548788070678711
+                  },
+                  "landmark_injection": {
+                    "count": 1,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  },
+                  "diversity_guard": {
+                    "count": 1,
+                    "avg_time": 0.003846406936645508,
+                    "min_time": 0.003846406936645508,
+                    "max_time": 0.003846406936645508,
+                    "total_time": 0.003846406936645508
+                  },
+                  "restaurant_selection": {
+                    "count": 1,
+                    "avg_time": 0.0006606578826904297,
+                    "min_time": 0.0006606578826904297,
+                    "max_time": 0.0006606578826904297,
+                    "total_time": 0.0006606578826904297
+                  },
+                  "route_optimization": {
+                    "count": 1,
+                    "avg_time": 1.5288703441619873,
+                    "min_time": 1.5288703441619873,
+                    "max_time": 1.5288703441619873,
+                    "total_time": 1.5288703441619873
+                  },
+                  "experience_injection": {
+                    "count": 1,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  }
+                },
+                "vector_stats": {
+                  "search_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_load_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_build_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "route_stats": {
+                  "optimization_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "poi_count": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "distance": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "request_stats": {
+                  "total_requests": 0,
+                  "success_rate": 0.0,
+                  "avg_total_time": 0.0,
+                  "avg_cache_hit_rate": 0.0
+                }
+              },
+              "validation": {
+                "valid": false,
+                "error": "Invalid days structure",
+                "retry": false
+              }
+            }
+          },
+          {
+            "destination": "Tokyo",
+            "days": 3,
+            "traveler_type": "couple",
+            "interests": [
+              "food",
+              "culture"
+            ],
+            "success": true,
+            "generation_time": 1.6689155101776123,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": []
+            },
+            "llm_validation": {
+              "valid": true,
+              "issues": [],
+              "quality_score": 1.0
+            },
+            "semantic_validation": {
+              "valid": true,
+              "issues": [],
+              "relevance_score": 1.0
+            },
+            "result": {
+              "destination": "Tokyo",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 3,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Tokyo",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Tokyo",
+                      "description": "Discover the local culture and attractions of Tokyo at your own pace.",
+                      "location": "Tokyo",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Tokyo",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Tokyo",
+                      "description": "Discover the local culture and attractions of Tokyo at your own pace.",
+                      "location": "Tokyo",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 3,
+                  "city": "Tokyo",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Tokyo",
+                      "description": "Discover the local culture and attractions of Tokyo at your own pace.",
+                      "location": "Tokyo",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "destination": "New York",
+            "days": 1,
+            "traveler_type": "family",
+            "interests": [
+              "nature",
+              "outdoors"
+            ],
+            "success": true,
+            "generation_time": 1.5053021907806396,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": []
+            },
+            "llm_validation": {
+              "valid": true,
+              "issues": [],
+              "quality_score": 1.0
+            },
+            "semantic_validation": {
+              "valid": false,
+              "issues": [],
+              "relevance_score": 0.0
+            },
+            "result": {
+              "destination": "New York",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 1,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "New York",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore New York",
+                      "description": "Discover the local culture and attractions of New York at your own pace.",
+                      "location": "New York",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in New York.",
+                      "location": "New York",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in New York.",
+                      "location": "New York",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "destination": "London",
+            "days": 4,
+            "traveler_type": "backpacker",
+            "interests": [
+              "art",
+              "museums"
+            ],
+            "success": true,
+            "generation_time": 1.5033459663391113,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": []
+            },
+            "llm_validation": {
+              "valid": true,
+              "issues": [],
+              "quality_score": 1.0
+            },
+            "semantic_validation": {
+              "valid": false,
+              "issues": [],
+              "relevance_score": 0.0
+            },
+            "result": {
+              "destination": "London",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 4,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "London",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore London",
+                      "description": "Discover the local culture and attractions of London at your own pace.",
+                      "location": "London",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "London",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore London",
+                      "description": "Discover the local culture and attractions of London at your own pace.",
+                      "location": "London",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 3,
+                  "city": "London",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore London",
+                      "description": "Discover the local culture and attractions of London at your own pace.",
+                      "location": "London",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 4,
+                  "city": "London",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore London",
+                      "description": "Discover the local culture and attractions of London at your own pace.",
+                      "location": "London",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "destination": "Rome",
+            "days": 2,
+            "traveler_type": "luxury",
+            "interests": [
+              "heritage",
+              "shopping"
+            ],
+            "success": true,
+            "generation_time": 0.003796100616455078,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": []
+            },
+            "llm_validation": {
+              "valid": true,
+              "issues": [],
+              "quality_score": 1.0
+            },
+            "semantic_validation": {
+              "valid": false,
+              "issues": [],
+              "relevance_score": 0.0
+            },
+            "result": {
+              "destination": "Rome",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Rome",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Rome",
+                      "description": "Discover the local culture and attractions of Rome at your own pace.",
+                      "location": "Rome",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Rome",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Rome",
+                      "description": "Discover the local culture and attractions of Rome at your own pace.",
+                      "location": "Rome",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          }
+        ]
+      }
+    },
+    "multi-city_validation": {
+      "success": true,
+      "duration": 7.742501735687256,
+      "result": {
+        "test_config": {
+          "total_cities": 10,
+          "cities_tested": [
+            "Paris",
+            "Tokyo",
+            "New York",
+            "London",
+            "Rome",
+            "Barcelona",
+            "Bangkok",
+            "Dubai",
+            "Istanbul",
+            "Delhi"
+          ],
+          "total_time": 7.742501735687256
+        },
+        "results": {
+          "total_tests": 10,
+          "successful_tests": 10,
+          "failed_tests": 0,
+          "success_rate": 1.0
+        },
+        "performance": {
+          "avg_time": 0.7741430997848511,
+          "median_time": 0.8341038227081299,
+          "min_time": 0.0,
+          "max_time": 1.5199015140533447
+        },
+        "quality": {
+          "avg_llm_quality": 0.9,
+          "avg_semantic_relevance": 0.5333333333333333
+        },
+        "city_performance": {
+          "Paris": {
+            "generation_time": 0.16386127471923828,
+            "llm_quality": 0.0,
+            "semantic_relevance": 0.0,
+            "activities_count": 0
+          },
+          "Tokyo": {
+            "generation_time": 1.5043463706970215,
+            "llm_quality": 1.0,
+            "semantic_relevance": 1.0,
+            "activities_count": 6
+          },
+          "New York": {
+            "generation_time": 1.507239580154419,
+            "llm_quality": 1.0,
+            "semantic_relevance": 0.3333333333333333,
+            "activities_count": 6
+          },
+          "London": {
+            "generation_time": 1.5161638259887695,
+            "llm_quality": 1.0,
+            "semantic_relevance": 0.3333333333333333,
+            "activities_count": 6
+          },
+          "Rome": {
+            "generation_time": 0.0,
+            "llm_quality": 1.0,
+            "semantic_relevance": 0.3333333333333333,
+            "activities_count": 6
+          },
+          "Barcelona": {
+            "generation_time": 0.00820779800415039,
+            "llm_quality": 1.0,
+            "semantic_relevance": 1.0,
+            "activities_count": 6
+          },
+          "Bangkok": {
+            "generation_time": 1.5134377479553223,
+            "llm_quality": 1.0,
+            "semantic_relevance": 1.0,
+            "activities_count": 6
+          },
+          "Dubai": {
+            "generation_time": 0.005006313323974609,
+            "llm_quality": 1.0,
+            "semantic_relevance": 0.0,
+            "activities_count": 6
+          },
+          "Istanbul": {
+            "generation_time": 0.003266572952270508,
+            "llm_quality": 1.0,
+            "semantic_relevance": 0.3333333333333333,
+            "activities_count": 6
+          },
+          "Delhi": {
+            "generation_time": 1.5199015140533447,
+            "llm_quality": 1.0,
+            "semantic_relevance": 1.0,
+            "activities_count": 6
+          }
+        },
+        "test_results": [
+          {
+            "city": "Paris",
+            "days": 2,
+            "interests": [
+              "culture",
+              "heritage",
+              "art"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 0.16386127471923828,
+            "performance_ok": true,
+            "validation": {
+              "valid": false,
+              "issues": [
+                "Days count mismatch: expected 2, got 0",
+                "Too few activities: 0 for 2 days"
+              ],
+              "details": {
+                "total_activities": 0,
+                "valid_activities": 0,
+                "activities_per_day": 0.0
+              }
+            },
+            "llm_quality": {
+              "score": 0.0,
+              "details": {
+                "total_activities": 0,
+                "well_formatted": 0,
+                "good_descriptions": 0,
+                "has_timing": 0,
+                "has_duration": 0
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 0.0,
+              "details": {
+                "total_pois": 0,
+                "relevant_pois": 0,
+                "interest_matches": {
+                  "culture": {
+                    "matches": 0,
+                    "total_pois": 0,
+                    "match_rate": 0
+                  },
+                  "heritage": {
+                    "matches": 0,
+                    "total_pois": 0,
+                    "match_rate": 0
+                  },
+                  "art": {
+                    "matches": 0,
+                    "total_pois": 0,
+                    "match_rate": 0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Paris",
+              "version": "v13.0-stable-semantic",
+              "itinerary_id": "91a85dbb-6601-4518-8cc4-9bd1ac90329f",
+              "_backend_ms": 163.86127471923828,
+              "_attractions_discovered": 10,
+              "performance": {
+                "timestamp": "2026-03-05T18:21:33.465005",
+                "cache_stats": {
+                  "hit_rate": 1.0,
+                  "total_requests": 1,
+                  "hits": 1,
+                  "misses": 0
+                },
+                "stage_stats": {
+                  "semantic_search": {
+                    "count": 2,
+                    "avg_time": 0.1813652515411377,
+                    "min_time": 0.009394645690917969,
+                    "max_time": 0.3533358573913574,
+                    "total_time": 0.3627305030822754
+                  },
+                  "poi_intelligence_processing": {
+                    "count": 2,
+                    "avg_time": 0.0002633333206176758,
+                    "min_time": 0.0,
+                    "max_time": 0.0005266666412353516,
+                    "total_time": 0.0005266666412353516
+                  },
+                  "wiki_scoring": {
+                    "count": 2,
+                    "avg_time": 0.0032062530517578125,
+                    "min_time": 0.002503633499145508,
+                    "max_time": 0.003908872604370117,
+                    "total_time": 0.006412506103515625
+                  },
+                  "authority_scoring": {
+                    "count": 2,
+                    "avg_time": 0.003808736801147461,
+                    "min_time": 0.003068685531616211,
+                    "max_time": 0.004548788070678711,
+                    "total_time": 0.007617473602294922
+                  },
+                  "landmark_injection": {
+                    "count": 2,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  },
+                  "diversity_guard": {
+                    "count": 2,
+                    "avg_time": 0.0021905899047851562,
+                    "min_time": 0.0005347728729248047,
+                    "max_time": 0.003846406936645508,
+                    "total_time": 0.0043811798095703125
+                  },
+                  "restaurant_selection": {
+                    "count": 2,
+                    "avg_time": 0.0008624792098999023,
+                    "min_time": 0.0006606578826904297,
+                    "max_time": 0.001064300537109375,
+                    "total_time": 0.0017249584197998047
+                  },
+                  "route_optimization": {
+                    "count": 2,
+                    "avg_time": 0.8360550403594971,
+                    "min_time": 0.14323973655700684,
+                    "max_time": 1.5288703441619873,
+                    "total_time": 1.6721100807189941
+                  },
+                  "experience_injection": {
+                    "count": 2,
+                    "avg_time": 0.0002090930938720703,
+                    "min_time": 0.0,
+                    "max_time": 0.0004181861877441406,
+                    "total_time": 0.0004181861877441406
+                  },
+                  "osm_fetch": {
+                    "count": 4,
+                    "avg_time": 1.1278597116470337,
+                    "min_time": 0.0009996891021728516,
+                    "max_time": 1.5053021907806396,
+                    "total_time": 4.511438846588135
+                  },
+                  "smart_limiting": {
+                    "count": 4,
+                    "avg_time": 0.0005868673324584961,
+                    "min_time": 0.0,
+                    "max_time": 0.0013458728790283203,
+                    "total_time": 0.0023474693298339844
+                  },
+                  "poi_id_stabilization": {
+                    "count": 4,
+                    "avg_time": 0.00019806623458862305,
+                    "min_time": 0.0,
+                    "max_time": 0.0007922649383544922,
+                    "total_time": 0.0007922649383544922
+                  }
+                },
+                "vector_stats": {
+                  "search_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_load_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_build_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "route_stats": {
+                  "optimization_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "poi_count": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "distance": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "request_stats": {
+                  "total_requests": 1,
+                  "successful_requests": 1,
+                  "success_rate": 1.0,
+                  "avg_total_time": 1.8971188068389893,
+                  "min_total_time": 1.8971188068389893,
+                  "max_total_time": 1.8971188068389893,
+                  "avg_cache_hit_rate": 1.0
+                }
+              },
+              "validation": {
+                "valid": false,
+                "error": "Invalid days structure",
+                "retry": false
+              }
+            }
+          },
+          {
+            "city": "Tokyo",
+            "days": 2,
+            "interests": [
+              "food",
+              "culture",
+              "technology"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 1.5043463706970215,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 1.0,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 6,
+                "interest_matches": {
+                  "food": {
+                    "matches": 4,
+                    "total_pois": 6,
+                    "match_rate": 0.6666666666666666
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "technology": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Tokyo",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Tokyo",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Tokyo",
+                      "description": "Discover the local culture and attractions of Tokyo at your own pace.",
+                      "location": "Tokyo",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Tokyo",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Tokyo",
+                      "description": "Discover the local culture and attractions of Tokyo at your own pace.",
+                      "location": "Tokyo",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Tokyo.",
+                      "location": "Tokyo",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "New York",
+            "days": 2,
+            "interests": [
+              "art",
+              "culture",
+              "shopping"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 1.507239580154419,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 0.3333333333333333,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 2,
+                "interest_matches": {
+                  "art": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "shopping": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "New York",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "New York",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore New York",
+                      "description": "Discover the local culture and attractions of New York at your own pace.",
+                      "location": "New York",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in New York.",
+                      "location": "New York",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in New York.",
+                      "location": "New York",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "New York",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore New York",
+                      "description": "Discover the local culture and attractions of New York at your own pace.",
+                      "location": "New York",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in New York.",
+                      "location": "New York",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in New York.",
+                      "location": "New York",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "London",
+            "days": 2,
+            "interests": [
+              "heritage",
+              "culture",
+              "museums"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 1.5161638259887695,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 0.3333333333333333,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 2,
+                "interest_matches": {
+                  "heritage": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "museums": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "London",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "London",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore London",
+                      "description": "Discover the local culture and attractions of London at your own pace.",
+                      "location": "London",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "London",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore London",
+                      "description": "Discover the local culture and attractions of London at your own pace.",
+                      "location": "London",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in London.",
+                      "location": "London",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "Rome",
+            "days": 2,
+            "interests": [
+              "heritage",
+              "history",
+              "culture"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 0.0,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 0.3333333333333333,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 2,
+                "interest_matches": {
+                  "heritage": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "history": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Rome",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Rome",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Rome",
+                      "description": "Discover the local culture and attractions of Rome at your own pace.",
+                      "location": "Rome",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Rome",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Rome",
+                      "description": "Discover the local culture and attractions of Rome at your own pace.",
+                      "location": "Rome",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Rome.",
+                      "location": "Rome",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "Barcelona",
+            "days": 2,
+            "interests": [
+              "culture",
+              "architecture",
+              "food"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 0.00820779800415039,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 1.0,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 6,
+                "interest_matches": {
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "architecture": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "food": {
+                    "matches": 4,
+                    "total_pois": 6,
+                    "match_rate": 0.6666666666666666
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Barcelona",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Barcelona",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Barcelona",
+                      "description": "Discover the local culture and attractions of Barcelona at your own pace.",
+                      "location": "Barcelona",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Barcelona.",
+                      "location": "Barcelona",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Barcelona.",
+                      "location": "Barcelona",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Barcelona",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Barcelona",
+                      "description": "Discover the local culture and attractions of Barcelona at your own pace.",
+                      "location": "Barcelona",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Barcelona.",
+                      "location": "Barcelona",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Barcelona.",
+                      "location": "Barcelona",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "Bangkok",
+            "days": 2,
+            "interests": [
+              "food",
+              "culture",
+              "temples"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 1.5134377479553223,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 1.0,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 6,
+                "interest_matches": {
+                  "food": {
+                    "matches": 4,
+                    "total_pois": 6,
+                    "match_rate": 0.6666666666666666
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "temples": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Bangkok",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Bangkok",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Bangkok",
+                      "description": "Discover the local culture and attractions of Bangkok at your own pace.",
+                      "location": "Bangkok",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Bangkok.",
+                      "location": "Bangkok",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Bangkok.",
+                      "location": "Bangkok",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Bangkok",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Bangkok",
+                      "description": "Discover the local culture and attractions of Bangkok at your own pace.",
+                      "location": "Bangkok",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Bangkok.",
+                      "location": "Bangkok",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Bangkok.",
+                      "location": "Bangkok",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "Dubai",
+            "days": 2,
+            "interests": [
+              "shopping",
+              "modern",
+              "luxury"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 0.005006313323974609,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 0.0,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 0,
+                "interest_matches": {
+                  "shopping": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "modern": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "luxury": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Dubai",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Dubai",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Dubai",
+                      "description": "Discover the local culture and attractions of Dubai at your own pace.",
+                      "location": "Dubai",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Dubai.",
+                      "location": "Dubai",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Dubai.",
+                      "location": "Dubai",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Dubai",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Dubai",
+                      "description": "Discover the local culture and attractions of Dubai at your own pace.",
+                      "location": "Dubai",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Dubai.",
+                      "location": "Dubai",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Dubai.",
+                      "location": "Dubai",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "Istanbul",
+            "days": 2,
+            "interests": [
+              "heritage",
+              "culture",
+              "history"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 0.003266572952270508,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 0.3333333333333333,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 2,
+                "interest_matches": {
+                  "heritage": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "history": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Istanbul",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Istanbul",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Istanbul",
+                      "description": "Discover the local culture and attractions of Istanbul at your own pace.",
+                      "location": "Istanbul",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Istanbul.",
+                      "location": "Istanbul",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Istanbul.",
+                      "location": "Istanbul",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Istanbul",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Istanbul",
+                      "description": "Discover the local culture and attractions of Istanbul at your own pace.",
+                      "location": "Istanbul",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Istanbul.",
+                      "location": "Istanbul",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Istanbul.",
+                      "location": "Istanbul",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          },
+          {
+            "city": "Delhi",
+            "days": 2,
+            "interests": [
+              "heritage",
+              "culture",
+              "food"
+            ],
+            "traveler_type": "solo",
+            "success": true,
+            "generation_time": 1.5199015140533447,
+            "performance_ok": true,
+            "validation": {
+              "valid": true,
+              "issues": [],
+              "details": {
+                "total_activities": 6,
+                "valid_activities": 6,
+                "activities_per_day": 3.0
+              }
+            },
+            "llm_quality": {
+              "score": 1.0,
+              "details": {
+                "total_activities": 6,
+                "well_formatted": 6,
+                "good_descriptions": 6,
+                "has_timing": 6,
+                "has_duration": 6
+              }
+            },
+            "semantic_results": {
+              "relevance_score": 1.0,
+              "details": {
+                "total_pois": 6,
+                "relevant_pois": 6,
+                "interest_matches": {
+                  "heritage": {
+                    "matches": 0,
+                    "total_pois": 6,
+                    "match_rate": 0.0
+                  },
+                  "culture": {
+                    "matches": 2,
+                    "total_pois": 6,
+                    "match_rate": 0.3333333333333333
+                  },
+                  "food": {
+                    "matches": 4,
+                    "total_pois": 6,
+                    "match_rate": 0.6666666666666666
+                  }
+                }
+              }
+            },
+            "result": {
+              "destination": "Delhi",
+              "version": "v13.0-stable-semantic",
+              "summary": {
+                "trip_theme": "Exploration",
+                "total_days": 2,
+                "note": "No specific attractions found. This is a flexible exploration itinerary."
+              },
+              "days": [
+                {
+                  "day": 1,
+                  "city": "Delhi",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Delhi",
+                      "description": "Discover the local culture and attractions of Delhi at your own pace.",
+                      "location": "Delhi",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Delhi.",
+                      "location": "Delhi",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Delhi.",
+                      "location": "Delhi",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                },
+                {
+                  "day": 2,
+                  "city": "Delhi",
+                  "activities": [
+                    {
+                      "time": "09:00",
+                      "duration": "8 hours",
+                      "name": "Explore Delhi",
+                      "description": "Discover the local culture and attractions of Delhi at your own pace.",
+                      "location": "Delhi",
+                      "category": "exploration",
+                      "poi_id": null
+                    },
+                    {
+                      "time": "12:00",
+                      "duration": "1 hour",
+                      "name": "Lunch",
+                      "description": "Enjoy local cuisine at a restaurant in Delhi.",
+                      "location": "Delhi",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    },
+                    {
+                      "time": "18:00",
+                      "duration": "2 hours",
+                      "name": "Dinner",
+                      "description": "Savor local dining experience in Delhi.",
+                      "location": "Delhi",
+                      "category": "food",
+                      "poi_id": null,
+                      "is_meal": true
+                    }
+                  ]
+                }
+              ],
+              "itinerary_id": null,
+              "_backend_ms": 0,
+              "_attractions_discovered": 0
+            }
+          }
+        ]
+      }
+    },
+    "semantic_search_quality": {
+      "success": true,
+      "duration": 0.22196459770202637,
+      "result": {
+        "timestamp": 1772715101.2636347,
+        "search_tests": {
+          "total_queries": 5,
+          "successful_tests": 5,
+          "failed_tests": 0,
+          "success_rate": 1.0,
+          "performance": {
+            "avg_search_time": 0.022002315521240233,
+            "max_search_time": 0.039164066314697266,
+            "min_search_time": 0.011899232864379883
+          },
+          "quality": {
+            "avg_quality_score": 0.5010602228786006,
+            "max_quality_score": 0.5702373582373064,
+            "min_quality_score": 0.39723858182628946
+          },
+          "relevance": {
+            "avg_category_relevance": 0.26666666666666666,
+            "avg_keyword_relevance": 0.6666666666666666
+          },
+          "criteria_pass_rate": 0.6,
+          "test_results": [
+            {
+              "query": "romantic places",
+              "success": true,
+              "results_count": 11,
+              "search_time": 0.020248889923095703,
+              "performance_ok": true,
+              "analysis": {
+                "category_relevance": 0.4,
+                "keyword_relevance": 0.6666666666666666,
+                "similarity_scores": [
+                  0.4954482913017273,
+                  0.4902693033218384,
+                  0.4051382541656494,
+                  0.3695329427719116,
+                  0.3238058388233185,
+                  0.31717240810394287,
+                  0.24294495582580566,
+                  0.2242315113544464,
+                  0.2178693413734436,
+                  0.18815137445926666,
+                  0.1005864292383194
+                ],
+                "category_matches": 2,
+                "keyword_matches": 4,
+                "avg_similarity": 0.30683187733996997
+              },
+              "quality_metrics": {
+                "overall_score": 0.5453828965353243,
+                "avg_similarity": 0.30683187733996997,
+                "max_similarity": 0.4954482913017273,
+                "results_count_ok": true,
+                "passes_criteria": {
+                  "min_results_met": true,
+                  "min_relevance_met": true,
+                  "has_valid_similarities": true,
+                  "category_relevance_ok": true,
+                  "keyword_relevance_ok": true
+                },
+                "all_criteria_passed": true
+              },
+              "top_results": [
+                "Montmartre",
+                "Le Jardin du Luxembourg",
+                "Pont des Arts",
+                "Shakespeare and Company",
+                "Parc des Buttes Chaumont"
+              ],
+              "detailed_results": [
+                {
+                  "name": "Montmartre",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "district"
+                  },
+                  "description": "Charming artistic neighborhood with romantic streets and hidden cafes",
+                  "city": "Paris",
+                  "lat": 48.8867,
+                  "lon": 2.3431,
+                  "similarity_score": 0.4954482913017273,
+                  "rank": 1
+                },
+                {
+                  "name": "Le Jardin du Luxembourg",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Beautiful romantic garden perfect for families and couples",
+                  "city": "Paris",
+                  "lat": 48.8462,
+                  "lon": 2.3372,
+                  "similarity_score": 0.4902693033218384,
+                  "rank": 2
+                },
+                {
+                  "name": "Pont des Arts",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "highway": "pedestrian"
+                  },
+                  "description": "Romantic bridge known for love locks and scenic views",
+                  "city": "Paris",
+                  "lat": 48.8568,
+                  "lon": 2.3376,
+                  "similarity_score": 0.4051382541656494,
+                  "rank": 3
+                },
+                {
+                  "name": "Shakespeare and Company",
+                  "category": "bookstore",
+                  "tags": {
+                    "shop": "books",
+                    "tourism": "attraction"
+                  },
+                  "description": "Hidden gem English-language bookstore with literary history",
+                  "city": "Paris",
+                  "lat": 48.853,
+                  "lon": 2.343,
+                  "similarity_score": 0.3695329427719116,
+                  "rank": 4
+                },
+                {
+                  "name": "Parc des Buttes Chaumont",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Romantic hilltop park with waterfall and temple perfect for families",
+                  "city": "Paris",
+                  "lat": 48.8789,
+                  "lon": 2.3775,
+                  "similarity_score": 0.3238058388233185,
+                  "rank": 5
+                },
+                {
+                  "name": "Jardin des Plantes",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Botanical garden with zoo perfect for family outings",
+                  "city": "Paris",
+                  "lat": 48.8428,
+                  "lon": 2.3569,
+                  "similarity_score": 0.31717240810394287,
+                  "rank": 6
+                },
+                {
+                  "name": "Eiffel Tower",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "monument"
+                  },
+                  "description": "Iconic iron lattice tower with romantic views of Paris skyline",
+                  "city": "Paris",
+                  "lat": 48.8584,
+                  "lon": 2.2945,
+                  "similarity_score": 0.24294495582580566,
+                  "rank": 7
+                },
+                {
+                  "name": "March\u00e9 des Enfants Rouges",
+                  "category": "market",
+                  "tags": {
+                    "amenity": "market",
+                    "shop": "food"
+                  },
+                  "description": "Hidden gem local market with authentic street food stalls",
+                  "city": "Paris",
+                  "lat": 48.8566,
+                  "lon": 2.3634,
+                  "similarity_score": 0.2242315113544464,
+                  "rank": 8
+                },
+                {
+                  "name": "Centre Pompidou",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "modern"
+                  },
+                  "description": "Modern art museum with family-friendly interactive exhibitions",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3522,
+                  "similarity_score": 0.2178693413734436,
+                  "rank": 9
+                },
+                {
+                  "name": "Le Comptoir du Relais",
+                  "category": "restaurant",
+                  "tags": {
+                    "amenity": "restaurant",
+                    "cuisine": "french"
+                  },
+                  "description": "Authentic local bistro serving traditional French street food",
+                  "city": "Paris",
+                  "lat": 48.8529,
+                  "lon": 2.3387,
+                  "similarity_score": 0.18815137445926666,
+                  "rank": 10
+                },
+                {
+                  "name": "Louvre Museum",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "gallery"
+                  },
+                  "description": "World's largest art museum with famous paintings and sculptures",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3376,
+                  "similarity_score": 0.1005864292383194,
+                  "rank": 11
+                }
+              ]
+            },
+            {
+              "query": "family attractions",
+              "success": true,
+              "results_count": 12,
+              "search_time": 0.011899232864379883,
+              "performance_ok": true,
+              "analysis": {
+                "category_relevance": 0.3333333333333333,
+                "keyword_relevance": 0.3333333333333333,
+                "similarity_scores": [
+                  0.475881963968277,
+                  0.4681488275527954,
+                  0.4523789882659912,
+                  0.43735095858573914,
+                  0.42138296365737915,
+                  0.32888442277908325,
+                  0.27214011549949646,
+                  0.26498520374298096,
+                  0.23673520982265472,
+                  0.20316115021705627,
+                  0.18662314116954803,
+                  0.13101598620414734
+                ],
+                "category_matches": 2,
+                "keyword_matches": 2,
+                "avg_similarity": 0.32322407762209576
+              },
+              "quality_metrics": {
+                "overall_score": 0.46363388995329535,
+                "avg_similarity": 0.32322407762209576,
+                "max_similarity": 0.475881963968277,
+                "results_count_ok": true,
+                "passes_criteria": {
+                  "min_results_met": true,
+                  "min_relevance_met": true,
+                  "has_valid_similarities": true,
+                  "category_relevance_ok": true,
+                  "keyword_relevance_ok": true
+                },
+                "all_criteria_passed": true
+              },
+              "top_results": [
+                "Le Jardin du Luxembourg",
+                "Parc des Buttes Chaumont",
+                "Centre Pompidou",
+                "Jardin des Plantes",
+                "Montmartre"
+              ],
+              "detailed_results": [
+                {
+                  "name": "Le Jardin du Luxembourg",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Beautiful romantic garden perfect for families and couples",
+                  "city": "Paris",
+                  "lat": 48.8462,
+                  "lon": 2.3372,
+                  "similarity_score": 0.475881963968277,
+                  "rank": 1
+                },
+                {
+                  "name": "Parc des Buttes Chaumont",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Romantic hilltop park with waterfall and temple perfect for families",
+                  "city": "Paris",
+                  "lat": 48.8789,
+                  "lon": 2.3775,
+                  "similarity_score": 0.4681488275527954,
+                  "rank": 2
+                },
+                {
+                  "name": "Centre Pompidou",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "modern"
+                  },
+                  "description": "Modern art museum with family-friendly interactive exhibitions",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3522,
+                  "similarity_score": 0.4523789882659912,
+                  "rank": 3
+                },
+                {
+                  "name": "Jardin des Plantes",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Botanical garden with zoo perfect for family outings",
+                  "city": "Paris",
+                  "lat": 48.8428,
+                  "lon": 2.3569,
+                  "similarity_score": 0.43735095858573914,
+                  "rank": 4
+                },
+                {
+                  "name": "Montmartre",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "district"
+                  },
+                  "description": "Charming artistic neighborhood with romantic streets and hidden cafes",
+                  "city": "Paris",
+                  "lat": 48.8867,
+                  "lon": 2.3431,
+                  "similarity_score": 0.42138296365737915,
+                  "rank": 5
+                },
+                {
+                  "name": "Shakespeare and Company",
+                  "category": "bookstore",
+                  "tags": {
+                    "shop": "books",
+                    "tourism": "attraction"
+                  },
+                  "description": "Hidden gem English-language bookstore with literary history",
+                  "city": "Paris",
+                  "lat": 48.853,
+                  "lon": 2.343,
+                  "similarity_score": 0.32888442277908325,
+                  "rank": 6
+                },
+                {
+                  "name": "Pont des Arts",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "highway": "pedestrian"
+                  },
+                  "description": "Romantic bridge known for love locks and scenic views",
+                  "city": "Paris",
+                  "lat": 48.8568,
+                  "lon": 2.3376,
+                  "similarity_score": 0.27214011549949646,
+                  "rank": 7
+                },
+                {
+                  "name": "March\u00e9 des Enfants Rouges",
+                  "category": "market",
+                  "tags": {
+                    "amenity": "market",
+                    "shop": "food"
+                  },
+                  "description": "Hidden gem local market with authentic street food stalls",
+                  "city": "Paris",
+                  "lat": 48.8566,
+                  "lon": 2.3634,
+                  "similarity_score": 0.26498520374298096,
+                  "rank": 8
+                },
+                {
+                  "name": "Eiffel Tower",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "monument"
+                  },
+                  "description": "Iconic iron lattice tower with romantic views of Paris skyline",
+                  "city": "Paris",
+                  "lat": 48.8584,
+                  "lon": 2.2945,
+                  "similarity_score": 0.23673520982265472,
+                  "rank": 9
+                },
+                {
+                  "name": "Le Comptoir du Relais",
+                  "category": "restaurant",
+                  "tags": {
+                    "amenity": "restaurant",
+                    "cuisine": "french"
+                  },
+                  "description": "Authentic local bistro serving traditional French street food",
+                  "city": "Paris",
+                  "lat": 48.8529,
+                  "lon": 2.3387,
+                  "similarity_score": 0.20316115021705627,
+                  "rank": 10
+                },
+                {
+                  "name": "Mus\u00e9e d'Orsay",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "impressionist"
+                  },
+                  "description": "Impressionist art museum in historic railway station",
+                  "city": "Paris",
+                  "lat": 48.8599,
+                  "lon": 2.3265,
+                  "similarity_score": 0.18662314116954803,
+                  "rank": 11
+                },
+                {
+                  "name": "Louvre Museum",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "gallery"
+                  },
+                  "description": "World's largest art museum with famous paintings and sculptures",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3376,
+                  "similarity_score": 0.13101598620414734,
+                  "rank": 12
+                }
+              ]
+            },
+            {
+              "query": "art museums",
+              "success": true,
+              "results_count": 12,
+              "search_time": 0.039164066314697266,
+              "performance_ok": true,
+              "analysis": {
+                "category_relevance": 0.2,
+                "keyword_relevance": 0.8333333333333334,
+                "similarity_scores": [
+                  0.63397216796875,
+                  0.6039531230926514,
+                  0.5378007292747498,
+                  0.3599987030029297,
+                  0.33017176389694214,
+                  0.3069802522659302,
+                  0.275128573179245,
+                  0.24537688493728638,
+                  0.24221891164779663,
+                  0.21198025345802307,
+                  0.2083301842212677,
+                  0.12975730001926422
+                ],
+                "category_matches": 1,
+                "keyword_matches": 5,
+                "avg_similarity": 0.34047240391373634
+              },
+              "quality_metrics": {
+                "overall_score": 0.5288083878407877,
+                "avg_similarity": 0.34047240391373634,
+                "max_similarity": 0.63397216796875,
+                "results_count_ok": true,
+                "passes_criteria": {
+                  "min_results_met": true,
+                  "min_relevance_met": true,
+                  "has_valid_similarities": true,
+                  "category_relevance_ok": false,
+                  "keyword_relevance_ok": true
+                },
+                "all_criteria_passed": false
+              },
+              "top_results": [
+                "Centre Pompidou",
+                "Louvre Museum",
+                "Mus\u00e9e d'Orsay",
+                "Montmartre",
+                "Shakespeare and Company"
+              ],
+              "detailed_results": [
+                {
+                  "name": "Centre Pompidou",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "modern"
+                  },
+                  "description": "Modern art museum with family-friendly interactive exhibitions",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3522,
+                  "similarity_score": 0.63397216796875,
+                  "rank": 1
+                },
+                {
+                  "name": "Louvre Museum",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "gallery"
+                  },
+                  "description": "World's largest art museum with famous paintings and sculptures",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3376,
+                  "similarity_score": 0.6039531230926514,
+                  "rank": 2
+                },
+                {
+                  "name": "Mus\u00e9e d'Orsay",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "impressionist"
+                  },
+                  "description": "Impressionist art museum in historic railway station",
+                  "city": "Paris",
+                  "lat": 48.8599,
+                  "lon": 2.3265,
+                  "similarity_score": 0.5378007292747498,
+                  "rank": 3
+                },
+                {
+                  "name": "Montmartre",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "district"
+                  },
+                  "description": "Charming artistic neighborhood with romantic streets and hidden cafes",
+                  "city": "Paris",
+                  "lat": 48.8867,
+                  "lon": 2.3431,
+                  "similarity_score": 0.3599987030029297,
+                  "rank": 4
+                },
+                {
+                  "name": "Shakespeare and Company",
+                  "category": "bookstore",
+                  "tags": {
+                    "shop": "books",
+                    "tourism": "attraction"
+                  },
+                  "description": "Hidden gem English-language bookstore with literary history",
+                  "city": "Paris",
+                  "lat": 48.853,
+                  "lon": 2.343,
+                  "similarity_score": 0.33017176389694214,
+                  "rank": 5
+                },
+                {
+                  "name": "Jardin des Plantes",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Botanical garden with zoo perfect for family outings",
+                  "city": "Paris",
+                  "lat": 48.8428,
+                  "lon": 2.3569,
+                  "similarity_score": 0.3069802522659302,
+                  "rank": 6
+                },
+                {
+                  "name": "Pont des Arts",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "highway": "pedestrian"
+                  },
+                  "description": "Romantic bridge known for love locks and scenic views",
+                  "city": "Paris",
+                  "lat": 48.8568,
+                  "lon": 2.3376,
+                  "similarity_score": 0.275128573179245,
+                  "rank": 7
+                },
+                {
+                  "name": "Eiffel Tower",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "monument"
+                  },
+                  "description": "Iconic iron lattice tower with romantic views of Paris skyline",
+                  "city": "Paris",
+                  "lat": 48.8584,
+                  "lon": 2.2945,
+                  "similarity_score": 0.24537688493728638,
+                  "rank": 8
+                },
+                {
+                  "name": "Le Jardin du Luxembourg",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Beautiful romantic garden perfect for families and couples",
+                  "city": "Paris",
+                  "lat": 48.8462,
+                  "lon": 2.3372,
+                  "similarity_score": 0.24221891164779663,
+                  "rank": 9
+                },
+                {
+                  "name": "Parc des Buttes Chaumont",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Romantic hilltop park with waterfall and temple perfect for families",
+                  "city": "Paris",
+                  "lat": 48.8789,
+                  "lon": 2.3775,
+                  "similarity_score": 0.21198025345802307,
+                  "rank": 10
+                },
+                {
+                  "name": "March\u00e9 des Enfants Rouges",
+                  "category": "market",
+                  "tags": {
+                    "amenity": "market",
+                    "shop": "food"
+                  },
+                  "description": "Hidden gem local market with authentic street food stalls",
+                  "city": "Paris",
+                  "lat": 48.8566,
+                  "lon": 2.3634,
+                  "similarity_score": 0.2083301842212677,
+                  "rank": 11
+                },
+                {
+                  "name": "Le Comptoir du Relais",
+                  "category": "restaurant",
+                  "tags": {
+                    "amenity": "restaurant",
+                    "cuisine": "french"
+                  },
+                  "description": "Authentic local bistro serving traditional French street food",
+                  "city": "Paris",
+                  "lat": 48.8529,
+                  "lon": 2.3387,
+                  "similarity_score": 0.12975730001926422,
+                  "rank": 12
+                }
+              ]
+            },
+            {
+              "query": "street food",
+              "success": true,
+              "results_count": 6,
+              "search_time": 0.014816761016845703,
+              "performance_ok": true,
+              "analysis": {
+                "category_relevance": 0.4,
+                "keyword_relevance": 0.8333333333333334,
+                "similarity_scores": [
+                  0.5724506378173828,
+                  0.4533612132072449,
+                  0.25296473503112793,
+                  0.14863085746765137,
+                  0.12285225093364716,
+                  0.12115413695573807
+                ],
+                "category_matches": 2,
+                "keyword_matches": 5,
+                "avg_similarity": 0.27856897190213203
+              },
+              "quality_metrics": {
+                "overall_score": 0.5702373582373064,
+                "avg_similarity": 0.27856897190213203,
+                "max_similarity": 0.5724506378173828,
+                "results_count_ok": true,
+                "passes_criteria": {
+                  "min_results_met": true,
+                  "min_relevance_met": true,
+                  "has_valid_similarities": true,
+                  "category_relevance_ok": true,
+                  "keyword_relevance_ok": true
+                },
+                "all_criteria_passed": true
+              },
+              "top_results": [
+                "March\u00e9 des Enfants Rouges",
+                "Le Comptoir du Relais",
+                "Montmartre",
+                "Le Jardin du Luxembourg",
+                "Jardin des Plantes"
+              ],
+              "detailed_results": [
+                {
+                  "name": "March\u00e9 des Enfants Rouges",
+                  "category": "market",
+                  "tags": {
+                    "amenity": "market",
+                    "shop": "food"
+                  },
+                  "description": "Hidden gem local market with authentic street food stalls",
+                  "city": "Paris",
+                  "lat": 48.8566,
+                  "lon": 2.3634,
+                  "similarity_score": 0.5724506378173828,
+                  "rank": 1
+                },
+                {
+                  "name": "Le Comptoir du Relais",
+                  "category": "restaurant",
+                  "tags": {
+                    "amenity": "restaurant",
+                    "cuisine": "french"
+                  },
+                  "description": "Authentic local bistro serving traditional French street food",
+                  "city": "Paris",
+                  "lat": 48.8529,
+                  "lon": 2.3387,
+                  "similarity_score": 0.4533612132072449,
+                  "rank": 2
+                },
+                {
+                  "name": "Montmartre",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "district"
+                  },
+                  "description": "Charming artistic neighborhood with romantic streets and hidden cafes",
+                  "city": "Paris",
+                  "lat": 48.8867,
+                  "lon": 2.3431,
+                  "similarity_score": 0.25296473503112793,
+                  "rank": 3
+                },
+                {
+                  "name": "Le Jardin du Luxembourg",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Beautiful romantic garden perfect for families and couples",
+                  "city": "Paris",
+                  "lat": 48.8462,
+                  "lon": 2.3372,
+                  "similarity_score": 0.14863085746765137,
+                  "rank": 4
+                },
+                {
+                  "name": "Jardin des Plantes",
+                  "category": "park",
+                  "tags": {
+                    "leisure": "park",
+                    "tourism": "attraction"
+                  },
+                  "description": "Botanical garden with zoo perfect for family outings",
+                  "city": "Paris",
+                  "lat": 48.8428,
+                  "lon": 2.3569,
+                  "similarity_score": 0.12285225093364716,
+                  "rank": 5
+                },
+                {
+                  "name": "Shakespeare and Company",
+                  "category": "bookstore",
+                  "tags": {
+                    "shop": "books",
+                    "tourism": "attraction"
+                  },
+                  "description": "Hidden gem English-language bookstore with literary history",
+                  "city": "Paris",
+                  "lat": 48.853,
+                  "lon": 2.343,
+                  "similarity_score": 0.12115413695573807,
+                  "rank": 6
+                }
+              ]
+            },
+            {
+              "query": "hidden gems",
+              "success": true,
+              "results_count": 5,
+              "search_time": 0.023882627487182617,
+              "performance_ok": true,
+              "analysis": {
+                "category_relevance": 0.0,
+                "keyword_relevance": 0.6666666666666666,
+                "similarity_scores": [
+                  0.3857581615447998,
+                  0.299124151468277,
+                  0.15704813599586487,
+                  0.1209295466542244,
+                  0.10222747921943665
+                ],
+                "category_matches": 0,
+                "keyword_matches": 4,
+                "avg_similarity": 0.21301749497652053
+              },
+              "quality_metrics": {
+                "overall_score": 0.39723858182628946,
+                "avg_similarity": 0.21301749497652053,
+                "max_similarity": 0.3857581615447998,
+                "results_count_ok": true,
+                "passes_criteria": {
+                  "min_results_met": true,
+                  "min_relevance_met": true,
+                  "has_valid_similarities": true,
+                  "category_relevance_ok": false,
+                  "keyword_relevance_ok": true
+                },
+                "all_criteria_passed": false
+              },
+              "top_results": [
+                "March\u00e9 des Enfants Rouges",
+                "Shakespeare and Company",
+                "Montmartre",
+                "Centre Pompidou",
+                "Pont des Arts"
+              ],
+              "detailed_results": [
+                {
+                  "name": "March\u00e9 des Enfants Rouges",
+                  "category": "market",
+                  "tags": {
+                    "amenity": "market",
+                    "shop": "food"
+                  },
+                  "description": "Hidden gem local market with authentic street food stalls",
+                  "city": "Paris",
+                  "lat": 48.8566,
+                  "lon": 2.3634,
+                  "similarity_score": 0.3857581615447998,
+                  "rank": 1
+                },
+                {
+                  "name": "Shakespeare and Company",
+                  "category": "bookstore",
+                  "tags": {
+                    "shop": "books",
+                    "tourism": "attraction"
+                  },
+                  "description": "Hidden gem English-language bookstore with literary history",
+                  "city": "Paris",
+                  "lat": 48.853,
+                  "lon": 2.343,
+                  "similarity_score": 0.299124151468277,
+                  "rank": 2
+                },
+                {
+                  "name": "Montmartre",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "historic": "district"
+                  },
+                  "description": "Charming artistic neighborhood with romantic streets and hidden cafes",
+                  "city": "Paris",
+                  "lat": 48.8867,
+                  "lon": 2.3431,
+                  "similarity_score": 0.15704813599586487,
+                  "rank": 3
+                },
+                {
+                  "name": "Centre Pompidou",
+                  "category": "museum",
+                  "tags": {
+                    "tourism": "museum",
+                    "art": "modern"
+                  },
+                  "description": "Modern art museum with family-friendly interactive exhibitions",
+                  "city": "Paris",
+                  "lat": 48.8606,
+                  "lon": 2.3522,
+                  "similarity_score": 0.1209295466542244,
+                  "rank": 4
+                },
+                {
+                  "name": "Pont des Arts",
+                  "category": "landmark",
+                  "tags": {
+                    "tourism": "attraction",
+                    "highway": "pedestrian"
+                  },
+                  "description": "Romantic bridge known for love locks and scenic views",
+                  "city": "Paris",
+                  "lat": 48.8568,
+                  "lon": 2.3376,
+                  "similarity_score": 0.10222747921943665,
+                  "rank": 5
+                }
+              ]
+            }
+          ]
+        },
+        "feature_extraction_tests": {
+          "success": true,
+          "total_pois": 12,
+          "avg_feature_length": 161.75,
+          "min_feature_length": 125,
+          "max_feature_length": 193,
+          "name_in_features": 11,
+          "category_in_features": 12,
+          "description_in_features": 12,
+          "tags_in_features": 12,
+          "feature_texts": [
+            "eiffel tower tower landmark attraction tourism monument historic iconic iron lattice romantic views paris skyline in paris temperate northern hemisphere tourism attraction historic monument",
+            "louvre museum museum tourism gallery art world largest famous paintings sculptures in paris temperate northern hemisphere tourism museum",
+            "le jardin du luxembourg park leisure attraction tourism beautiful romantic garden perfect families couples in paris temperate northern hemisphere tourism attraction",
+            "shakespeare and company bookstore shopping books shop attraction tourism hidden gem english language literary history in paris temperate northern hemisphere tourism attraction shop books",
+            "montmartre landmark attraction tourism district historic charming artistic neighborhood romantic streets hidden cafes in paris temperate northern hemisphere tourism attraction historic district",
+            "le comptoir du relais restaurant amenity french cuisine authentic local bistro serving traditional street food in paris temperate northern hemisphere amenity restaurant",
+            "parc des buttes chaumont park leisure attraction tourism romantic hilltop waterfall temple perfect families in paris temperate northern hemisphere tourism attraction",
+            "mus\u00e9e d orsay museum tourism impressionist art historic railway station in paris temperate northern hemisphere tourism museum",
+            "centre pompidou museum tourism modern art family friendly interactive exhibitions in paris temperate northern hemisphere tourism museum",
+            "march\u00e9 des enfants rouges market shopping amenity food shop hidden gem local authentic street stalls in paris temperate northern hemisphere amenity market shop food",
+            "pont des arts landmark attraction tourism pedestrian highway romantic bridge known love locks scenic views in paris temperate northern hemisphere tourism attraction",
+            "jardin des plantes park leisure attraction tourism botanical garden zoo perfect family outings in paris temperate northern hemisphere tourism attraction"
+          ]
+        },
+        "overall_success": false,
+        "success_criteria": {
+          "search_success_rate": true,
+          "avg_search_time": true,
+          "avg_quality_score": false,
+          "criteria_pass_rate": false,
+          "feature_extraction": true
+        },
+        "all_passed": false
+      }
+    },
+    "cache_performance_validation": {
+      "success": true,
+      "duration": 3.572812557220459,
+      "result": {
+        "test_city": "Paris",
+        "test_config": {
+          "destination": "Paris",
+          "days": 2,
+          "interests": [
+            "culture",
+            "heritage"
+          ],
+          "traveler_type": "solo"
+        },
+        "sequence_results": [
+          {
+            "run_number": 1,
+            "success": true,
+            "duration": 0.2283005714416504,
+            "expected_behavior": "OSM fetch + vector build",
+            "expected_time_range": [
+              3.0,
+              10.0
+            ],
+            "cache_states": {
+              "city_index_exists": true,
+              "vector_index_exists": true,
+              "city_index_loaded": true,
+              "vector_index_loaded": true
+            },
+            "performance_metrics": {
+              "timestamp": "2026-03-05T18:21:41.512394",
+              "cache_stats": {
+                "hit_rate": 1.0,
+                "total_requests": 3,
+                "hits": 3,
+                "misses": 0
+              },
+              "stage_stats": {
+                "semantic_search": {
+                  "count": 2,
+                  "avg_time": 0.1813652515411377,
+                  "min_time": 0.009394645690917969,
+                  "max_time": 0.3533358573913574,
+                  "total_time": 0.3627305030822754
+                },
+                "poi_intelligence_processing": {
+                  "count": 3,
+                  "avg_time": 0.0003666083017985026,
+                  "min_time": 0.0,
+                  "max_time": 0.0005731582641601562,
+                  "total_time": 0.0010998249053955078
+                },
+                "wiki_scoring": {
+                  "count": 3,
+                  "avg_time": 0.0021375020345052085,
+                  "min_time": 0.0,
+                  "max_time": 0.003908872604370117,
+                  "total_time": 0.006412506103515625
+                },
+                "authority_scoring": {
+                  "count": 3,
+                  "avg_time": 0.004140218098958333,
+                  "min_time": 0.003068685531616211,
+                  "max_time": 0.004803180694580078,
+                  "total_time": 0.012420654296875
+                },
+                "landmark_injection": {
+                  "count": 3,
+                  "avg_time": 0.0,
+                  "min_time": 0.0,
+                  "max_time": 0.0,
+                  "total_time": 0.0
+                },
+                "diversity_guard": {
+                  "count": 3,
+                  "avg_time": 0.0014603932698567708,
+                  "min_time": 0.0,
+                  "max_time": 0.003846406936645508,
+                  "total_time": 0.0043811798095703125
+                },
+                "restaurant_selection": {
+                  "count": 3,
+                  "avg_time": 0.0005749861399332682,
+                  "min_time": 0.0,
+                  "max_time": 0.001064300537109375,
+                  "total_time": 0.0017249584197998047
+                },
+                "route_optimization": {
+                  "count": 3,
+                  "avg_time": 0.6074144045511881,
+                  "min_time": 0.14323973655700684,
+                  "max_time": 1.5288703441619873,
+                  "total_time": 1.8222432136535645
+                },
+                "experience_injection": {
+                  "count": 3,
+                  "avg_time": 0.00013939539591471353,
+                  "min_time": 0.0,
+                  "max_time": 0.0004181861877441406,
+                  "total_time": 0.0004181861877441406
+                },
+                "osm_fetch": {
+                  "count": 13,
+                  "avg_time": 0.9285169564760648,
+                  "min_time": 0.0,
+                  "max_time": 1.5155134201049805,
+                  "total_time": 12.070720434188843
+                },
+                "smart_limiting": {
+                  "count": 13,
+                  "avg_time": 0.00047280238224909856,
+                  "min_time": 0.0,
+                  "max_time": 0.001744985580444336,
+                  "total_time": 0.006146430969238281
+                },
+                "poi_id_stabilization": {
+                  "count": 13,
+                  "avg_time": 0.0005076114947979266,
+                  "min_time": 0.0,
+                  "max_time": 0.004388093948364258,
+                  "total_time": 0.006598949432373047
+                },
+                "semantic_index_build": {
+                  "count": 1,
+                  "avg_time": 0.07279109954833984,
+                  "min_time": 0.07279109954833984,
+                  "max_time": 0.07279109954833984,
+                  "total_time": 0.07279109954833984
+                }
+              },
+              "vector_stats": {
+                "search_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "index_load_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "index_build_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              },
+              "route_stats": {
+                "optimization_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "poi_count": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "distance": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              },
+              "request_stats": {
+                "total_requests": 3,
+                "successful_requests": 3,
+                "success_rate": 1.0,
+                "avg_total_time": 0.7630935509999593,
+                "min_total_time": 0.16386127471923828,
+                "max_total_time": 1.8971188068389893,
+                "avg_cache_hit_rate": 1.0
+              }
+            },
+            "validation_result": {
+              "valid": false,
+              "issues": [
+                "Missing field: days",
+                "Days count mismatch: expected 2, got 0"
+              ]
+            },
+            "result": {
+              "destination": "Paris",
+              "version": "v13.0-stable-semantic",
+              "itinerary_id": "4304e623-b159-458b-ad31-7285935ff7b6",
+              "_backend_ms": 228.3005714416504,
+              "_attractions_discovered": 10,
+              "performance": {
+                "timestamp": "2026-03-05T18:21:41.494926",
+                "cache_stats": {
+                  "hit_rate": 1.0,
+                  "total_requests": 2,
+                  "hits": 2,
+                  "misses": 0
+                },
+                "stage_stats": {
+                  "semantic_search": {
+                    "count": 2,
+                    "avg_time": 0.1813652515411377,
+                    "min_time": 0.009394645690917969,
+                    "max_time": 0.3533358573913574,
+                    "total_time": 0.3627305030822754
+                  },
+                  "poi_intelligence_processing": {
+                    "count": 3,
+                    "avg_time": 0.0003666083017985026,
+                    "min_time": 0.0,
+                    "max_time": 0.0005731582641601562,
+                    "total_time": 0.0010998249053955078
+                  },
+                  "wiki_scoring": {
+                    "count": 3,
+                    "avg_time": 0.0021375020345052085,
+                    "min_time": 0.0,
+                    "max_time": 0.003908872604370117,
+                    "total_time": 0.006412506103515625
+                  },
+                  "authority_scoring": {
+                    "count": 3,
+                    "avg_time": 0.004140218098958333,
+                    "min_time": 0.003068685531616211,
+                    "max_time": 0.004803180694580078,
+                    "total_time": 0.012420654296875
+                  },
+                  "landmark_injection": {
+                    "count": 3,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  },
+                  "diversity_guard": {
+                    "count": 3,
+                    "avg_time": 0.0014603932698567708,
+                    "min_time": 0.0,
+                    "max_time": 0.003846406936645508,
+                    "total_time": 0.0043811798095703125
+                  },
+                  "restaurant_selection": {
+                    "count": 3,
+                    "avg_time": 0.0005749861399332682,
+                    "min_time": 0.0,
+                    "max_time": 0.001064300537109375,
+                    "total_time": 0.0017249584197998047
+                  },
+                  "route_optimization": {
+                    "count": 3,
+                    "avg_time": 0.6074144045511881,
+                    "min_time": 0.14323973655700684,
+                    "max_time": 1.5288703441619873,
+                    "total_time": 1.8222432136535645
+                  },
+                  "experience_injection": {
+                    "count": 3,
+                    "avg_time": 0.00013939539591471353,
+                    "min_time": 0.0,
+                    "max_time": 0.0004181861877441406,
+                    "total_time": 0.0004181861877441406
+                  },
+                  "osm_fetch": {
+                    "count": 13,
+                    "avg_time": 0.9285169564760648,
+                    "min_time": 0.0,
+                    "max_time": 1.5155134201049805,
+                    "total_time": 12.070720434188843
+                  },
+                  "smart_limiting": {
+                    "count": 13,
+                    "avg_time": 0.00047280238224909856,
+                    "min_time": 0.0,
+                    "max_time": 0.001744985580444336,
+                    "total_time": 0.006146430969238281
+                  },
+                  "poi_id_stabilization": {
+                    "count": 13,
+                    "avg_time": 0.0005076114947979266,
+                    "min_time": 0.0,
+                    "max_time": 0.004388093948364258,
+                    "total_time": 0.006598949432373047
+                  },
+                  "semantic_index_build": {
+                    "count": 1,
+                    "avg_time": 0.07279109954833984,
+                    "min_time": 0.07279109954833984,
+                    "max_time": 0.07279109954833984,
+                    "total_time": 0.07279109954833984
+                  }
+                },
+                "vector_stats": {
+                  "search_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_load_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_build_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "route_stats": {
+                  "optimization_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "poi_count": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "distance": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "request_stats": {
+                  "total_requests": 2,
+                  "successful_requests": 2,
+                  "success_rate": 1.0,
+                  "avg_total_time": 1.0304900407791138,
+                  "min_total_time": 0.16386127471923828,
+                  "max_total_time": 1.8971188068389893,
+                  "avg_cache_hit_rate": 1.0
+                }
+              },
+              "validation": {
+                "valid": false,
+                "error": "Invalid days structure",
+                "retry": false
+              }
+            }
+          },
+          {
+            "run_number": 2,
+            "success": true,
+            "duration": 0.14700889587402344,
+            "expected_behavior": "city index cache hit",
+            "expected_time_range": [
+              0.5,
+              2.0
+            ],
+            "cache_states": {
+              "city_index_exists": true,
+              "vector_index_exists": true,
+              "city_index_loaded": true,
+              "vector_index_loaded": true
+            },
+            "performance_metrics": {
+              "timestamp": "2026-03-05T18:21:42.674880",
+              "cache_stats": {
+                "hit_rate": 1.0,
+                "total_requests": 4,
+                "hits": 4,
+                "misses": 0
+              },
+              "stage_stats": {
+                "semantic_search": {
+                  "count": 3,
+                  "avg_time": 0.12215034166971843,
+                  "min_time": 0.003720521926879883,
+                  "max_time": 0.3533358573913574,
+                  "total_time": 0.3664510250091553
+                },
+                "poi_intelligence_processing": {
+                  "count": 4,
+                  "avg_time": 0.0005255937576293945,
+                  "min_time": 0.0,
+                  "max_time": 0.0010025501251220703,
+                  "total_time": 0.002102375030517578
+                },
+                "wiki_scoring": {
+                  "count": 4,
+                  "avg_time": 0.002105236053466797,
+                  "min_time": 0.0,
+                  "max_time": 0.003908872604370117,
+                  "total_time": 0.008420944213867188
+                },
+                "authority_scoring": {
+                  "count": 4,
+                  "avg_time": 0.0036058425903320312,
+                  "min_time": 0.002002716064453125,
+                  "max_time": 0.004803180694580078,
+                  "total_time": 0.014423370361328125
+                },
+                "landmark_injection": {
+                  "count": 4,
+                  "avg_time": 0.0,
+                  "min_time": 0.0,
+                  "max_time": 0.0,
+                  "total_time": 0.0
+                },
+                "diversity_guard": {
+                  "count": 4,
+                  "avg_time": 0.0010952949523925781,
+                  "min_time": 0.0,
+                  "max_time": 0.003846406936645508,
+                  "total_time": 0.0043811798095703125
+                },
+                "restaurant_selection": {
+                  "count": 4,
+                  "avg_time": 0.0006818771362304688,
+                  "min_time": 0.0,
+                  "max_time": 0.001064300537109375,
+                  "total_time": 0.002727508544921875
+                },
+                "route_optimization": {
+                  "count": 4,
+                  "avg_time": 0.4887796640396118,
+                  "min_time": 0.1328754425048828,
+                  "max_time": 1.5288703441619873,
+                  "total_time": 1.9551186561584473
+                },
+                "experience_injection": {
+                  "count": 4,
+                  "avg_time": 0.00010454654693603516,
+                  "min_time": 0.0,
+                  "max_time": 0.0004181861877441406,
+                  "total_time": 0.0004181861877441406
+                },
+                "osm_fetch": {
+                  "count": 13,
+                  "avg_time": 0.9285169564760648,
+                  "min_time": 0.0,
+                  "max_time": 1.5155134201049805,
+                  "total_time": 12.070720434188843
+                },
+                "smart_limiting": {
+                  "count": 13,
+                  "avg_time": 0.00047280238224909856,
+                  "min_time": 0.0,
+                  "max_time": 0.001744985580444336,
+                  "total_time": 0.006146430969238281
+                },
+                "poi_id_stabilization": {
+                  "count": 13,
+                  "avg_time": 0.0005076114947979266,
+                  "min_time": 0.0,
+                  "max_time": 0.004388093948364258,
+                  "total_time": 0.006598949432373047
+                },
+                "semantic_index_build": {
+                  "count": 1,
+                  "avg_time": 0.07279109954833984,
+                  "min_time": 0.07279109954833984,
+                  "max_time": 0.07279109954833984,
+                  "total_time": 0.07279109954833984
+                }
+              },
+              "vector_stats": {
+                "search_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "index_load_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "index_build_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              },
+              "route_stats": {
+                "optimization_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "poi_count": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "distance": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              },
+              "request_stats": {
+                "total_requests": 4,
+                "successful_requests": 4,
+                "success_rate": 1.0,
+                "avg_total_time": 0.6088613271713257,
+                "min_total_time": 0.1461646556854248,
+                "max_total_time": 1.8971188068389893,
+                "avg_cache_hit_rate": 1.0
+              }
+            },
+            "validation_result": {
+              "valid": false,
+              "issues": [
+                "Missing field: days",
+                "Days count mismatch: expected 2, got 0"
+              ]
+            },
+            "result": {
+              "destination": "Paris",
+              "version": "v13.0-stable-semantic",
+              "itinerary_id": "d69b7f0c-6881-41b1-8876-be9002a3f05d",
+              "_backend_ms": 146.1646556854248,
+              "_attractions_discovered": 10,
+              "performance": {
+                "timestamp": "2026-03-05T18:21:42.674880",
+                "cache_stats": {
+                  "hit_rate": 1.0,
+                  "total_requests": 3,
+                  "hits": 3,
+                  "misses": 0
+                },
+                "stage_stats": {
+                  "semantic_search": {
+                    "count": 3,
+                    "avg_time": 0.12215034166971843,
+                    "min_time": 0.003720521926879883,
+                    "max_time": 0.3533358573913574,
+                    "total_time": 0.3664510250091553
+                  },
+                  "poi_intelligence_processing": {
+                    "count": 4,
+                    "avg_time": 0.0005255937576293945,
+                    "min_time": 0.0,
+                    "max_time": 0.0010025501251220703,
+                    "total_time": 0.002102375030517578
+                  },
+                  "wiki_scoring": {
+                    "count": 4,
+                    "avg_time": 0.002105236053466797,
+                    "min_time": 0.0,
+                    "max_time": 0.003908872604370117,
+                    "total_time": 0.008420944213867188
+                  },
+                  "authority_scoring": {
+                    "count": 4,
+                    "avg_time": 0.0036058425903320312,
+                    "min_time": 0.002002716064453125,
+                    "max_time": 0.004803180694580078,
+                    "total_time": 0.014423370361328125
+                  },
+                  "landmark_injection": {
+                    "count": 4,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  },
+                  "diversity_guard": {
+                    "count": 4,
+                    "avg_time": 0.0010952949523925781,
+                    "min_time": 0.0,
+                    "max_time": 0.003846406936645508,
+                    "total_time": 0.0043811798095703125
+                  },
+                  "restaurant_selection": {
+                    "count": 4,
+                    "avg_time": 0.0006818771362304688,
+                    "min_time": 0.0,
+                    "max_time": 0.001064300537109375,
+                    "total_time": 0.002727508544921875
+                  },
+                  "route_optimization": {
+                    "count": 4,
+                    "avg_time": 0.4887796640396118,
+                    "min_time": 0.1328754425048828,
+                    "max_time": 1.5288703441619873,
+                    "total_time": 1.9551186561584473
+                  },
+                  "experience_injection": {
+                    "count": 4,
+                    "avg_time": 0.00010454654693603516,
+                    "min_time": 0.0,
+                    "max_time": 0.0004181861877441406,
+                    "total_time": 0.0004181861877441406
+                  },
+                  "osm_fetch": {
+                    "count": 13,
+                    "avg_time": 0.9285169564760648,
+                    "min_time": 0.0,
+                    "max_time": 1.5155134201049805,
+                    "total_time": 12.070720434188843
+                  },
+                  "smart_limiting": {
+                    "count": 13,
+                    "avg_time": 0.00047280238224909856,
+                    "min_time": 0.0,
+                    "max_time": 0.001744985580444336,
+                    "total_time": 0.006146430969238281
+                  },
+                  "poi_id_stabilization": {
+                    "count": 13,
+                    "avg_time": 0.0005076114947979266,
+                    "min_time": 0.0,
+                    "max_time": 0.004388093948364258,
+                    "total_time": 0.006598949432373047
+                  },
+                  "semantic_index_build": {
+                    "count": 1,
+                    "avg_time": 0.07279109954833984,
+                    "min_time": 0.07279109954833984,
+                    "max_time": 0.07279109954833984,
+                    "total_time": 0.07279109954833984
+                  }
+                },
+                "vector_stats": {
+                  "search_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_load_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_build_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "route_stats": {
+                  "optimization_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "poi_count": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "distance": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "request_stats": {
+                  "total_requests": 3,
+                  "successful_requests": 3,
+                  "success_rate": 1.0,
+                  "avg_total_time": 0.7630935509999593,
+                  "min_total_time": 0.16386127471923828,
+                  "max_total_time": 1.8971188068389893,
+                  "avg_cache_hit_rate": 1.0
+                }
+              },
+              "validation": {
+                "valid": false,
+                "error": "Invalid days structure",
+                "retry": false
+              }
+            }
+          },
+          {
+            "run_number": 3,
+            "success": true,
+            "duration": 0.15087389945983887,
+            "expected_behavior": "vector index cache hit",
+            "expected_time_range": [
+              0.1,
+              1.0
+            ],
+            "cache_states": {
+              "city_index_exists": true,
+              "vector_index_exists": true,
+              "city_index_loaded": true,
+              "vector_index_loaded": true
+            },
+            "performance_metrics": {
+              "timestamp": "2026-03-05T18:21:43.833440",
+              "cache_stats": {
+                "hit_rate": 1.0,
+                "total_requests": 5,
+                "hits": 5,
+                "misses": 0
+              },
+              "stage_stats": {
+                "semantic_search": {
+                  "count": 4,
+                  "avg_time": 0.09161275625228882,
+                  "min_time": 0.0,
+                  "max_time": 0.3533358573913574,
+                  "total_time": 0.3664510250091553
+                },
+                "poi_intelligence_processing": {
+                  "count": 5,
+                  "avg_time": 0.0004204750061035156,
+                  "min_time": 0.0,
+                  "max_time": 0.0010025501251220703,
+                  "total_time": 0.002102375030517578
+                },
+                "wiki_scoring": {
+                  "count": 5,
+                  "avg_time": 0.0016841888427734375,
+                  "min_time": 0.0,
+                  "max_time": 0.003908872604370117,
+                  "total_time": 0.008420944213867188
+                },
+                "authority_scoring": {
+                  "count": 5,
+                  "avg_time": 0.002884674072265625,
+                  "min_time": 0.0,
+                  "max_time": 0.004803180694580078,
+                  "total_time": 0.014423370361328125
+                },
+                "landmark_injection": {
+                  "count": 5,
+                  "avg_time": 0.0,
+                  "min_time": 0.0,
+                  "max_time": 0.0,
+                  "total_time": 0.0
+                },
+                "diversity_guard": {
+                  "count": 5,
+                  "avg_time": 0.0025287151336669924,
+                  "min_time": 0.0,
+                  "max_time": 0.008262395858764648,
+                  "total_time": 0.012643575668334961
+                },
+                "restaurant_selection": {
+                  "count": 5,
+                  "avg_time": 0.000545501708984375,
+                  "min_time": 0.0,
+                  "max_time": 0.001064300537109375,
+                  "total_time": 0.002727508544921875
+                },
+                "route_optimization": {
+                  "count": 5,
+                  "avg_time": 0.4183647155761719,
+                  "min_time": 0.1328754425048828,
+                  "max_time": 1.5288703441619873,
+                  "total_time": 2.0918235778808594
+                },
+                "experience_injection": {
+                  "count": 5,
+                  "avg_time": 8.363723754882813e-05,
+                  "min_time": 0.0,
+                  "max_time": 0.0004181861877441406,
+                  "total_time": 0.0004181861877441406
+                },
+                "osm_fetch": {
+                  "count": 13,
+                  "avg_time": 0.9285169564760648,
+                  "min_time": 0.0,
+                  "max_time": 1.5155134201049805,
+                  "total_time": 12.070720434188843
+                },
+                "smart_limiting": {
+                  "count": 13,
+                  "avg_time": 0.00047280238224909856,
+                  "min_time": 0.0,
+                  "max_time": 0.001744985580444336,
+                  "total_time": 0.006146430969238281
+                },
+                "poi_id_stabilization": {
+                  "count": 13,
+                  "avg_time": 0.0005076114947979266,
+                  "min_time": 0.0,
+                  "max_time": 0.004388093948364258,
+                  "total_time": 0.006598949432373047
+                },
+                "semantic_index_build": {
+                  "count": 1,
+                  "avg_time": 0.07279109954833984,
+                  "min_time": 0.07279109954833984,
+                  "max_time": 0.07279109954833984,
+                  "total_time": 0.07279109954833984
+                }
+              },
+              "vector_stats": {
+                "search_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "index_load_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "index_build_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              },
+              "route_stats": {
+                "optimization_time": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "poi_count": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                },
+                "distance": {
+                  "count": 0,
+                  "avg": 0.0,
+                  "min": 0.0,
+                  "max": 0.0
+                }
+              },
+              "request_stats": {
+                "total_requests": 5,
+                "successful_requests": 5,
+                "success_rate": 1.0,
+                "avg_total_time": 0.5172638416290283,
+                "min_total_time": 0.1461646556854248,
+                "max_total_time": 1.8971188068389893,
+                "avg_cache_hit_rate": 1.0
+              }
+            },
+            "validation_result": {
+              "valid": false,
+              "issues": [
+                "Missing field: days",
+                "Days count mismatch: expected 2, got 0"
+              ]
+            },
+            "result": {
+              "destination": "Paris",
+              "version": "v13.0-stable-semantic",
+              "itinerary_id": "98f462e5-ca02-4d47-97d0-bc8c96e94483",
+              "_backend_ms": 150.87389945983887,
+              "_attractions_discovered": 10,
+              "performance": {
+                "timestamp": "2026-03-05T18:21:43.828564",
+                "cache_stats": {
+                  "hit_rate": 1.0,
+                  "total_requests": 4,
+                  "hits": 4,
+                  "misses": 0
+                },
+                "stage_stats": {
+                  "semantic_search": {
+                    "count": 4,
+                    "avg_time": 0.09161275625228882,
+                    "min_time": 0.0,
+                    "max_time": 0.3533358573913574,
+                    "total_time": 0.3664510250091553
+                  },
+                  "poi_intelligence_processing": {
+                    "count": 5,
+                    "avg_time": 0.0004204750061035156,
+                    "min_time": 0.0,
+                    "max_time": 0.0010025501251220703,
+                    "total_time": 0.002102375030517578
+                  },
+                  "wiki_scoring": {
+                    "count": 5,
+                    "avg_time": 0.0016841888427734375,
+                    "min_time": 0.0,
+                    "max_time": 0.003908872604370117,
+                    "total_time": 0.008420944213867188
+                  },
+                  "authority_scoring": {
+                    "count": 5,
+                    "avg_time": 0.002884674072265625,
+                    "min_time": 0.0,
+                    "max_time": 0.004803180694580078,
+                    "total_time": 0.014423370361328125
+                  },
+                  "landmark_injection": {
+                    "count": 5,
+                    "avg_time": 0.0,
+                    "min_time": 0.0,
+                    "max_time": 0.0,
+                    "total_time": 0.0
+                  },
+                  "diversity_guard": {
+                    "count": 5,
+                    "avg_time": 0.0025287151336669924,
+                    "min_time": 0.0,
+                    "max_time": 0.008262395858764648,
+                    "total_time": 0.012643575668334961
+                  },
+                  "restaurant_selection": {
+                    "count": 5,
+                    "avg_time": 0.000545501708984375,
+                    "min_time": 0.0,
+                    "max_time": 0.001064300537109375,
+                    "total_time": 0.002727508544921875
+                  },
+                  "route_optimization": {
+                    "count": 5,
+                    "avg_time": 0.4183647155761719,
+                    "min_time": 0.1328754425048828,
+                    "max_time": 1.5288703441619873,
+                    "total_time": 2.0918235778808594
+                  },
+                  "experience_injection": {
+                    "count": 5,
+                    "avg_time": 8.363723754882813e-05,
+                    "min_time": 0.0,
+                    "max_time": 0.0004181861877441406,
+                    "total_time": 0.0004181861877441406
+                  },
+                  "osm_fetch": {
+                    "count": 13,
+                    "avg_time": 0.9285169564760648,
+                    "min_time": 0.0,
+                    "max_time": 1.5155134201049805,
+                    "total_time": 12.070720434188843
+                  },
+                  "smart_limiting": {
+                    "count": 13,
+                    "avg_time": 0.00047280238224909856,
+                    "min_time": 0.0,
+                    "max_time": 0.001744985580444336,
+                    "total_time": 0.006146430969238281
+                  },
+                  "poi_id_stabilization": {
+                    "count": 13,
+                    "avg_time": 0.0005076114947979266,
+                    "min_time": 0.0,
+                    "max_time": 0.004388093948364258,
+                    "total_time": 0.006598949432373047
+                  },
+                  "semantic_index_build": {
+                    "count": 1,
+                    "avg_time": 0.07279109954833984,
+                    "min_time": 0.07279109954833984,
+                    "max_time": 0.07279109954833984,
+                    "total_time": 0.07279109954833984
+                  }
+                },
+                "vector_stats": {
+                  "search_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_load_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "index_build_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "route_stats": {
+                  "optimization_time": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "poi_count": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  },
+                  "distance": {
+                    "count": 0,
+                    "avg": 0.0,
+                    "min": 0.0,
+                    "max": 0.0
+                  }
+                },
+                "request_stats": {
+                  "total_requests": 4,
+                  "successful_requests": 4,
+                  "success_rate": 1.0,
+                  "avg_total_time": 0.6088613271713257,
+                  "min_total_time": 0.1461646556854248,
+                  "max_total_time": 1.8971188068389893,
+                  "avg_cache_hit_rate": 1.0
+                }
+              },
+              "validation": {
+                "valid": false,
+                "error": "Invalid days structure",
+                "retry": false
+              }
+            }
+          }
+        ],
+        "sequence_statistics": {
+          "total_runs": 3,
+          "successful_runs": 3,
+          "success_rate": 1.0,
+          "duration_stats": {
+            "first_run": 0.2283005714416504,
+            "second_run": 0.14700889587402344,
+            "third_run": 0.15087389945983887,
+            "min_duration": 0.14700889587402344,
+            "max_duration": 0.2283005714416504,
+            "avg_duration": 0.17539445559183756
+          },
+          "cache_improvement": {
+            "first_to_second": 35.60730271251366,
+            "second_to_third": -2.62909503730133,
+            "total_improvement": 33.91435750374388
+          },
+          "target_achieved": true
+        },
+        "validation_report": {
+          "cache_effectiveness": {
+            "effective": false,
+            "speed_improvement_percent": 33.91435750374388,
+            "time_saved_seconds": 0.07742667198181152,
+            "target_achieved": true,
+            "final_duration": 0.15087389945983887,
+            "initial_duration": 0.2283005714416504
+          },
+          "performance_analysis": {
+            "trend": "stable",
+            "slope": -0.03871333599090576,
+            "consistency": false,
+            "variation_coefficient": 0.2614608105216181
+          },
+          "behavior_validation": {
+            "run_1_osm_build": false,
+            "run_2_city_cache": true,
+            "run_3_vector_cache": true,
+            "overall_valid": false
+          },
+          "overall_assessment": {
+            "overall_score": 0.5847858937593597,
+            "grade": "D (Poor)",
+            "score_components": {
+              "success_rate": 1.0,
+              "improvement": 0.3391435750374388,
+              "target_achieved": 1.0,
+              "cache_effective": 0.0
+            },
+            "production_ready": false
+          },
+          "recommendations": [
+            "Cache improvement is minimal. Review caching strategy implementation.",
+            "Cache system not working effectively. Debug cache loading and saving."
+          ]
+        }
+      }
+    }
+  },
+  "overall_success": true,
+  "production_ready": false,
+  "recommendations": [],
+  "end_time": "2026-03-05T18:21:44.839438",
+  "total_duration": 18.119893550872803
+}

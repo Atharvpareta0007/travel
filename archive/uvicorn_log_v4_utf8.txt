@@ -1,0 +1,13 @@
+﻿python : INFO:     Started server process [26068]
+At line:1 char:1
++ python -m uvicorn api_service:app --host 0.0.0.0 --port 8002 > uvicor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Started server process 
+    [26068]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8002 (Press CTRL+C to quit)
+2026-02-27 18:02:27,155 INFO Overpass Cache HIT for Varanasi
+2026-02-27 18:02:27,581 INFO Restaurant candidates: 135

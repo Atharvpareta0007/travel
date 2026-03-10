@@ -1,0 +1,6565 @@
+{
+  "city": "Accra",
+  "fetched_at": "2026-03-06T15:37:30.170722",
+  "pois": [
+    {
+      "name": "Cantonment Mosque",
+      "category": "temple",
+      "lat": 5.5716603,
+      "lon": -0.180591,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "cantonment mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Garrison Methodist Presbyterian Church",
+      "category": "temple",
+      "lat": 5.5930333,
+      "lon": -0.1577828,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "garrison methodist presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ The King",
+      "category": "temple",
+      "lat": 5.5794249,
+      "lon": -0.185283,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ the king",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dansoman Market",
+      "category": "market",
+      "lat": 5.5415027,
+      "lon": -0.2651775,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "dansoman market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kwame Nkrumah Interchange",
+      "category": "monument",
+      "lat": 5.5695876,
+      "lon": -0.2153479,
+      "osm_tags": {
+        "historic": "monument",
+        "wikidata": "Q16733745",
+        "wikipedia": "en:Kwame Nkrumah Interchange"
+      },
+      "_normalized_name": "kwame nkrumah interchange",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5748,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Faith Comunity Congregation Kokomlemle",
+      "category": "temple",
+      "lat": 5.5735362,
+      "lon": -0.2060876,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "faith comunity congregation kokomlemle",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Charity Baptist Church",
+      "category": "temple",
+      "lat": 5.6081848,
+      "lon": -0.2074219,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "charity baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assemblies of God Church",
+      "category": "temple",
+      "lat": 5.5680325,
+      "lon": -0.1886463,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "assemblies of god church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Prince Emmanuel SDA Church",
+      "category": "temple",
+      "lat": 5.5689871,
+      "lon": -0.1888509,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "prince emmanuel sda church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. James Catholic Church",
+      "category": "temple",
+      "lat": 5.5610087,
+      "lon": -0.1782856,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st james catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost",
+      "category": "temple",
+      "lat": 5.6038769,
+      "lon": -0.2146224,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana Abelenkpe",
+      "category": "temple",
+      "lat": 5.60702,
+      "lon": -0.2204273,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana abelenkpe",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Abelenkpe central mosque",
+      "category": "temple",
+      "lat": 5.6085363,
+      "lon": -0.2209944,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "abelenkpe central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Emmanuel Temple Accra",
+      "category": "temple",
+      "lat": 5.5717951,
+      "lon": -0.1985559,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "emmanuel temple accra",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Jesus Christ of Latter-day Saints",
+      "category": "temple",
+      "lat": 5.5774811,
+      "lon": -0.2740971,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of jesus christ of latterday saints",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Risen Christ Church",
+      "category": "temple",
+      "lat": 5.5723493,
+      "lon": -0.1697982,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "risen christ church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Marina Mall",
+      "category": "market",
+      "lat": 5.6030994,
+      "lon": -0.1761787,
+      "osm_tags": {
+        "shop": "mall",
+        "wikidata": "Q20088945"
+      },
+      "_normalized_name": "marina mall",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Naa Amadro II Queen Mother of the Ga Paramount Stool",
+      "category": "castle",
+      "lat": 5.5304886,
+      "lon": -0.2630487,
+      "osm_tags": {
+        "historic": "castle"
+      },
+      "_normalized_name": "naa amadro ii queen mother of the ga paramount stool",
+      "_wiki_authority": 0.255,
+      "_osm_importance": 0.4324,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Bread of Life Methodist Church",
+      "category": "temple",
+      "lat": 5.5367635,
+      "lon": -0.2653189,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bread of life methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chantan New Market",
+      "category": "market",
+      "lat": 5.6081302,
+      "lon": -0.2564115,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "chantan new market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of Christ",
+      "category": "temple",
+      "lat": 5.6108891,
+      "lon": -0.254013,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of christ",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kisseman Market",
+      "category": "market",
+      "lat": 5.6392602,
+      "lon": -0.2138419,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "kisseman market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mount Sinai Methodist Church",
+      "category": "temple",
+      "lat": 5.6107779,
+      "lon": -0.2538081,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mount sinai methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pure Fire Miracles Ministries International",
+      "category": "temple",
+      "lat": 5.6382787,
+      "lon": -0.2119595,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "+233 30 297 5545",
+        "website": "https://www.purefiremiraclesministries.org"
+      },
+      "_normalized_name": "pure fire miracles ministries international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sabon Zongo Market",
+      "category": "market",
+      "lat": 5.5523258,
+      "lon": -0.2376556,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "sabon zongo market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Pauls Catholic Church",
+      "category": "temple",
+      "lat": 5.5855252,
+      "lon": -0.2133302,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st pauls catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Main Market",
+      "category": "market",
+      "lat": 5.5607756,
+      "lon": -0.1569241,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "la main market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Pauls Anglican Church",
+      "category": "temple",
+      "lat": 5.5577992,
+      "lon": -0.160709,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st pauls anglican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Anthony Angelican Church",
+      "category": "temple",
+      "lat": 5.6093739,
+      "lon": -0.2133535,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st anthony angelican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "W.E.B Du Bois Center",
+      "category": "museum",
+      "lat": 5.5822107,
+      "lon": -0.1709977,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "web du bois center",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Glorious Light of Salvation Chapel",
+      "category": "temple",
+      "lat": 5.5912667,
+      "lon": -0.2539721,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "glorious light of salvation chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Obetsebi",
+      "category": "monument",
+      "lat": 5.5613751,
+      "lon": -0.2293665,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "obetsebi",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Seventh Days Adventist",
+      "category": "temple",
+      "lat": 5.5946693,
+      "lon": -0.1579397,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "seventh days adventist",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church Shiashie",
+      "category": "temple",
+      "lat": 5.6314792,
+      "lon": -0.1697842,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church shiashie",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Monica Anglican Church",
+      "category": "temple",
+      "lat": 5.5715355,
+      "lon": -0.2404823,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st monica anglican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Apostolic Church HQ",
+      "category": "temple",
+      "lat": 5.5714,
+      "lon": -0.2373335,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "apostolic church hq",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Grace Chapel International",
+      "category": "temple",
+      "lat": 5.5690751,
+      "lon": -0.2435699,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "grace chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jehovah witness's Hall Kwashiebu",
+      "category": "temple",
+      "lat": 5.6031264,
+      "lon": -0.2653324,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jehovah witnesss hall kwashiebu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Odoornaa Market",
+      "category": "market",
+      "lat": 5.5686389,
+      "lon": -0.2168619,
+      "osm_tags": {
+        "amenity": "marketplace",
+        "opening_hours": "06:00-22:00"
+      },
+      "_normalized_name": "odoornaa market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Lapaz Street Market",
+      "category": "market",
+      "lat": 5.60747,
+      "lon": -0.2480086,
+      "osm_tags": {
+        "amenity": "marketplace",
+        "opening_hours": "Mo-Su,PH 04:00+"
+      },
+      "_normalized_name": "lapaz street market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Peace Chapel",
+      "category": "temple",
+      "lat": 5.6029698,
+      "lon": -0.2557148,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "peace chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "LightHouse Chapel - Darkuman",
+      "category": "temple",
+      "lat": 5.6005532,
+      "lon": -0.2555963,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "lighthouse chapel darkuman",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of the Nazarene",
+      "category": "temple",
+      "lat": 5.5873067,
+      "lon": -0.1908539,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of the nazarene",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shalom Shopping Mall",
+      "category": "market",
+      "lat": 5.6206675,
+      "lon": -0.2277024,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "shalom shopping mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of Christ Dzorwulu",
+      "category": "temple",
+      "lat": 5.6136134,
+      "lon": -0.194866,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of christ dzorwulu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Love Community Chapel",
+      "category": "temple",
+      "lat": 5.5770049,
+      "lon": -0.2347429,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "love community chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Dzorwulu",
+      "category": "temple",
+      "lat": 5.6100254,
+      "lon": -0.2032263,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost dzorwulu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Methodist Church Ghana Bethany Society Dzorwulu",
+      "category": "temple",
+      "lat": 5.6099328,
+      "lon": -0.206784,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the methodist church ghana bethany society dzorwulu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church Abelenkpe",
+      "category": "temple",
+      "lat": 5.6099421,
+      "lon": -0.2209868,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church abelenkpe",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "New Convenant Baptist Church Abelenkpe",
+      "category": "temple",
+      "lat": 5.6078098,
+      "lon": -0.2209323,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "new convenant baptist church abelenkpe",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Providence Baptist Church",
+      "category": "temple",
+      "lat": 5.640931,
+      "lon": -0.2124208,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "providence baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church Kotobabi",
+      "category": "temple",
+      "lat": 5.5970219,
+      "lon": -0.2056076,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church kotobabi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kingdom Hall of Jehovah's Witnesses",
+      "category": "temple",
+      "lat": 5.5923851,
+      "lon": -0.2072325,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kingdom hall of jehovahs witnesses",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Live Glory Ministries Kotobabi",
+      "category": "temple",
+      "lat": 5.5928718,
+      "lon": -0.2104139,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "live glory ministries kotobabi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Kotobabi",
+      "category": "temple",
+      "lat": 5.6003219,
+      "lon": -0.2056637,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost kotobabi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Methodist-Presby Church",
+      "category": "temple",
+      "lat": 5.5741921,
+      "lon": -0.1201708,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "methodistpresby church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christian Revival Outreach Church",
+      "category": "temple",
+      "lat": 5.6258515,
+      "lon": -0.1484391,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christian revival outreach church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Accra Brewery Limited",
+      "category": "attraction",
+      "lat": 5.6327747,
+      "lon": -0.235134,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q4672813",
+        "wikipedia": "en:Accra Brewery Limited"
+      },
+      "_normalized_name": "accra brewery limited",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Wonda World Estate",
+      "category": "attraction",
+      "lat": 5.5635787,
+      "lon": -0.1943891,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "wonda world estate",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church Adabraka Official Town",
+      "category": "temple",
+      "lat": 5.556512,
+      "lon": -0.2177177,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church adabraka official town",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church Adabraka",
+      "category": "temple",
+      "lat": 5.5644224,
+      "lon": -0.2086687,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church adabraka",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Adabaka",
+      "category": "temple",
+      "lat": 5.5576711,
+      "lon": -0.2143359,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost adabaka",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Greater Works Baptist Church",
+      "category": "temple",
+      "lat": 5.6186748,
+      "lon": -0.2261296,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "greater works baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "International Central Gospel Church Achimota Abofu",
+      "category": "temple",
+      "lat": 5.6185483,
+      "lon": -0.2277502,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "international central gospel church achimota abofu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Methodist Church Ghana Abofu Preaching Post",
+      "category": "temple",
+      "lat": 5.6169762,
+      "lon": -0.2263062,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the methodist church ghana abofu preaching post",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St Maurice Catholic Church",
+      "category": "temple",
+      "lat": 5.5619045,
+      "lon": -0.1514601,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st maurice catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Potter's Family Chapel",
+      "category": "temple",
+      "lat": 5.5300308,
+      "lon": -0.2614589,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7",
+        "phone": "+233243956070",
+        "website": "https://pottersfamilychapel.org/"
+      },
+      "_normalized_name": "potters family chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.5146,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Metro TV",
+      "category": "attraction",
+      "lat": 5.5718997,
+      "lon": -0.1761712,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "metro tv",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Villa Ponte Rosa",
+      "category": "attraction",
+      "lat": 5.5559409,
+      "lon": -0.1730815,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "villa ponte rosa",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Barnabas Church",
+      "category": "temple",
+      "lat": 5.5499594,
+      "lon": -0.1865591,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st barnabas church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Word of Testimony Church",
+      "category": "attraction",
+      "lat": 5.5783546,
+      "lon": -0.2803335,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "word of testimony church",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Fountain Gate Chapel",
+      "category": "temple",
+      "lat": 5.5694046,
+      "lon": -0.2439927,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "fountain gate chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mallam Junction",
+      "category": "attraction",
+      "lat": 5.5710149,
+      "lon": -0.2855065,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "mallam junction",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Trinity Presbyterian Church",
+      "category": "temple",
+      "lat": 5.5946053,
+      "lon": -0.2695356,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "trinity presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Joyful Life Ministry",
+      "category": "temple",
+      "lat": 5.5988266,
+      "lon": -0.2699017,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "joyful life ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presby Church",
+      "category": "temple",
+      "lat": 5.601093,
+      "lon": -0.235809,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presby church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Augustine Anglican Church",
+      "category": "temple",
+      "lat": 5.5499425,
+      "lon": -0.2639812,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st augustine anglican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICGC Possibility Worship Temple",
+      "category": "temple",
+      "lat": 5.5530556,
+      "lon": -0.2704024,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icgc possibility worship temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of the wailing banshees",
+      "category": "temple",
+      "lat": 5.5590635,
+      "lon": -0.1812607,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of the wailing banshees",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "AIC",
+      "category": "temple",
+      "lat": 5.5637321,
+      "lon": -0.2327446,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "aic",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Evangelist Temple",
+      "category": "temple",
+      "lat": 5.5678824,
+      "lon": -0.243099,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "evangelist temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICGC Believer's Temple",
+      "category": "temple",
+      "lat": 5.577022,
+      "lon": -0.1446523,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icgc believers temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gispel Yield Ministry",
+      "category": "temple",
+      "lat": 5.5659016,
+      "lon": -0.2403858,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gispel yield ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Impact Peace Ministry",
+      "category": "temple",
+      "lat": 5.5656568,
+      "lon": -0.2401291,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "impact peace ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jehovah Witness Kingdom Hall B",
+      "category": "temple",
+      "lat": 5.564576,
+      "lon": -0.2389481,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jehovah witness kingdom hall b",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Holy Sacred",
+      "category": "temple",
+      "lat": 5.5650048,
+      "lon": -0.2388749,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy sacred",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mataheko Central Mosque",
+      "category": "temple",
+      "lat": 5.5650496,
+      "lon": -0.2389494,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mataheko central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christian Divine Church",
+      "category": "temple",
+      "lat": 5.5637407,
+      "lon": -0.2383338,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christian divine church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Maroun's Church",
+      "category": "temple",
+      "lat": 5.5626501,
+      "lon": -0.1813368,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st marouns church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calvary Temple Ministry International",
+      "category": "temple",
+      "lat": 5.5664723,
+      "lon": -0.2406995,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "calvary temple ministry international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Seraphim EP Church, Ghana",
+      "category": "temple",
+      "lat": 5.5671524,
+      "lon": -0.2409089,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "seraphim ep church ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Pentecostal Church",
+      "category": "temple",
+      "lat": 5.6133388,
+      "lon": -0.2280502,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ pentecostal church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Eckankar",
+      "category": "temple",
+      "lat": 5.6372409,
+      "lon": -0.1737662,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "eckankar",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ the Good Shepherd Church",
+      "category": "temple",
+      "lat": 5.642143,
+      "lon": -0.1750993,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ the good shepherd church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tebibiano Mosque",
+      "category": "temple",
+      "lat": 5.5952906,
+      "lon": -0.1227568,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "tebibiano mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Evangelical Presbyterian Church, Ghana",
+      "category": "temple",
+      "lat": 5.5565062,
+      "lon": -0.2700564,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "evangelical presbyterian church ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bethel Baptist Church",
+      "category": "temple",
+      "lat": 5.5654845,
+      "lon": -0.2697101,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bethel baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dansoman Baptist Church",
+      "category": "temple",
+      "lat": 5.5582532,
+      "lon": -0.2675944,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "dansoman baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Conquerors Chapel International",
+      "category": "temple",
+      "lat": 5.557258,
+      "lon": -0.2726982,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "conquerors chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana",
+      "category": "temple",
+      "lat": 5.555302,
+      "lon": -0.272605,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hindu Monastery of Africa",
+      "category": "temple",
+      "lat": 5.5792479,
+      "lon": -0.265013,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "wikidata": "Q45905912"
+      },
+      "_normalized_name": "hindu monastery of africa",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4565,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Nima Market",
+      "category": "market",
+      "lat": 5.5802503,
+      "lon": -0.1990065,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "nima market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Family Congregation Presby",
+      "category": "temple",
+      "lat": 5.5919814,
+      "lon": -0.230502,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ family congregation presby",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost, South La Estates",
+      "category": "temple",
+      "lat": 5.5580038,
+      "lon": -0.1598342,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost south la estates",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Abeka Central",
+      "category": "temple",
+      "lat": 5.6029062,
+      "lon": -0.2426305,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost abeka central",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kings Church, Ghana",
+      "category": "temple",
+      "lat": 5.6008015,
+      "lon": -0.2395345,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kings church ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assemblies of God",
+      "category": "temple",
+      "lat": 5.6074375,
+      "lon": -0.1943921,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "assemblies of god",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Abelenkpe Methodist Church (Immanuel Society)",
+      "category": "temple",
+      "lat": 5.6031615,
+      "lon": -0.2144004,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su 07:20-12:30"
+      },
+      "_normalized_name": "abelenkpe methodist church immanuel society",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The City of Living God Ministries",
+      "category": "temple",
+      "lat": 5.6081108,
+      "lon": -0.2383666,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the city of living god ministries",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICGC",
+      "category": "temple",
+      "lat": 5.6130884,
+      "lon": -0.24519,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icgc",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Apostolic Revival Church",
+      "category": "temple",
+      "lat": 5.5786422,
+      "lon": -0.2474988,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "apostolic revival church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assemblies of God, Ghana (Atico branch)",
+      "category": "temple",
+      "lat": 5.5772326,
+      "lon": -0.2484364,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "assemblies of god ghana atico branch",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Seventh Day Adventist Church",
+      "category": "temple",
+      "lat": 5.5784786,
+      "lon": -0.2476489,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0302240319"
+      },
+      "_normalized_name": "seventh day adventist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nsawam Road Church of Christ",
+      "category": "temple",
+      "lat": 5.5733095,
+      "lon": -0.2168191,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "nsawam road church of christ",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hajj Village",
+      "category": "temple",
+      "lat": 5.6129027,
+      "lon": -0.1732315,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hajj village",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Prince of Peace Methodist church",
+      "category": "temple",
+      "lat": 5.6214149,
+      "lon": -0.2607897,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "prince of peace methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calvary Christian Centre - Apenkwa",
+      "category": "temple",
+      "lat": 5.609067,
+      "lon": -0.2369711,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "calvary christian centre apenkwa",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Anthony Catholic Church, Fishpond - New Achimota",
+      "category": "temple",
+      "lat": 5.6197631,
+      "lon": -0.2497306,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su 07:00-10:00; Fr 06:00-07:00; Tu 19:00-20:00"
+      },
+      "_normalized_name": "st anthony catholic church fishpond new achimota",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Theresa Roman Catholic Church",
+      "category": "temple",
+      "lat": 5.5717399,
+      "lon": -0.2310924,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st theresa roman catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Emmanuel Gospel Ministry",
+      "category": "temple",
+      "lat": 5.5986022,
+      "lon": -0.2346423,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "emmanuel gospel ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Believer's Chapel",
+      "category": "temple",
+      "lat": 5.6107686,
+      "lon": -0.250289,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "believers chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Saint Mark Coptic Christian Church of Egypt",
+      "category": "temple",
+      "lat": 5.61203,
+      "lon": -0.2309464,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "saint mark coptic christian church of egypt",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sacred Heart Roman Catholic Church",
+      "category": "temple",
+      "lat": 5.5451026,
+      "lon": -0.2148139,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sacred heart roman catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SDA",
+      "category": "temple",
+      "lat": 5.5717874,
+      "lon": -0.2548965,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0302315232"
+      },
+      "_normalized_name": "sda",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bethel Methodist Church",
+      "category": "temple",
+      "lat": 5.5966017,
+      "lon": -0.1971544,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bethel methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jesus Saves Prayer Center",
+      "category": "temple",
+      "lat": 5.6161844,
+      "lon": -0.2481732,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0267879135"
+      },
+      "_normalized_name": "jesus saves prayer center",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "KVCCI",
+      "category": "temple",
+      "lat": 5.6172137,
+      "lon": -0.2482867,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su 6:30-7:30",
+        "phone": "0246113558"
+      },
+      "_normalized_name": "kvcci",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Asere Sub Division",
+      "category": "temple",
+      "lat": 5.6175234,
+      "lon": -0.2421606,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7",
+        "phone": "0555177576"
+      },
+      "_normalized_name": "asere sub division",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Watered Garden Chapel",
+      "category": "temple",
+      "lat": 5.5578125,
+      "lon": -0.2654681,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "watered garden chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calvary Baptist Church",
+      "category": "temple",
+      "lat": 5.6164553,
+      "lon": -0.2371694,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Sa 09:00-17:00"
+      },
+      "_normalized_name": "calvary baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Praise Tower Chapel",
+      "category": "temple",
+      "lat": 5.6167112,
+      "lon": -0.2403816,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0246554410"
+      },
+      "_normalized_name": "praise tower chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Victory Chapel Church International",
+      "category": "temple",
+      "lat": 5.6107046,
+      "lon": -0.2366572,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "_normalized_name": "victory chapel church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Leaders Light International",
+      "category": "temple",
+      "lat": 5.6115917,
+      "lon": -0.238797,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "leaders light international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Positive Gospel International Church",
+      "category": "temple",
+      "lat": 5.6097335,
+      "lon": -0.2385096,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0244166199"
+      },
+      "_normalized_name": "positive gospel international church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Faith and Hope Chapel International",
+      "category": "temple",
+      "lat": 5.6155908,
+      "lon": -0.2363026,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Fr 18:00-20:00; Su 08:00-12:00",
+        "phone": "0276937658"
+      },
+      "_normalized_name": "faith and hope chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cross Gates Ministries",
+      "category": "temple",
+      "lat": 5.6093824,
+      "lon": -0.2393564,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7",
+        "phone": "0244494525"
+      },
+      "_normalized_name": "cross gates ministries",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Emmanuel Power Sanctuary International",
+      "category": "temple",
+      "lat": 5.6115621,
+      "lon": -0.2398917,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "emmanuel power sanctuary international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Action Chapel International",
+      "category": "temple",
+      "lat": 5.6117373,
+      "lon": -0.2448051,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "action chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christian Praise Family Chapel",
+      "category": "temple",
+      "lat": 5.609266,
+      "lon": -0.2403107,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0561788411"
+      },
+      "_normalized_name": "christian praise family chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Reigners Chapel International",
+      "category": "temple",
+      "lat": 5.6119174,
+      "lon": -0.2449365,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "reigners chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "New Life SDA Church",
+      "category": "temple",
+      "lat": 5.5684001,
+      "lon": -0.2161686,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "new life sda church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Liberal Catholic Church in Ghana",
+      "category": "temple",
+      "lat": 5.556211,
+      "lon": -0.1735658,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0302764721"
+      },
+      "_normalized_name": "the liberal catholic church in ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ-Citadel International Church",
+      "category": "temple",
+      "lat": 5.6194559,
+      "lon": -0.2436773,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christcitadel international church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "AME ZIon Church",
+      "category": "temple",
+      "lat": 5.5315826,
+      "lon": -0.2384868,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ame zion church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Eagle of International Ministries",
+      "category": "temple",
+      "lat": 5.6268736,
+      "lon": -0.1836684,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the eagle of international ministries",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Memory Lane Art Park",
+      "category": "park",
+      "lat": 5.6000395,
+      "lon": -0.1797975,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "memory lane art park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Odefo Mensah Church",
+      "category": "temple",
+      "lat": 5.5693453,
+      "lon": -0.2510253,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "odefo mensah church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Open Door Assemblies of God Church",
+      "category": "temple",
+      "lat": 5.5707648,
+      "lon": -0.2502957,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "open door assemblies of god church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bethel Assemblies of God",
+      "category": "temple",
+      "lat": 5.591824,
+      "lon": -0.2561191,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bethel assemblies of god",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Catherine Roman Catholic Church",
+      "category": "temple",
+      "lat": 5.5925013,
+      "lon": -0.1504762,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st catherine roman catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Pentagon Temple",
+      "category": "temple",
+      "lat": 5.5737413,
+      "lon": -0.1296587,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the pentagon temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calvary Apostolic Revival Church",
+      "category": "temple",
+      "lat": 5.5614739,
+      "lon": -0.1515049,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "calvary apostolic revival church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "CCFC (Odorkor Tipper)",
+      "category": "temple",
+      "lat": 5.5809747,
+      "lon": -0.2719855,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su 9:00+"
+      },
+      "_normalized_name": "ccfc odorkor tipper",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "COP - Danquah Worship Center",
+      "category": "temple",
+      "lat": 5.5672793,
+      "lon": -0.1798824,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "cop danquah worship center",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kingdom Hall",
+      "category": "temple",
+      "lat": 5.5494704,
+      "lon": -0.1888984,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kingdom hall",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "New Apostolic Church",
+      "category": "temple",
+      "lat": 5.5491026,
+      "lon": -0.1866382,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "new apostolic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Salvation Army - Osu Corps",
+      "category": "temple",
+      "lat": 5.5663272,
+      "lon": -0.1849593,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the salvation army osu corps",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Reigning Ambassador's Church International",
+      "category": "temple",
+      "lat": 5.5533058,
+      "lon": -0.2666924,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "reigning ambassadors church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Glorious Touch Ministry International",
+      "category": "temple",
+      "lat": 5.5998115,
+      "lon": -0.2614736,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "glorious touch ministry international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church",
+      "category": "temple",
+      "lat": 5.5714754,
+      "lon": -0.2130637,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Higher Praise Tabernacle",
+      "category": "temple",
+      "lat": 5.5551038,
+      "lon": -0.1614235,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "higher praise tabernacle",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Perez Chapel International, Revival Temple - La",
+      "category": "temple",
+      "lat": 5.5592818,
+      "lon": -0.1586207,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "We-Fr, Su 19:30-20:00",
+        "phone": "0243811472"
+      },
+      "_normalized_name": "perez chapel international revival temple la",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shepherd Baptist Church",
+      "category": "temple",
+      "lat": 5.5893393,
+      "lon": -0.2038757,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "_normalized_name": "shepherd baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Power Mission Chapel International",
+      "category": "temple",
+      "lat": 5.5895627,
+      "lon": -0.2049436,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "phone": "+233244958985"
+      },
+      "_normalized_name": "power mission chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assemblies of God, Ebenezer parish",
+      "category": "temple",
+      "lat": 5.5898124,
+      "lon": -0.2049922,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "_normalized_name": "assemblies of god ebenezer parish",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Al Rahman Mosque",
+      "category": "temple",
+      "lat": 5.5815779,
+      "lon": -0.1976694,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "al rahman mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Baabu Salaam",
+      "category": "temple",
+      "lat": 5.5832493,
+      "lon": -0.1954429,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "baabu salaam",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ascension Outreach Ministry",
+      "category": "temple",
+      "lat": 5.596356,
+      "lon": -0.1253423,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ascension outreach ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Abundant Grace",
+      "category": "temple",
+      "lat": 5.5850236,
+      "lon": -0.1991445,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "abundant grace",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICGC Manna Temple",
+      "category": "temple",
+      "lat": 5.5869,
+      "lon": -0.2074957,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icgc manna temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chief Yadega Alhaji Seidu Mosque",
+      "category": "temple",
+      "lat": 5.5892785,
+      "lon": -0.1955011,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "_normalized_name": "chief yadega alhaji seidu mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Love Castle Family",
+      "category": "temple",
+      "lat": 5.5878313,
+      "lon": -0.2072236,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "love castle family",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Great Grace Word Chapel Int'l",
+      "category": "temple",
+      "lat": 5.5797357,
+      "lon": -0.2645467,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "great grace word chapel intl",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICCA Islamic Centre for Community Affairs",
+      "category": "temple",
+      "lat": 5.5829615,
+      "lon": -0.2058628,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icca islamic centre for community affairs",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alfirdaus Mosque",
+      "category": "temple",
+      "lat": 5.5828678,
+      "lon": -0.2037232,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "alfirdaus mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church",
+      "category": "temple",
+      "lat": 5.5928633,
+      "lon": -0.1876817,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "True Christian Bible Church",
+      "category": "temple",
+      "lat": 5.5819241,
+      "lon": -0.2080536,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "true christian bible church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bab Al-Salam Mosque",
+      "category": "temple",
+      "lat": 5.5859243,
+      "lon": -0.1999913,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bab alsalam mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "37 Market",
+      "category": "market",
+      "lat": 5.5889341,
+      "lon": -0.1800174,
+      "osm_tags": {
+        "amenity": "marketplace",
+        "opening_hours": "PH,Mo-Su 06:00-22:00+"
+      },
+      "_normalized_name": "37 market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calvary Methodist Church",
+      "category": "temple",
+      "lat": 5.5596965,
+      "lon": -0.2053246,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "calvary methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Masjid Tulab Mosque",
+      "category": "temple",
+      "lat": 5.5855206,
+      "lon": -0.2089657,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "masjid tulab mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost - Santa Maria Central",
+      "category": "temple",
+      "lat": 5.5954185,
+      "lon": -0.2733857,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost santa maria central",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Living Streams International (Life Cathedral)",
+      "category": "temple",
+      "lat": 5.5763283,
+      "lon": -0.143325,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "living streams international life cathedral",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Mega Church",
+      "category": "temple",
+      "lat": 5.5982438,
+      "lon": -0.2237483,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the mega church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "“Deo Gratias” Photography Archive",
+      "category": "attraction",
+      "lat": 5.5366082,
+      "lon": -0.2107821,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 09:00-19:00",
+        "phone": "0504311656",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "deo gratias photography archive",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church",
+      "category": "temple",
+      "lat": 5.6097285,
+      "lon": -0.2508572,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Recreational Ground",
+      "category": "park",
+      "lat": 5.5327174,
+      "lon": -0.222685,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "recreational ground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St Charles Lwanga Parish",
+      "category": "temple",
+      "lat": 5.6021439,
+      "lon": -0.2419657,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st charles lwanga parish",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Akweteyman",
+      "category": "temple",
+      "lat": 5.6142779,
+      "lon": -0.2330072,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost akweteyman",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Living Resurrection Ministry",
+      "category": "temple",
+      "lat": 5.5837379,
+      "lon": -0.2647774,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "living resurrection ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alhaja Khadijah Mosque",
+      "category": "temple",
+      "lat": 5.5861413,
+      "lon": -0.2129253,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 04:00-20:00"
+      },
+      "_normalized_name": "alhaja khadijah mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ummul Qura Mosque",
+      "category": "temple",
+      "lat": 5.5844889,
+      "lon": -0.2095913,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 04:00-20:00"
+      },
+      "_normalized_name": "ummul qura mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Vredes Presbyterian church",
+      "category": "temple",
+      "lat": 5.5496473,
+      "lon": -0.2032969,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "vredes presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Emmanuel Methodist church",
+      "category": "temple",
+      "lat": 5.5710117,
+      "lon": -0.2522029,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "emmanuel methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "J.C Quaye",
+      "category": "temple",
+      "lat": 5.5724149,
+      "lon": -0.2488935,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jc quaye",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICGC Calvary Charismatic Centre",
+      "category": "temple",
+      "lat": 5.5794075,
+      "lon": -0.1926009,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icgc calvary charismatic centre",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of Christ - Osu",
+      "category": "temple",
+      "lat": 5.5608082,
+      "lon": -0.1788083,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of christ osu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Makola Market",
+      "category": "market",
+      "lat": 5.548074,
+      "lon": -0.2069324,
+      "osm_tags": {
+        "amenity": "marketplace",
+        "wikidata": "Q6739865"
+      },
+      "_normalized_name": "makola market",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Seventh-Day Adventist Church, La-North",
+      "category": "temple",
+      "lat": 5.5722681,
+      "lon": -0.1568574,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "seventhday adventist church lanorth",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Zion Baptist Church",
+      "category": "temple",
+      "lat": 5.6271184,
+      "lon": -0.2569329,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "zion baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Royal Chapel Ministry International",
+      "category": "temple",
+      "lat": 5.62675,
+      "lon": -0.2542794,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "royal chapel ministry international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Independence Arch",
+      "category": "monument",
+      "lat": 5.5490134,
+      "lon": -0.1928637,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "independence arch",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Breakthrough Prayer Chapel International",
+      "category": "temple",
+      "lat": 5.5311362,
+      "lon": -0.2573808,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "breakthrough prayer chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Faith Chapel - McCarthy Hill",
+      "category": "temple",
+      "lat": 5.568562,
+      "lon": -0.2875293,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "faith chapel mccarthy hill",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Malata Market (Crab Seller)",
+      "category": "market",
+      "lat": 5.5799109,
+      "lon": -0.2080483,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "malata market crab seller",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bethany Church Mission",
+      "category": "temple",
+      "lat": 5.5660303,
+      "lon": -0.2028912,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bethany church mission",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Korlegonno Mosque",
+      "category": "temple",
+      "lat": 5.5271544,
+      "lon": -0.2376115,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "korlegonno mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Holy Hill Chapel Assemblies of God",
+      "category": "temple",
+      "lat": 5.56672,
+      "lon": -0.21572,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy hill chapel assemblies of god",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St Mary's Anglican Church",
+      "category": "temple",
+      "lat": 5.5410106,
+      "lon": -0.2132979,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st marys anglican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of Pentecost",
+      "category": "temple",
+      "lat": 5.5413586,
+      "lon": -0.2137773,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of pentecost",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Missions to Nations International Ministries",
+      "category": "temple",
+      "lat": 5.54101,
+      "lon": -0.2154511,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "missions to nations international ministries",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Baptist Church",
+      "category": "temple",
+      "lat": 5.5442609,
+      "lon": -0.2167653,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "International Central Gospel Church",
+      "category": "temple",
+      "lat": 5.5794756,
+      "lon": -0.2601187,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "international central gospel church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Seven Day Adventist church",
+      "category": "temple",
+      "lat": 5.5453399,
+      "lon": -0.217063,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "seven day adventist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jesus Christ is The Lord Universal",
+      "category": "temple",
+      "lat": 5.5559682,
+      "lon": -0.2188109,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jesus christ is the lord universal",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church International",
+      "category": "temple",
+      "lat": 5.557124,
+      "lon": -0.2137535,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mary Mother of Good Counsel Catholic Church",
+      "category": "temple",
+      "lat": 5.6171924,
+      "lon": -0.184996,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mary mother of good counsel catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kingdom Hall of Jehovah's Winetnesses",
+      "category": "temple",
+      "lat": 5.52751,
+      "lon": -0.24122,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kingdom hall of jehovahs winetnesses",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gbese Mantse Palace",
+      "category": "castle",
+      "lat": 5.5390418,
+      "lon": -0.209723,
+      "osm_tags": {
+        "historic": "castle"
+      },
+      "_normalized_name": "gbese mantse palace",
+      "_wiki_authority": 0.255,
+      "_osm_importance": 0.4324,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Max Mart Shopping Center",
+      "category": "market",
+      "lat": 5.591275,
+      "lon": -0.180391,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "max mart shopping center",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ The King Church",
+      "category": "temple",
+      "lat": 5.5920034,
+      "lon": -0.1791624,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ the king church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Changed Life Baptist Church",
+      "category": "temple",
+      "lat": 5.5915212,
+      "lon": -0.2313355,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "changed life baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "COC",
+      "category": "temple",
+      "lat": 5.5237827,
+      "lon": -0.2573697,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "coc",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Night Market",
+      "category": "market",
+      "lat": 5.6425034,
+      "lon": -0.1862823,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "night market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mamprombi Central Mosque",
+      "category": "temple",
+      "lat": 5.5339569,
+      "lon": -0.2423536,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mamprombi central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ICGC Cornerstone Temple",
+      "category": "temple",
+      "lat": 5.6387475,
+      "lon": -0.2099376,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "icgc cornerstone temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "GRACE FAMILY CHURCH INTL.",
+      "category": "temple",
+      "lat": 5.6017285,
+      "lon": -0.2032788,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "grace family church intl",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "PRESBETERIAN EVANGELICAL CHURCH",
+      "category": "temple",
+      "lat": 5.6020769,
+      "lon": -0.2019519,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbeterian evangelical church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "EVANGELICAL CHURCH AND MINISTRIES HEADQUATERS",
+      "category": "temple",
+      "lat": 5.6000242,
+      "lon": -0.2007041,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "evangelical church and ministries headquaters",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alhaji Addo Mosque",
+      "category": "temple",
+      "lat": 5.5916921,
+      "lon": -0.1916964,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "alhaji addo mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Tawala Beach Resort",
+      "category": "attraction",
+      "lat": 5.5527166,
+      "lon": -0.1652169,
+      "osm_tags": {
+        "leisure": "beach_resort",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "la tawala beach resort",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Labone S.D.A Church",
+      "category": "temple",
+      "lat": 5.5650353,
+      "lon": -0.1723125,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "labone sda church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Latter Day Saint- Tunga",
+      "category": "temple",
+      "lat": 5.5498393,
+      "lon": -0.2695394,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "latter day saint tunga",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "A&C Corner",
+      "category": "market",
+      "lat": 5.6322248,
+      "lon": -0.1531961,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "ac corner",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of Pentecost McCarthy Hill",
+      "category": "temple",
+      "lat": 5.5641019,
+      "lon": -0.289118,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of pentecost mccarthy hill",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Black Star Square",
+      "category": "attraction",
+      "lat": 5.5474448,
+      "lon": -0.1925734,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q4921908",
+        "wikipedia": "en:Black Star Square"
+      },
+      "_normalized_name": "black star square",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Osu Castle",
+      "category": "castle",
+      "lat": 5.5474332,
+      "lon": -0.1847297,
+      "osm_tags": {
+        "historic": "castle",
+        "wikipedia": "en:Osu Castle"
+      },
+      "_normalized_name": "osu castle",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5165,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Kwame Nkrumah Memorial Park",
+      "category": "attraction",
+      "lat": 5.5445866,
+      "lon": -0.2028696,
+      "osm_tags": {
+        "leisure": "park",
+        "tourism": "attraction",
+        "wikidata": "Q107034414"
+      },
+      "_normalized_name": "kwame nkrumah memorial park",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Aggrey Chapel",
+      "category": "temple",
+      "lat": 5.6270174,
+      "lon": -0.2129017,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "aggrey chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Black Star Gate",
+      "category": "attraction",
+      "lat": 5.5490103,
+      "lon": -0.1928624,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "black star gate",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "James Fort",
+      "category": "attraction",
+      "lat": 5.5337382,
+      "lon": -0.2111325,
+      "osm_tags": {
+        "historic": "castle",
+        "tourism": "attraction",
+        "wikidata": "Q5471403",
+        "wikipedia": "en:Fort James (Ghana)"
+      },
+      "_normalized_name": "james fort",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4846,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Wesley Cathedral",
+      "category": "temple",
+      "lat": 5.5411971,
+      "lon": -0.2150613,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "wesley cathedral",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "National Museum",
+      "category": "museum",
+      "lat": 5.560673,
+      "lon": -0.206579,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "http://nationalmuseum.ghana-net.com",
+        "wikidata": "Q1967472",
+        "wikipedia": "en:National Museum of Ghana"
+      },
+      "_normalized_name": "national museum",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Star of the Sea Catholic Church",
+      "category": "temple",
+      "lat": 5.5307897,
+      "lon": -0.2647886,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "star of the sea catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Osu Forico Mall",
+      "category": "market",
+      "lat": 5.5594429,
+      "lon": -0.1782032,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "osu forico mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Accra Zoo",
+      "category": "zoo",
+      "lat": 5.6254025,
+      "lon": -0.2025748,
+      "osm_tags": {
+        "opening_hours": "Mo-Fr 09:30-17:00",
+        "tourism": "zoo"
+      },
+      "_normalized_name": "accra zoo",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.4165,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "International Central Gospel Church, Christ Temple West",
+      "category": "temple",
+      "lat": 5.5543336,
+      "lon": -0.2302222,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+233 302 6880004",
+        "website": "https://www.centralgospel.com/"
+      },
+      "_normalized_name": "international central gospel church christ temple west",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.5146,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Accra Central Mosque",
+      "category": "temple",
+      "lat": 5.5581736,
+      "lon": -0.2300969,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "accra central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Epiphany Presbyterian Church",
+      "category": "temple",
+      "lat": 5.5522081,
+      "lon": -0.1716822,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "epiphany presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Oxford Street Mall",
+      "category": "market",
+      "lat": 5.5605198,
+      "lon": -0.1825522,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "oxford street mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Royal House Chapel",
+      "category": "temple",
+      "lat": 5.5637041,
+      "lon": -0.2284923,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "royal house chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "BNissi Life Catherdral, Rhema Christian Centre",
+      "category": "temple",
+      "lat": 5.5776855,
+      "lon": -0.1369403,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bnissi life catherdral rhema christian centre",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Global Evangelical Church, North-La",
+      "category": "temple",
+      "lat": 5.578157,
+      "lon": -0.1371812,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "global evangelical church northla",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Accra Ghana Temple",
+      "category": "temple",
+      "lat": 5.5674475,
+      "lon": -0.1937795,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "website": "https://www.churchofjesuschrist.org/temples/details/accra-ghana-temple",
+        "wikidata": "Q3086561",
+        "wikipedia": "en:Accra Ghana Temple"
+      },
+      "_normalized_name": "accra ghana temple",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5346,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Korle Gorno Asenbly",
+      "category": "temple",
+      "lat": 5.5281431,
+      "lon": -0.23612,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "korle gorno asenbly",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbytarian Church Resurection",
+      "category": "temple",
+      "lat": 5.5452895,
+      "lon": -0.2059165,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbytarian church resurection",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Rev. J. E. Allotey Pappoe Memorial Methodist Church",
+      "category": "temple",
+      "lat": 5.5869592,
+      "lon": -0.2097842,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "rev j e allotey pappoe memorial methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of Beupha",
+      "category": "temple",
+      "lat": 5.5873424,
+      "lon": -0.2092663,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of beupha",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbytarian Church of Ghana, Newtown",
+      "category": "temple",
+      "lat": 5.5874795,
+      "lon": -0.2087034,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbytarian church of ghana newtown",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St Joseph the Worker Church",
+      "category": "temple",
+      "lat": 5.5719804,
+      "lon": -0.2383789,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st joseph the worker church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Margaret Mary Church",
+      "category": "temple",
+      "lat": 5.5614034,
+      "lon": -0.2705176,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st margaret mary church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Museum of Science and Technology",
+      "category": "museum",
+      "lat": 5.5567495,
+      "lon": -0.2061412,
+      "osm_tags": {
+        "opening_hours": "Tu-Su 09:00-18:00",
+        "tourism": "museum"
+      },
+      "_normalized_name": "museum of science and technology",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Wesley Towers",
+      "category": "temple",
+      "lat": 5.5573531,
+      "lon": -0.2020763,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "wesley towers",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Winners Chapel International",
+      "category": "temple",
+      "lat": 5.5908124,
+      "lon": -0.2259381,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "winners chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Living Light Chapel",
+      "category": "temple",
+      "lat": 5.601344,
+      "lon": -0.2556406,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "living light chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kwame Nkrumah Mausoleum",
+      "category": "museum",
+      "lat": 5.5443523,
+      "lon": -0.2026853,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://touringghana.com/kwame-nkrumah-mausoleum/",
+        "wikidata": "Q13848097",
+        "wikipedia": "en:Kwame Nkrumah Mausoleum"
+      },
+      "_normalized_name": "kwame nkrumah mausoleum",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Methodist Church of Ghana",
+      "category": "temple",
+      "lat": 5.5364206,
+      "lon": -0.2118074,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "methodist church of ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Efua Sutherland Children's Park",
+      "category": "park",
+      "lat": 5.5560286,
+      "lon": -0.1989125,
+      "osm_tags": {
+        "leisure": "park",
+        "wikidata": "Q63466847"
+      },
+      "_normalized_name": "efua sutherland childrens park",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Presbyterian Church of Ghana Covenant Congregation Dzorwulu",
+      "category": "temple",
+      "lat": 5.6107178,
+      "lon": -0.1943424,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana covenant congregation dzorwulu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kaneshie Presbyterian Church",
+      "category": "temple",
+      "lat": 5.574129,
+      "lon": -0.234938,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kaneshie presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tesano Baptist Church",
+      "category": "temple",
+      "lat": 5.601423,
+      "lon": -0.2256266,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "tesano baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tony Park",
+      "category": "park",
+      "lat": 5.5578749,
+      "lon": -0.2592269,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tony park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church Anim Temple Osu",
+      "category": "temple",
+      "lat": 5.5553794,
+      "lon": -0.1873091,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church anim temple osu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ebenezer Presbyterian Church Of Ghana, Osu",
+      "category": "temple",
+      "lat": 5.5542155,
+      "lon": -0.1845691,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ebenezer presbyterian church of ghana osu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Tesano",
+      "category": "temple",
+      "lat": 5.6087499,
+      "lon": -0.2318575,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost tesano",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana Nantoma Memorial Congregation Kanda",
+      "category": "temple",
+      "lat": 5.5762091,
+      "lon": -0.1957301,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana nantoma memorial congregation kanda",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Eden Revival Church International",
+      "category": "temple",
+      "lat": 5.5772213,
+      "lon": -0.2104873,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "eden revival church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Achimota Retail Centre",
+      "category": "market",
+      "lat": 5.6381137,
+      "lon": -0.2409845,
+      "osm_tags": {
+        "shop": "mall",
+        "wikidata": "Q25101542"
+      },
+      "_normalized_name": "achimota retail centre",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Global Evangelical Church Kotobabi",
+      "category": "temple",
+      "lat": 5.5984272,
+      "lon": -0.207616,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "global evangelical church kotobabi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "True Jesus Church",
+      "category": "temple",
+      "lat": 5.6022596,
+      "lon": -0.2072799,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "true jesus church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Bethel Presbyterian Church",
+      "category": "temple",
+      "lat": 5.5619915,
+      "lon": -0.1581292,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "la bethel presbyterian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Revolution Square",
+      "category": "monument",
+      "lat": 5.5787167,
+      "lon": -0.1864849,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "revolution square",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Perez Chapel International",
+      "category": "temple",
+      "lat": 5.6066906,
+      "lon": -0.2085205,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "perez chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana Kokomleme North",
+      "category": "temple",
+      "lat": 5.5794072,
+      "lon": -0.2144752,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana kokomleme north",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Victory Bible Church International",
+      "category": "temple",
+      "lat": 5.5785614,
+      "lon": -0.2144258,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "victory bible church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Seventh Day Adventist Church New Town",
+      "category": "temple",
+      "lat": 5.5865339,
+      "lon": -0.2128739,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "seventh day adventist church new town",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Action Chappel International",
+      "category": "temple",
+      "lat": 5.582001,
+      "lon": -0.2157488,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "action chappel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbytarian Church of Ghana, Asylum Down",
+      "category": "temple",
+      "lat": 5.567152,
+      "lon": -0.2031714,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbytarian church of ghana asylum down",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Methodist Church Ghana Kokomlemle",
+      "category": "temple",
+      "lat": 5.5766213,
+      "lon": -0.2155809,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the methodist church ghana kokomlemle",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Holy Spirit Cathedral",
+      "category": "temple",
+      "lat": 5.5624653,
+      "lon": -0.206859,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy spirit cathedral",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Blessed Sacrament Catholic Church Abelenkpe",
+      "category": "temple",
+      "lat": 5.6111462,
+      "lon": -0.2215199,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "blessed sacrament catholic church abelenkpe",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Abofu",
+      "category": "temple",
+      "lat": 5.6160866,
+      "lon": -0.2266401,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost abofu",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Lighthouse Chapel International Christian Village",
+      "category": "temple",
+      "lat": 5.6314467,
+      "lon": -0.2218114,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "lighthouse chapel international christian village",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana, Achimota Logos",
+      "category": "temple",
+      "lat": 5.624633,
+      "lon": -0.2245572,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana achimota logos",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Methodist Presbyterian Church 37",
+      "category": "temple",
+      "lat": 5.5890094,
+      "lon": -0.1852236,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "methodist presbyterian church 37",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Accra Ridge Church",
+      "category": "temple",
+      "lat": 5.5554251,
+      "lon": -0.1978933,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "accra ridge church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Apostolic Church",
+      "category": "temple",
+      "lat": 5.5958768,
+      "lon": -0.2709578,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "apostolic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Seventh-Day Adventist Church",
+      "category": "temple",
+      "lat": 5.5973526,
+      "lon": -0.2704215,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "seventhday adventist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Interact Square",
+      "category": "park",
+      "lat": 5.5720632,
+      "lon": -0.2429959,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "interact square",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. John Fisher Catholic Church",
+      "category": "temple",
+      "lat": 5.6220442,
+      "lon": -0.2377402,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st john fisher catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Emmanuel Presbytarian Church",
+      "category": "temple",
+      "lat": 5.5483821,
+      "lon": -0.2641231,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "emmanuel presbytarian church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Oshie Link Park",
+      "category": "park",
+      "lat": 5.5586451,
+      "lon": -0.1703739,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "oshie link park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Bartholomew Anglican Church",
+      "category": "temple",
+      "lat": 5.5798058,
+      "lon": -0.1146299,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st bartholomew anglican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Light House Chapel International - Quodesh",
+      "category": "temple",
+      "lat": 5.5879464,
+      "lon": -0.2301524,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "light house chapel international quodesh",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Total Salvation Ministries",
+      "category": "temple",
+      "lat": 5.5716734,
+      "lon": -0.1341217,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "total salvation ministries",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cathedral Church of the Most Holy Trinity",
+      "category": "temple",
+      "lat": 5.5413431,
+      "lon": -0.205998,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "wikidata": "Q9710080",
+        "wikipedia": "en:Holy Trinity Cathedral (Accra)"
+      },
+      "_normalized_name": "cathedral church of the most holy trinity",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4948,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Childrens Park (Dansoman)",
+      "category": "park",
+      "lat": 5.5491821,
+      "lon": -0.2692574,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "childrens park dansoman",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Korle Bu Chaple Trust",
+      "category": "temple",
+      "lat": 5.5405239,
+      "lon": -0.2353455,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "korle bu chaple trust",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Peters Church",
+      "category": "temple",
+      "lat": 5.5523988,
+      "lon": -0.180122,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st peters church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nationalism Park",
+      "category": "park",
+      "lat": 5.5498022,
+      "lon": -0.1917175,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "nationalism park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Asomdwe Park",
+      "category": "park",
+      "lat": 5.5476144,
+      "lon": -0.1875838,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "asomdwe park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ministry of Information Park",
+      "category": "park",
+      "lat": 5.5581144,
+      "lon": -0.207395,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ministry of information park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Guinness Ghana Brewery",
+      "category": "attraction",
+      "lat": 5.6318658,
+      "lon": -0.2357816,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q5616580",
+        "wikipedia": "en:Guinness Ghana Breweries"
+      },
+      "_normalized_name": "guinness ghana brewery",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Christiansborg Baptist Church",
+      "category": "temple",
+      "lat": 5.5537026,
+      "lon": -0.1811809,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christiansborg baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Andrew Church",
+      "category": "temple",
+      "lat": 5.6277504,
+      "lon": -0.2324253,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st andrew church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Prespbyterian Church of Ghana - Calvary Congregation",
+      "category": "temple",
+      "lat": 5.6289211,
+      "lon": -0.2326176,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "prespbyterian church of ghana calvary congregation",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "International. Delivrance and Prayer Ministry",
+      "category": "temple",
+      "lat": 5.6218409,
+      "lon": -0.2300192,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "international delivrance and prayer ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kingdom Vision Chapel International",
+      "category": "temple",
+      "lat": 5.6358479,
+      "lon": -0.2334688,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kingdom vision chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Newly Born in Christ Power Ministry",
+      "category": "temple",
+      "lat": 5.6333508,
+      "lon": -0.2373362,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "newly born in christ power ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "United Assemblies of God",
+      "category": "temple",
+      "lat": 5.6334596,
+      "lon": -0.2369873,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "united assemblies of god",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Universal Church",
+      "category": "temple",
+      "lat": 5.6297528,
+      "lon": -0.2310737,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ universal church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Victory Methodist Church",
+      "category": "temple",
+      "lat": 5.6296804,
+      "lon": -0.2333541,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "victory methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Saint Paul Anglican Church, Achimota",
+      "category": "temple",
+      "lat": 5.6248389,
+      "lon": -0.2312148,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "saint paul anglican church achimota",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Messiah Prayer Arena City International",
+      "category": "temple",
+      "lat": 5.6237292,
+      "lon": -0.2310292,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "messiah prayer arena city international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Word of Faith Victory Prayer Ministry",
+      "category": "temple",
+      "lat": 5.6222039,
+      "lon": -0.2309761,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "word of faith victory prayer ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ghana South Africa Culture Clump",
+      "category": "attraction",
+      "lat": 5.6307023,
+      "lon": -0.2290668,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "ghana south africa culture clump",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Worldwide Ministry Of Heavenly Vision",
+      "category": "temple",
+      "lat": 5.6278323,
+      "lon": -0.2351777,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "worldwide ministry of heavenly vision",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Word of Power Ministry",
+      "category": "temple",
+      "lat": 5.6317612,
+      "lon": -0.2339637,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "word of power ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Grace Revival Word Ministry",
+      "category": "temple",
+      "lat": 5.6293933,
+      "lon": -0.2358693,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "grace revival word ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Inspirational Charismatic Church",
+      "category": "temple",
+      "lat": 5.6275463,
+      "lon": -0.2336085,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "inspirational charismatic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christian Perfection Church",
+      "category": "temple",
+      "lat": 5.6370886,
+      "lon": -0.2311401,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christian perfection church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Wonder Chapel International",
+      "category": "temple",
+      "lat": 5.6374062,
+      "lon": -0.2313352,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "wonder chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Covenant Glory Chapel International",
+      "category": "temple",
+      "lat": 5.6362273,
+      "lon": -0.2332395,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "covenant glory chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Evangel Church International",
+      "category": "temple",
+      "lat": 5.6301174,
+      "lon": -0.232772,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "evangel church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calvary Cross Ministry",
+      "category": "temple",
+      "lat": 5.6344972,
+      "lon": -0.2318324,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "calvary cross ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Restoration Temple - The House of Rest",
+      "category": "temple",
+      "lat": 5.6294194,
+      "lon": -0.2313749,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "restoration temple the house of rest",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "True Faith Evangelical Church",
+      "category": "temple",
+      "lat": 5.6359049,
+      "lon": -0.2371796,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "true faith evangelical church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nhyira Chapel",
+      "category": "temple",
+      "lat": 5.6361541,
+      "lon": -0.236306,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "nhyira chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. George Catholic Church",
+      "category": "temple",
+      "lat": 5.5947454,
+      "lon": -0.2223878,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st george catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kingdom Vision Church",
+      "category": "temple",
+      "lat": 5.6361872,
+      "lon": -0.2313167,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kingdom vision church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "True Christ Followers",
+      "category": "temple",
+      "lat": 5.6399967,
+      "lon": -0.2326793,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "true christ followers",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Heaven's Route Ministry",
+      "category": "temple",
+      "lat": 5.634721,
+      "lon": -0.2329401,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "heavens route ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ International Ministries",
+      "category": "temple",
+      "lat": 5.6347679,
+      "lon": -0.2327461,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ international ministries",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Favour Of God Ministries International",
+      "category": "temple",
+      "lat": 5.6403902,
+      "lon": -0.234349,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "favour of god ministries international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Devine Power Ministry",
+      "category": "temple",
+      "lat": 5.6236646,
+      "lon": -0.2307626,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "devine power ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Holy Table Spiritual (Research and Healing Center)",
+      "category": "temple",
+      "lat": 5.625135,
+      "lon": -0.2308719,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy table spiritual research and healing center",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Victory Bible Church",
+      "category": "temple",
+      "lat": 5.5855846,
+      "lon": -0.2745073,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "victory bible church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christian Life Fellowship",
+      "category": "temple",
+      "lat": 5.6281913,
+      "lon": -0.2294598,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christian life fellowship",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assembles of God, Full Life Chapel",
+      "category": "temple",
+      "lat": 5.6302916,
+      "lon": -0.2306181,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "assembles of god full life chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "End-Time Tarbanacle",
+      "category": "temple",
+      "lat": 5.5531881,
+      "lon": -0.1647894,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "endtime tarbanacle",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Divine Healers Church",
+      "category": "temple",
+      "lat": 5.5537345,
+      "lon": -0.1650242,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "divine healers church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nazareth Methodist Church",
+      "category": "temple",
+      "lat": 5.535191,
+      "lon": -0.245491,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "nazareth methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Church, New Achimota",
+      "category": "temple",
+      "lat": 5.618759,
+      "lon": -0.236937,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost church new achimota",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Crossover Chapel International",
+      "category": "temple",
+      "lat": 5.6107883,
+      "lon": -0.2347708,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "crossover chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Divine Healer Church",
+      "category": "temple",
+      "lat": 5.61747,
+      "lon": -0.2474646,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0241100301"
+      },
+      "_normalized_name": "divine healer church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "International Worship Life Centre",
+      "category": "temple",
+      "lat": 5.6174066,
+      "lon": -0.2492248,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0244496831"
+      },
+      "_normalized_name": "international worship life centre",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Christ Healing Powers",
+      "category": "temple",
+      "lat": 5.6156599,
+      "lon": -0.2460338,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su,We,Fr 09:00-12:00",
+        "phone": "0203050687"
+      },
+      "_normalized_name": "the church of christ healing powers",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Heritage Baptist Church",
+      "category": "temple",
+      "lat": 5.6187445,
+      "lon": -0.2388964,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "_normalized_name": "heritage baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "United Church",
+      "category": "temple",
+      "lat": 5.6116141,
+      "lon": -0.2354089,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "united church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jesus Demonstration Ministry International",
+      "category": "temple",
+      "lat": 5.6177004,
+      "lon": -0.2432605,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Tu,Fr,Su 9:00- 12:00",
+        "phone": "0246187572"
+      },
+      "_normalized_name": "jesus demonstration ministry international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ibne Abbas Mosque",
+      "category": "temple",
+      "lat": 5.6149269,
+      "lon": -0.2430538,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7",
+        "phone": "0243840910"
+      },
+      "_normalized_name": "ibne abbas mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "First Century Apostolic Church",
+      "category": "temple",
+      "lat": 5.6122714,
+      "lon": -0.243747,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "first century apostolic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Masjid Bilal - Akweteyman",
+      "category": "temple",
+      "lat": 5.6112413,
+      "lon": -0.2384603,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "masjid bilal akweteyman",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ablaze Chapel International",
+      "category": "temple",
+      "lat": 5.6087949,
+      "lon": -0.245275,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ablaze chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mizpah Methodist church",
+      "category": "temple",
+      "lat": 5.618082,
+      "lon": -0.2423295,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mizpah methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "International Trinity Church",
+      "category": "temple",
+      "lat": 5.6114238,
+      "lon": -0.2413189,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "international trinity church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Apostolic Church of Ghana",
+      "category": "temple",
+      "lat": 5.6093457,
+      "lon": -0.2416494,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0244705099",
+        "shop": "religion"
+      },
+      "_normalized_name": "the apostolic church of ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4648,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Abubakar Saddiq Mosque",
+      "category": "temple",
+      "lat": 5.6111047,
+      "lon": -0.2420463,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "abubakar saddiq mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "El-Bethel Tower Prayer Ministry",
+      "category": "temple",
+      "lat": 5.6103347,
+      "lon": -0.2419755,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "We 18:00-20:00; Fr 18:00-21:30; Su 07:30-11:30",
+        "phone": "0245804196"
+      },
+      "_normalized_name": "elbethel tower prayer ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Power House Chapel",
+      "category": "temple",
+      "lat": 5.6093515,
+      "lon": -0.2439282,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0302978424"
+      },
+      "_normalized_name": "power house chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Apostles Revelation Society (ARS)",
+      "category": "temple",
+      "lat": 5.6117889,
+      "lon": -0.2442774,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of apostles revelation society ars",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Rich Family Church",
+      "category": "temple",
+      "lat": 5.6113233,
+      "lon": -0.2440801,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "phone": "0244258152"
+      },
+      "_normalized_name": "the rich family church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Prince of Peace Baptist Church",
+      "category": "temple",
+      "lat": 5.6135568,
+      "lon": -0.2425304,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Sa 09:00-18:00"
+      },
+      "_normalized_name": "prince of peace baptist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assembles of God",
+      "category": "temple",
+      "lat": 5.6167339,
+      "lon": -0.2449509,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "assembles of god",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Evangelical & Deliverance Ministry International",
+      "category": "temple",
+      "lat": 5.6119112,
+      "lon": -0.2407198,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "evangelical deliverance ministry international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Living God Children's Department",
+      "category": "temple",
+      "lat": 5.6154784,
+      "lon": -0.2365667,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "living god childrens department",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Living God Church",
+      "category": "temple",
+      "lat": 5.6157306,
+      "lon": -0.2365044,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "living god church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Achimota Church of Christ",
+      "category": "temple",
+      "lat": 5.6137692,
+      "lon": -0.2375747,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "achimota church of christ",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Methodist Church Ghana",
+      "category": "temple",
+      "lat": 5.6122237,
+      "lon": -0.2367583,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the methodist church ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana - Akweteyman South Living Waters",
+      "category": "temple",
+      "lat": 5.6129039,
+      "lon": -0.2373958,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana akweteyman south living waters",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Word Impart Church",
+      "category": "temple",
+      "lat": 5.6112056,
+      "lon": -0.2377855,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su 9:00-12:00"
+      },
+      "_normalized_name": "word impart church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Deeper Life Bible Church",
+      "category": "temple",
+      "lat": 5.6138831,
+      "lon": -0.2341911,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "deeper life bible church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "God's Ministry International Mega Church",
+      "category": "temple",
+      "lat": 5.6136063,
+      "lon": -0.2348437,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Fr 08:00-18:00; Sa-Su 08:00-15:00",
+        "phone": "0249212080"
+      },
+      "_normalized_name": "gods ministry international mega church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Immaculate Conception Catholic Church",
+      "category": "temple",
+      "lat": 5.6126982,
+      "lon": -0.2404213,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "immaculate conception catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Masjid Rasuul",
+      "category": "temple",
+      "lat": 5.6156991,
+      "lon": -0.2379808,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "masjid rasuul",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Divine Healers Church",
+      "category": "temple",
+      "lat": 5.6127908,
+      "lon": -0.2401053,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Su 09:00-12:00"
+      },
+      "_normalized_name": "the divine healers church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Revival church of God",
+      "category": "temple",
+      "lat": 5.615432,
+      "lon": -0.2405851,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "revival church of god",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church Of The New Testament Mission",
+      "category": "temple",
+      "lat": 5.6165133,
+      "lon": -0.1991154,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of the new testament mission",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Preachers' Church International",
+      "category": "temple",
+      "lat": 5.6137401,
+      "lon": -0.2399475,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "0572075383"
+      },
+      "_normalized_name": "christ preachers church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SIC Life Mall",
+      "category": "market",
+      "lat": 5.5449738,
+      "lon": -0.2064601,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "sic life mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kinbu Gardens",
+      "category": "garden",
+      "lat": 5.5499158,
+      "lon": -0.2036194,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "kinbu gardens",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Assemblies of God, Ghana - Faith Chapel",
+      "category": "temple",
+      "lat": 5.567911,
+      "lon": -0.288071,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "assemblies of god ghana faith chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ridge Church",
+      "category": "temple",
+      "lat": 5.5560156,
+      "lon": -0.1974072,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ridge church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pentecost Church, Labone branch",
+      "category": "temple",
+      "lat": 5.5619957,
+      "lon": -0.1680328,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "pentecost church labone branch",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church - La Central",
+      "category": "temple",
+      "lat": 5.5733124,
+      "lon": -0.1587626,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church la central",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Brotherhood church",
+      "category": "temple",
+      "lat": 5.5725922,
+      "lon": -0.1591485,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "la brotherhood church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Apostolic Reformed Church",
+      "category": "temple",
+      "lat": 5.5724102,
+      "lon": -0.1585929,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the apostolic reformed church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbetarian Church of Ghana Tseaddo",
+      "category": "temple",
+      "lat": 5.5833321,
+      "lon": -0.141103,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbetarian church of ghana tseaddo",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Apostolic Church International (CACI)",
+      "category": "temple",
+      "lat": 5.5860712,
+      "lon": -0.1402313,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "christ apostolic church international caci",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kingdom Hall of Jehovah Witnesses",
+      "category": "temple",
+      "lat": 5.5716068,
+      "lon": -0.1587733,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kingdom hall of jehovah witnesses",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Apostolic Church - Wireless branch",
+      "category": "temple",
+      "lat": 5.56909,
+      "lon": -0.1600637,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the apostolic church wireless branch",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Nativity Presby Church",
+      "category": "temple",
+      "lat": 5.5727795,
+      "lon": -0.1551111,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "la nativity presby church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Liberated Life church",
+      "category": "temple",
+      "lat": 5.5737394,
+      "lon": -0.1559415,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "liberated life church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "EP Church Mamprobi",
+      "category": "temple",
+      "lat": 5.5327573,
+      "lon": -0.2387873,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ep church mamprobi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Martys Of Uganda",
+      "category": "temple",
+      "lat": 5.5328241,
+      "lon": -0.2380363,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "martys of uganda",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Christ Evangelical Mission (Very Rev. Emmanuel Ntumy Atiegar Memorial Temple)",
+      "category": "temple",
+      "lat": 5.5894998,
+      "lon": -0.20233,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      },
+      "_normalized_name": "christ evangelical mission very rev emmanuel ntumy atiegar memorial temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church Ghana",
+      "category": "temple",
+      "lat": 5.5776527,
+      "lon": -0.1983366,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alhaji Norgah Memorial Central Mosque",
+      "category": "temple",
+      "lat": 5.5900858,
+      "lon": -0.2069025,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "alhaji norgah memorial central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alhaji Sulemana Wala Mosque",
+      "category": "temple",
+      "lat": 5.5797902,
+      "lon": -0.2028526,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "alhaji sulemana wala mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Musama Disco Christo Church",
+      "category": "temple",
+      "lat": 5.5781363,
+      "lon": -0.1993681,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "musama disco christo church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Kizito Catholic Church",
+      "category": "temple",
+      "lat": 5.578486,
+      "lon": -0.1997372,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st kizito catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dan Fodio Mosque",
+      "category": "temple",
+      "lat": 5.5860203,
+      "lon": -0.1995702,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "dan fodio mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ajia Anto Azumi Memorial Mosque",
+      "category": "temple",
+      "lat": 5.58648,
+      "lon": -0.1943267,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ajia anto azumi memorial mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Pentecost Nima Central",
+      "category": "temple",
+      "lat": 5.5823227,
+      "lon": -0.2002954,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of pentecost nima central",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mallam Seidu Mosque",
+      "category": "temple",
+      "lat": 5.5799562,
+      "lon": -0.1969908,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mallam seidu mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alhaji Norga Mosque",
+      "category": "temple",
+      "lat": 5.5815737,
+      "lon": -0.1962591,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "alhaji norga mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alhaji Umaru-Laa-Ilaha-Illa Allahu Mosque",
+      "category": "temple",
+      "lat": 5.5892261,
+      "lon": -0.2061207,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "alhaji umarulaailahailla allahu mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Al- Quba Mosque",
+      "category": "temple",
+      "lat": 5.5870858,
+      "lon": -0.1937478,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "al quba mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chicago Central Mosque",
+      "category": "temple",
+      "lat": 5.5850088,
+      "lon": -0.2035816,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "chicago central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bahai Faith National Centre",
+      "category": "temple",
+      "lat": 5.5719907,
+      "lon": -0.2040869,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bahai faith national centre",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sarbah field",
+      "category": "park",
+      "lat": 5.6463301,
+      "lon": -0.1886265,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sarbah field",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mensah Sarbah Hall Mosque",
+      "category": "temple",
+      "lat": 5.6455097,
+      "lon": -0.1864822,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mensah sarbah hall mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Devine Healers Church",
+      "category": "temple",
+      "lat": 5.5311066,
+      "lon": -0.254022,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "devine healers church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "African Union Park",
+      "category": "park",
+      "lat": 5.5587682,
+      "lon": -0.1970987,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "african union park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Narzareth Methodist Church",
+      "category": "temple",
+      "lat": 5.5314023,
+      "lon": -0.2285443,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "narzareth methodist church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Micheal and All Angels Anglican Church",
+      "category": "temple",
+      "lat": 5.5325205,
+      "lon": -0.2274452,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st micheal and all angels anglican church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Korle Gonno",
+      "category": "temple",
+      "lat": 5.5332412,
+      "lon": -0.2263737,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "korle gonno",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Achimota Central Mosque",
+      "category": "temple",
+      "lat": 5.6184386,
+      "lon": -0.2308195,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "achimota central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Prebyterian Church of Ghana",
+      "category": "temple",
+      "lat": 5.6167474,
+      "lon": -0.2304988,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "prebyterian church of ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Holy Family",
+      "category": "temple",
+      "lat": 5.56252,
+      "lon": -0.2425674,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy family",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Akweteyman Central Mosque",
+      "category": "temple",
+      "lat": 5.6128608,
+      "lon": -0.2321724,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "akweteyman central mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "lizalex",
+      "category": "temple",
+      "lat": 5.636452,
+      "lon": -0.1866406,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "lizalex",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Church of Christ",
+      "category": "temple",
+      "lat": 5.546551,
+      "lon": -0.2177499,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the church of christ",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Parliament Chapel International",
+      "category": "temple",
+      "lat": 5.5888742,
+      "lon": -0.259632,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "parliament chapel international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church of The Lord Brotherhood",
+      "category": "temple",
+      "lat": 5.5566525,
+      "lon": -0.2172735,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church of the lord brotherhood",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Apostolic Church Ghana",
+      "category": "temple",
+      "lat": 5.5565294,
+      "lon": -0.2109258,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the apostolic church ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Makola Shopping Mall",
+      "category": "market",
+      "lat": 5.5469489,
+      "lon": -0.2066941,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "makola shopping mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Winners Chapel Ghana",
+      "category": "temple",
+      "lat": 5.5750503,
+      "lon": -0.2210548,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "winners chapel ghana",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Untamed Empire",
+      "category": "museum",
+      "lat": 5.6247183,
+      "lon": -0.1669495,
+      "osm_tags": {
+        "opening_hours": "Mo-Sa 09:00-18:00",
+        "tourism": "museum",
+        "website": "https://www.untamedempire.com/"
+      },
+      "_normalized_name": "untamed empire",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bethel Prayer Ministry International",
+      "category": "temple",
+      "lat": 5.5560154,
+      "lon": -0.232302,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bethel prayer ministry international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Adebraka Centra Mosque",
+      "category": "temple",
+      "lat": 5.5630996,
+      "lon": -0.2124056,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "adebraka centra mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Wahab Mosque",
+      "category": "temple",
+      "lat": 5.5613669,
+      "lon": -0.1767875,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "wahab mosque",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "PIWC Accra (Kokomlemle)",
+      "category": "temple",
+      "lat": 5.574792,
+      "lon": -0.2086408,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "piwc accra kokomlemle",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "City Galleria",
+      "category": "market",
+      "lat": 5.6212533,
+      "lon": -0.1726459,
+      "osm_tags": {
+        "opening_hours": "PH,Mo-Su 09:00-20:30",
+        "shop": "mall"
+      },
+      "_normalized_name": "city galleria",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Presbyterian Church of Ghana - Grace Congregation",
+      "category": "temple",
+      "lat": 5.5953557,
+      "lon": -0.2790704,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "presbyterian church of ghana grace congregation",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "E.A Pentecost Church",
+      "category": "temple",
+      "lat": 5.5724647,
+      "lon": -0.2507074,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ea pentecost church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Francis Xavier",
+      "category": "temple",
+      "lat": 5.5925719,
+      "lon": -0.2025383,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st francis xavier",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Anointed Palace Chapel",
+      "category": "temple",
+      "lat": 5.6234362,
+      "lon": -0.2361384,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "anointed palace chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Life And Favour Ministry Intl",
+      "category": "temple",
+      "lat": 5.6307747,
+      "lon": -0.2221012,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "life and favour ministry intl",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Kings Palace Christian Centre",
+      "category": "temple",
+      "lat": 5.5848965,
+      "lon": -0.2683625,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "the kings palace christian centre",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St John the Baptist Roman Catholic Church",
+      "category": "temple",
+      "lat": 5.5796196,
+      "lon": -0.2710862,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st john the baptist roman catholic church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Love Community Youth Ministry",
+      "category": "temple",
+      "lat": 5.5752775,
+      "lon": -0.2348221,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "love community youth ministry",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Beach Resort",
+      "category": "attraction",
+      "lat": 5.5627582,
+      "lon": -0.1399718,
+      "osm_tags": {
+        "natural": "beach",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "la beach resort",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Football Park",
+      "category": "park",
+      "lat": 5.56718,
+      "lon": -0.2590995,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "football park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Our God Reigns Ministry (OGR)",
+      "category": "temple",
+      "lat": 5.5528903,
+      "lon": -0.1672137,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "our god reigns ministry ogr",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Royal Miracle Church International",
+      "category": "temple",
+      "lat": 5.574159,
+      "lon": -0.1366273,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "royal miracle church international",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Holy Spirit Anglican Church, Tse Addo",
+      "category": "temple",
+      "lat": 5.5776812,
+      "lon": -0.1454975,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy spirit anglican church tse addo",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Wisdo Chapel",
+      "category": "temple",
+      "lat": 5.5918992,
+      "lon": -0.129489,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "wisdo chapel",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "CCC Dansoman (Calvary Charimatic Center)",
+      "category": "temple",
+      "lat": 5.5427623,
+      "lon": -0.2491324,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ccc dansoman calvary charimatic center",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gethsemane Methodist Church, Mamprobi",
+      "category": "temple",
+      "lat": 5.5304534,
+      "lon": -0.245493,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gethsemane methodist church mamprobi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    }
+  ],
+  "metadata": {
+    "count": 460,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "title": "Delhi Explorer \u2014 2 Days Itinerary",
+  "destination": "Delhi",
+  "tagline": "A curated 2-day journey through the best of Delhi, tailored for the couple traveler.",
+  "overview": "This 2-day itinerary covers the top landmarks, hidden gems, and culinary highlights of Delhi. Every activity is backed by verified local data and authority signals from our enrichment pipeline.",
+  "bestFor": [
+    "food",
+    "shopping",
+    "nightlife"
+  ],
+  "tips": [
+    {
+      "icon": "\ud83d\udca1",
+      "tip": "Book major attractions in Delhi in advance to avoid queues."
+    },
+    {
+      "icon": "\ud83c\udf24\ufe0f",
+      "tip": "Check the weather before planning outdoor activities."
+    },
+    {
+      "icon": "\ud83d\udcb3",
+      "tip": "Carry cash for local markets and street food vendors."
+    },
+    {
+      "icon": "\ud83d\udde3\ufe0f",
+      "tip": "Learn a few local phrases \u2014 locals appreciate the effort!"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "Day 1: Cultural Discovery",
+      "theme": "Cultural Discovery",
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "duration": "1.5 hours",
+          "name": "Sultan Garhi Tomb",
+          "description": "Explore Sultan Garhi Tomb, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "10:00 AM",
+          "duration": "1.5 hours",
+          "name": "Dhoomimal Art Gallery",
+          "description": "Explore Dhoomimal Art Gallery, a art & culture destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "12:00 PM",
+          "duration": "1.5 hours",
+          "name": "Sanskriti Kendra",
+          "description": "Explore Sanskriti Kendra, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "2:00 PM",
+          "duration": "1.5 hours",
+          "name": "\u092d\u093e\u0930\u0924\u0940\u092f \u0939\u093e\u0925\u0940",
+          "description": "Explore \u092d\u093e\u0930\u0924\u0940\u092f \u0939\u093e\u0925\u0940, a fascinating destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "4:00 PM",
+          "duration": "1.5 hours",
+          "name": "Museum of Musical Instruments",
+          "description": "Explore Museum of Musical Instruments, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "6:00 PM",
+          "duration": "1.5 hours",
+          "name": "Air Force Museum",
+          "description": "Explore Air Force Museum, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Day 2: Cultural Discovery",
+      "theme": "Cultural Discovery",
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "duration": "1.5 hours",
+          "name": "Parliament Museum",
+          "description": "Explore Parliament Museum, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "10:00 AM",
+          "duration": "1.5 hours",
+          "name": "National Philatelic Museum",
+          "description": "Explore National Philatelic Museum, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "12:00 PM",
+          "duration": "1.5 hours",
+          "name": "Madame Tussaud\u2019s Museum",
+          "description": "Explore Madame Tussaud\u2019s Museum, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "2:00 PM",
+          "duration": "1.5 hours",
+          "name": "National Charkha Museum",
+          "description": "Explore National Charkha Museum, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "4:00 PM",
+          "duration": "1.5 hours",
+          "name": "Vigyan Bhavan",
+          "description": "Explore Vigyan Bhavan, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        },
+        {
+          "time": "6:00 PM",
+          "duration": "1.5 hours",
+          "name": "Gandhi Smriti",
+          "description": "Explore Gandhi Smriti, a cultural discovery destination that showcases the best of Delhi.",
+          "location": "Delhi",
+          "category": "sightseeing",
+          "poi_id": null
+        }
+      ]
+    }
+  ],
+  "version": "v4.3",
+  "itinerary_id": 37,
+  "_backend_ms": 353,
+  "_attractions_discovered": 117
+}

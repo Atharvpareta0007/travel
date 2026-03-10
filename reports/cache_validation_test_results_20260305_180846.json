@@ -1,0 +1,1080 @@
+{
+  "test_city": "Paris",
+  "test_config": {
+    "destination": "Paris",
+    "days": 2,
+    "interests": [
+      "culture",
+      "heritage"
+    ],
+    "traveler_type": "solo"
+  },
+  "sequence_results": [
+    {
+      "run_number": 1,
+      "success": true,
+      "duration": 0.32627177238464355,
+      "expected_behavior": "OSM fetch + vector build",
+      "expected_time_range": [
+        3.0,
+        10.0
+      ],
+      "cache_states": {
+        "city_index_exists": true,
+        "vector_index_exists": true,
+        "city_index_loaded": true,
+        "vector_index_loaded": true
+      },
+      "performance_metrics": {
+        "timestamp": "2026-03-05T18:08:43.001619",
+        "cache_stats": {
+          "hit_rate": 1.0,
+          "total_requests": 3,
+          "hits": 3,
+          "misses": 0
+        },
+        "stage_stats": {
+          "semantic_search": {
+            "count": 2,
+            "avg_time": 0.19363093376159668,
+            "min_time": 0.014127492904663086,
+            "max_time": 0.3731343746185303,
+            "total_time": 0.38726186752319336
+          },
+          "poi_intelligence_processing": {
+            "count": 3,
+            "avg_time": 0.0007601579030354818,
+            "min_time": 0.0,
+            "max_time": 0.0015587806701660156,
+            "total_time": 0.0022804737091064453
+          },
+          "wiki_scoring": {
+            "count": 3,
+            "avg_time": 0.002544244130452474,
+            "min_time": 0.0020017623901367188,
+            "max_time": 0.003125905990600586,
+            "total_time": 0.007632732391357422
+          },
+          "authority_scoring": {
+            "count": 3,
+            "avg_time": 0.004217306772867839,
+            "min_time": 0.0019378662109375,
+            "max_time": 0.008704185485839844,
+            "total_time": 0.012651920318603516
+          },
+          "landmark_injection": {
+            "count": 3,
+            "avg_time": 0.000541528065999349,
+            "min_time": 0.0,
+            "max_time": 0.0010020732879638672,
+            "total_time": 0.0016245841979980469
+          },
+          "diversity_guard": {
+            "count": 3,
+            "avg_time": 0.00017825762430826822,
+            "min_time": 0.0,
+            "max_time": 0.0005347728729248047,
+            "total_time": 0.0005347728729248047
+          },
+          "restaurant_selection": {
+            "count": 3,
+            "avg_time": 0.0006680488586425781,
+            "min_time": 0.0,
+            "max_time": 0.0020041465759277344,
+            "total_time": 0.0020041465759277344
+          },
+          "route_optimization": {
+            "count": 3,
+            "avg_time": 0.6637889544169108,
+            "min_time": 0.15662479400634766,
+            "max_time": 1.6331143379211426,
+            "total_time": 1.9913668632507324
+          },
+          "experience_injection": {
+            "count": 3,
+            "avg_time": 0.0,
+            "min_time": 0.0,
+            "max_time": 0.0,
+            "total_time": 0.0
+          },
+          "osm_fetch": {
+            "count": 13,
+            "avg_time": 0.9314535214350774,
+            "min_time": 0.001434326171875,
+            "max_time": 1.5153467655181885,
+            "total_time": 12.108895778656006
+          },
+          "smart_limiting": {
+            "count": 13,
+            "avg_time": 0.0003183988424447867,
+            "min_time": 0.0,
+            "max_time": 0.002288341522216797,
+            "total_time": 0.0041391849517822266
+          },
+          "poi_id_stabilization": {
+            "count": 13,
+            "avg_time": 0.0002761253943810096,
+            "min_time": 0.0,
+            "max_time": 0.0020072460174560547,
+            "total_time": 0.003589630126953125
+          },
+          "semantic_index_build": {
+            "count": 1,
+            "avg_time": 0.11714339256286621,
+            "min_time": 0.11714339256286621,
+            "max_time": 0.11714339256286621,
+            "total_time": 0.11714339256286621
+          }
+        },
+        "vector_stats": {
+          "search_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "index_load_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "index_build_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "route_stats": {
+          "optimization_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "poi_count": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "distance": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "request_stats": {
+          "total_requests": 3,
+          "successful_requests": 3,
+          "success_rate": 1.0,
+          "avg_total_time": 0.8428357442220052,
+          "min_total_time": 0.18074297904968262,
+          "max_total_time": 2.0214924812316895,
+          "avg_cache_hit_rate": 1.0
+        }
+      },
+      "validation_result": {
+        "valid": false,
+        "issues": [
+          "Missing field: days",
+          "Days count mismatch: expected 2, got 0"
+        ]
+      },
+      "result": {
+        "destination": "Paris",
+        "version": "v13.0-stable-semantic",
+        "itinerary_id": "ae61ef73-d84d-4b63-a5d1-a251193819a7",
+        "_backend_ms": 326.27177238464355,
+        "_attractions_discovered": 10,
+        "performance": {
+          "timestamp": "2026-03-05T18:08:42.987192",
+          "cache_stats": {
+            "hit_rate": 1.0,
+            "total_requests": 2,
+            "hits": 2,
+            "misses": 0
+          },
+          "stage_stats": {
+            "semantic_search": {
+              "count": 2,
+              "avg_time": 0.19363093376159668,
+              "min_time": 0.014127492904663086,
+              "max_time": 0.3731343746185303,
+              "total_time": 0.38726186752319336
+            },
+            "poi_intelligence_processing": {
+              "count": 3,
+              "avg_time": 0.0007601579030354818,
+              "min_time": 0.0,
+              "max_time": 0.0015587806701660156,
+              "total_time": 0.0022804737091064453
+            },
+            "wiki_scoring": {
+              "count": 3,
+              "avg_time": 0.002544244130452474,
+              "min_time": 0.0020017623901367188,
+              "max_time": 0.003125905990600586,
+              "total_time": 0.007632732391357422
+            },
+            "authority_scoring": {
+              "count": 3,
+              "avg_time": 0.004217306772867839,
+              "min_time": 0.0019378662109375,
+              "max_time": 0.008704185485839844,
+              "total_time": 0.012651920318603516
+            },
+            "landmark_injection": {
+              "count": 3,
+              "avg_time": 0.000541528065999349,
+              "min_time": 0.0,
+              "max_time": 0.0010020732879638672,
+              "total_time": 0.0016245841979980469
+            },
+            "diversity_guard": {
+              "count": 3,
+              "avg_time": 0.00017825762430826822,
+              "min_time": 0.0,
+              "max_time": 0.0005347728729248047,
+              "total_time": 0.0005347728729248047
+            },
+            "restaurant_selection": {
+              "count": 3,
+              "avg_time": 0.0006680488586425781,
+              "min_time": 0.0,
+              "max_time": 0.0020041465759277344,
+              "total_time": 0.0020041465759277344
+            },
+            "route_optimization": {
+              "count": 3,
+              "avg_time": 0.6637889544169108,
+              "min_time": 0.15662479400634766,
+              "max_time": 1.6331143379211426,
+              "total_time": 1.9913668632507324
+            },
+            "experience_injection": {
+              "count": 3,
+              "avg_time": 0.0,
+              "min_time": 0.0,
+              "max_time": 0.0,
+              "total_time": 0.0
+            },
+            "osm_fetch": {
+              "count": 13,
+              "avg_time": 0.9314535214350774,
+              "min_time": 0.001434326171875,
+              "max_time": 1.5153467655181885,
+              "total_time": 12.108895778656006
+            },
+            "smart_limiting": {
+              "count": 13,
+              "avg_time": 0.0003183988424447867,
+              "min_time": 0.0,
+              "max_time": 0.002288341522216797,
+              "total_time": 0.0041391849517822266
+            },
+            "poi_id_stabilization": {
+              "count": 13,
+              "avg_time": 0.0002761253943810096,
+              "min_time": 0.0,
+              "max_time": 0.0020072460174560547,
+              "total_time": 0.003589630126953125
+            },
+            "semantic_index_build": {
+              "count": 1,
+              "avg_time": 0.11714339256286621,
+              "min_time": 0.11714339256286621,
+              "max_time": 0.11714339256286621,
+              "total_time": 0.11714339256286621
+            }
+          },
+          "vector_stats": {
+            "search_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "index_load_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "index_build_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "route_stats": {
+            "optimization_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "poi_count": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "distance": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "request_stats": {
+            "total_requests": 2,
+            "successful_requests": 2,
+            "success_rate": 1.0,
+            "avg_total_time": 1.101117730140686,
+            "min_total_time": 0.18074297904968262,
+            "max_total_time": 2.0214924812316895,
+            "avg_cache_hit_rate": 1.0
+          }
+        },
+        "validation": {
+          "valid": false,
+          "error": "Invalid days structure",
+          "retry": false
+        }
+      }
+    },
+    {
+      "run_number": 2,
+      "success": true,
+      "duration": 0.15101361274719238,
+      "expected_behavior": "city index cache hit",
+      "expected_time_range": [
+        0.5,
+        2.0
+      ],
+      "cache_states": {
+        "city_index_exists": true,
+        "vector_index_exists": true,
+        "city_index_loaded": true,
+        "vector_index_loaded": true
+      },
+      "performance_metrics": {
+        "timestamp": "2026-03-05T18:08:44.154380",
+        "cache_stats": {
+          "hit_rate": 1.0,
+          "total_requests": 4,
+          "hits": 4,
+          "misses": 0
+        },
+        "stage_stats": {
+          "semantic_search": {
+            "count": 3,
+            "avg_time": 0.1290872891743978,
+            "min_time": 0.0,
+            "max_time": 0.3731343746185303,
+            "total_time": 0.38726186752319336
+          },
+          "poi_intelligence_processing": {
+            "count": 4,
+            "avg_time": 0.0005701184272766113,
+            "min_time": 0.0,
+            "max_time": 0.0015587806701660156,
+            "total_time": 0.0022804737091064453
+          },
+          "wiki_scoring": {
+            "count": 4,
+            "avg_time": 0.0019081830978393555,
+            "min_time": 0.0,
+            "max_time": 0.003125905990600586,
+            "total_time": 0.007632732391357422
+          },
+          "authority_scoring": {
+            "count": 4,
+            "avg_time": 0.004875481128692627,
+            "min_time": 0.0019378662109375,
+            "max_time": 0.008704185485839844,
+            "total_time": 0.019501924514770508
+          },
+          "landmark_injection": {
+            "count": 4,
+            "avg_time": 0.0007783174514770508,
+            "min_time": 0.0,
+            "max_time": 0.0014886856079101562,
+            "total_time": 0.003113269805908203
+          },
+          "diversity_guard": {
+            "count": 4,
+            "avg_time": 0.00013369321823120117,
+            "min_time": 0.0,
+            "max_time": 0.0005347728729248047,
+            "total_time": 0.0005347728729248047
+          },
+          "restaurant_selection": {
+            "count": 4,
+            "avg_time": 0.0007516145706176758,
+            "min_time": 0.0,
+            "max_time": 0.0020041465759277344,
+            "total_time": 0.003006458282470703
+          },
+          "route_optimization": {
+            "count": 4,
+            "avg_time": 0.5326119065284729,
+            "min_time": 0.13908076286315918,
+            "max_time": 1.6331143379211426,
+            "total_time": 2.1304476261138916
+          },
+          "experience_injection": {
+            "count": 4,
+            "avg_time": 0.0002498030662536621,
+            "min_time": 0.0,
+            "max_time": 0.0009992122650146484,
+            "total_time": 0.0009992122650146484
+          },
+          "osm_fetch": {
+            "count": 13,
+            "avg_time": 0.9314535214350774,
+            "min_time": 0.001434326171875,
+            "max_time": 1.5153467655181885,
+            "total_time": 12.108895778656006
+          },
+          "smart_limiting": {
+            "count": 13,
+            "avg_time": 0.0003183988424447867,
+            "min_time": 0.0,
+            "max_time": 0.002288341522216797,
+            "total_time": 0.0041391849517822266
+          },
+          "poi_id_stabilization": {
+            "count": 13,
+            "avg_time": 0.0002761253943810096,
+            "min_time": 0.0,
+            "max_time": 0.0020072460174560547,
+            "total_time": 0.003589630126953125
+          },
+          "semantic_index_build": {
+            "count": 1,
+            "avg_time": 0.11714339256286621,
+            "min_time": 0.11714339256286621,
+            "max_time": 0.11714339256286621,
+            "total_time": 0.11714339256286621
+          }
+        },
+        "vector_stats": {
+          "search_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "index_load_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "index_build_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "route_stats": {
+          "optimization_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "poi_count": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "distance": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "request_stats": {
+          "total_requests": 4,
+          "successful_requests": 4,
+          "success_rate": 1.0,
+          "avg_total_time": 0.669880211353302,
+          "min_total_time": 0.15101361274719238,
+          "max_total_time": 2.0214924812316895,
+          "avg_cache_hit_rate": 1.0
+        }
+      },
+      "validation_result": {
+        "valid": false,
+        "issues": [
+          "Missing field: days",
+          "Days count mismatch: expected 2, got 0"
+        ]
+      },
+      "result": {
+        "destination": "Paris",
+        "version": "v13.0-stable-semantic",
+        "itinerary_id": "1d5fbe15-dba8-4233-a3c7-2eb8152915f4",
+        "_backend_ms": 151.01361274719238,
+        "_attractions_discovered": 10,
+        "performance": {
+          "timestamp": "2026-03-05T18:08:44.153380",
+          "cache_stats": {
+            "hit_rate": 1.0,
+            "total_requests": 3,
+            "hits": 3,
+            "misses": 0
+          },
+          "stage_stats": {
+            "semantic_search": {
+              "count": 3,
+              "avg_time": 0.1290872891743978,
+              "min_time": 0.0,
+              "max_time": 0.3731343746185303,
+              "total_time": 0.38726186752319336
+            },
+            "poi_intelligence_processing": {
+              "count": 4,
+              "avg_time": 0.0005701184272766113,
+              "min_time": 0.0,
+              "max_time": 0.0015587806701660156,
+              "total_time": 0.0022804737091064453
+            },
+            "wiki_scoring": {
+              "count": 4,
+              "avg_time": 0.0019081830978393555,
+              "min_time": 0.0,
+              "max_time": 0.003125905990600586,
+              "total_time": 0.007632732391357422
+            },
+            "authority_scoring": {
+              "count": 4,
+              "avg_time": 0.004875481128692627,
+              "min_time": 0.0019378662109375,
+              "max_time": 0.008704185485839844,
+              "total_time": 0.019501924514770508
+            },
+            "landmark_injection": {
+              "count": 4,
+              "avg_time": 0.0007783174514770508,
+              "min_time": 0.0,
+              "max_time": 0.0014886856079101562,
+              "total_time": 0.003113269805908203
+            },
+            "diversity_guard": {
+              "count": 4,
+              "avg_time": 0.00013369321823120117,
+              "min_time": 0.0,
+              "max_time": 0.0005347728729248047,
+              "total_time": 0.0005347728729248047
+            },
+            "restaurant_selection": {
+              "count": 4,
+              "avg_time": 0.0007516145706176758,
+              "min_time": 0.0,
+              "max_time": 0.0020041465759277344,
+              "total_time": 0.003006458282470703
+            },
+            "route_optimization": {
+              "count": 4,
+              "avg_time": 0.5326119065284729,
+              "min_time": 0.13908076286315918,
+              "max_time": 1.6331143379211426,
+              "total_time": 2.1304476261138916
+            },
+            "experience_injection": {
+              "count": 4,
+              "avg_time": 0.0002498030662536621,
+              "min_time": 0.0,
+              "max_time": 0.0009992122650146484,
+              "total_time": 0.0009992122650146484
+            },
+            "osm_fetch": {
+              "count": 13,
+              "avg_time": 0.9314535214350774,
+              "min_time": 0.001434326171875,
+              "max_time": 1.5153467655181885,
+              "total_time": 12.108895778656006
+            },
+            "smart_limiting": {
+              "count": 13,
+              "avg_time": 0.0003183988424447867,
+              "min_time": 0.0,
+              "max_time": 0.002288341522216797,
+              "total_time": 0.0041391849517822266
+            },
+            "poi_id_stabilization": {
+              "count": 13,
+              "avg_time": 0.0002761253943810096,
+              "min_time": 0.0,
+              "max_time": 0.0020072460174560547,
+              "total_time": 0.003589630126953125
+            },
+            "semantic_index_build": {
+              "count": 1,
+              "avg_time": 0.11714339256286621,
+              "min_time": 0.11714339256286621,
+              "max_time": 0.11714339256286621,
+              "total_time": 0.11714339256286621
+            }
+          },
+          "vector_stats": {
+            "search_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "index_load_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "index_build_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "route_stats": {
+            "optimization_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "poi_count": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "distance": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "request_stats": {
+            "total_requests": 3,
+            "successful_requests": 3,
+            "success_rate": 1.0,
+            "avg_total_time": 0.8428357442220052,
+            "min_total_time": 0.18074297904968262,
+            "max_total_time": 2.0214924812316895,
+            "avg_cache_hit_rate": 1.0
+          }
+        },
+        "validation": {
+          "valid": false,
+          "error": "Invalid days structure",
+          "retry": false
+        }
+      }
+    },
+    {
+      "run_number": 3,
+      "success": true,
+      "duration": 0.15874457359313965,
+      "expected_behavior": "vector index cache hit",
+      "expected_time_range": [
+        0.1,
+        1.0
+      ],
+      "cache_states": {
+        "city_index_exists": true,
+        "vector_index_exists": true,
+        "city_index_loaded": true,
+        "vector_index_loaded": true
+      },
+      "performance_metrics": {
+        "timestamp": "2026-03-05T18:08:45.325674",
+        "cache_stats": {
+          "hit_rate": 1.0,
+          "total_requests": 5,
+          "hits": 5,
+          "misses": 0
+        },
+        "stage_stats": {
+          "semantic_search": {
+            "count": 4,
+            "avg_time": 0.09681546688079834,
+            "min_time": 0.0,
+            "max_time": 0.3731343746185303,
+            "total_time": 0.38726186752319336
+          },
+          "poi_intelligence_processing": {
+            "count": 5,
+            "avg_time": 0.0010522842407226563,
+            "min_time": 0.0,
+            "max_time": 0.002980947494506836,
+            "total_time": 0.005261421203613281
+          },
+          "wiki_scoring": {
+            "count": 5,
+            "avg_time": 0.001732635498046875,
+            "min_time": 0.0,
+            "max_time": 0.003125905990600586,
+            "total_time": 0.008663177490234375
+          },
+          "authority_scoring": {
+            "count": 5,
+            "avg_time": 0.004993438720703125,
+            "min_time": 0.0019378662109375,
+            "max_time": 0.008704185485839844,
+            "total_time": 0.024967193603515625
+          },
+          "landmark_injection": {
+            "count": 5,
+            "avg_time": 0.0006226539611816406,
+            "min_time": 0.0,
+            "max_time": 0.0014886856079101562,
+            "total_time": 0.003113269805908203
+          },
+          "diversity_guard": {
+            "count": 5,
+            "avg_time": 0.00010695457458496094,
+            "min_time": 0.0,
+            "max_time": 0.0005347728729248047,
+            "total_time": 0.0005347728729248047
+          },
+          "restaurant_selection": {
+            "count": 5,
+            "avg_time": 0.0006012916564941406,
+            "min_time": 0.0,
+            "max_time": 0.0020041465759277344,
+            "total_time": 0.003006458282470703
+          },
+          "route_optimization": {
+            "count": 5,
+            "avg_time": 0.4554079532623291,
+            "min_time": 0.13908076286315918,
+            "max_time": 1.6331143379211426,
+            "total_time": 2.2770397663116455
+          },
+          "experience_injection": {
+            "count": 5,
+            "avg_time": 0.0001998424530029297,
+            "min_time": 0.0,
+            "max_time": 0.0009992122650146484,
+            "total_time": 0.0009992122650146484
+          },
+          "osm_fetch": {
+            "count": 13,
+            "avg_time": 0.9314535214350774,
+            "min_time": 0.001434326171875,
+            "max_time": 1.5153467655181885,
+            "total_time": 12.108895778656006
+          },
+          "smart_limiting": {
+            "count": 13,
+            "avg_time": 0.0003183988424447867,
+            "min_time": 0.0,
+            "max_time": 0.002288341522216797,
+            "total_time": 0.0041391849517822266
+          },
+          "poi_id_stabilization": {
+            "count": 13,
+            "avg_time": 0.0002761253943810096,
+            "min_time": 0.0,
+            "max_time": 0.0020072460174560547,
+            "total_time": 0.003589630126953125
+          },
+          "semantic_index_build": {
+            "count": 1,
+            "avg_time": 0.11714339256286621,
+            "min_time": 0.11714339256286621,
+            "max_time": 0.11714339256286621,
+            "total_time": 0.11714339256286621
+          }
+        },
+        "vector_stats": {
+          "search_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "index_load_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "index_build_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "route_stats": {
+          "optimization_time": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "poi_count": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "distance": {
+            "count": 0,
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        },
+        "request_stats": {
+          "total_requests": 5,
+          "successful_requests": 5,
+          "success_rate": 1.0,
+          "avg_total_time": 0.5676530838012696,
+          "min_total_time": 0.15101361274719238,
+          "max_total_time": 2.0214924812316895,
+          "avg_cache_hit_rate": 1.0
+        }
+      },
+      "validation_result": {
+        "valid": false,
+        "issues": [
+          "Missing field: days",
+          "Days count mismatch: expected 2, got 0"
+        ]
+      },
+      "result": {
+        "destination": "Paris",
+        "version": "v13.0-stable-semantic",
+        "itinerary_id": "11223ee5-4067-4c45-a3eb-7382d7e17031",
+        "_backend_ms": 158.74457359313965,
+        "_attractions_discovered": 10,
+        "performance": {
+          "timestamp": "2026-03-05T18:08:45.324806",
+          "cache_stats": {
+            "hit_rate": 1.0,
+            "total_requests": 4,
+            "hits": 4,
+            "misses": 0
+          },
+          "stage_stats": {
+            "semantic_search": {
+              "count": 4,
+              "avg_time": 0.09681546688079834,
+              "min_time": 0.0,
+              "max_time": 0.3731343746185303,
+              "total_time": 0.38726186752319336
+            },
+            "poi_intelligence_processing": {
+              "count": 5,
+              "avg_time": 0.0010522842407226563,
+              "min_time": 0.0,
+              "max_time": 0.002980947494506836,
+              "total_time": 0.005261421203613281
+            },
+            "wiki_scoring": {
+              "count": 5,
+              "avg_time": 0.001732635498046875,
+              "min_time": 0.0,
+              "max_time": 0.003125905990600586,
+              "total_time": 0.008663177490234375
+            },
+            "authority_scoring": {
+              "count": 5,
+              "avg_time": 0.004993438720703125,
+              "min_time": 0.0019378662109375,
+              "max_time": 0.008704185485839844,
+              "total_time": 0.024967193603515625
+            },
+            "landmark_injection": {
+              "count": 5,
+              "avg_time": 0.0006226539611816406,
+              "min_time": 0.0,
+              "max_time": 0.0014886856079101562,
+              "total_time": 0.003113269805908203
+            },
+            "diversity_guard": {
+              "count": 5,
+              "avg_time": 0.00010695457458496094,
+              "min_time": 0.0,
+              "max_time": 0.0005347728729248047,
+              "total_time": 0.0005347728729248047
+            },
+            "restaurant_selection": {
+              "count": 5,
+              "avg_time": 0.0006012916564941406,
+              "min_time": 0.0,
+              "max_time": 0.0020041465759277344,
+              "total_time": 0.003006458282470703
+            },
+            "route_optimization": {
+              "count": 5,
+              "avg_time": 0.4554079532623291,
+              "min_time": 0.13908076286315918,
+              "max_time": 1.6331143379211426,
+              "total_time": 2.2770397663116455
+            },
+            "experience_injection": {
+              "count": 5,
+              "avg_time": 0.0001998424530029297,
+              "min_time": 0.0,
+              "max_time": 0.0009992122650146484,
+              "total_time": 0.0009992122650146484
+            },
+            "osm_fetch": {
+              "count": 13,
+              "avg_time": 0.9314535214350774,
+              "min_time": 0.001434326171875,
+              "max_time": 1.5153467655181885,
+              "total_time": 12.108895778656006
+            },
+            "smart_limiting": {
+              "count": 13,
+              "avg_time": 0.0003183988424447867,
+              "min_time": 0.0,
+              "max_time": 0.002288341522216797,
+              "total_time": 0.0041391849517822266
+            },
+            "poi_id_stabilization": {
+              "count": 13,
+              "avg_time": 0.0002761253943810096,
+              "min_time": 0.0,
+              "max_time": 0.0020072460174560547,
+              "total_time": 0.003589630126953125
+            },
+            "semantic_index_build": {
+              "count": 1,
+              "avg_time": 0.11714339256286621,
+              "min_time": 0.11714339256286621,
+              "max_time": 0.11714339256286621,
+              "total_time": 0.11714339256286621
+            }
+          },
+          "vector_stats": {
+            "search_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "index_load_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "index_build_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "route_stats": {
+            "optimization_time": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "poi_count": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "distance": {
+              "count": 0,
+              "avg": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            }
+          },
+          "request_stats": {
+            "total_requests": 4,
+            "successful_requests": 4,
+            "success_rate": 1.0,
+            "avg_total_time": 0.669880211353302,
+            "min_total_time": 0.15101361274719238,
+            "max_total_time": 2.0214924812316895,
+            "avg_cache_hit_rate": 1.0
+          }
+        },
+        "validation": {
+          "valid": false,
+          "error": "Invalid days structure",
+          "retry": false
+        }
+      }
+    }
+  ],
+  "sequence_statistics": {
+    "total_runs": 3,
+    "successful_runs": 3,
+    "success_rate": 1.0,
+    "duration_stats": {
+      "first_run": 0.32627177238464355,
+      "second_run": 0.15101361274719238,
+      "third_run": 0.15874457359313965,
+      "min_duration": 0.15101361274719238,
+      "max_duration": 0.32627177238464355,
+      "avg_duration": 0.21200998624165854
+    },
+    "cache_improvement": {
+      "first_to_second": 53.71539142247291,
+      "second_to_third": -5.119380104421082,
+      "total_improvement": 51.345906379545816
+    },
+    "target_achieved": true
+  },
+  "validation_report": {
+    "cache_effectiveness": {
+      "effective": true,
+      "speed_improvement_percent": 51.345906379545816,
+      "time_saved_seconds": 0.1675271987915039,
+      "target_achieved": true,
+      "final_duration": 0.15874457359313965,
+      "initial_duration": 0.32627177238464355
+    },
+    "performance_analysis": {
+      "trend": "stable",
+      "slope": -0.08376359939575195,
+      "consistency": false,
+      "variation_coefficient": 0.4670963013253564
+    },
+    "behavior_validation": {
+      "run_1_osm_build": false,
+      "run_2_city_cache": true,
+      "run_3_vector_cache": true,
+      "overall_valid": false
+    },
+    "overall_assessment": {
+      "overall_score": 0.8783647659488645,
+      "grade": "A (Very Good)",
+      "score_components": {
+        "success_rate": 1.0,
+        "improvement": 0.5134590637954581,
+        "target_achieved": 1.0,
+        "cache_effective": 1.0
+      },
+      "production_ready": true
+    },
+    "recommendations": [
+      "Cache system working well! Continue monitoring performance."
+    ]
+  }
+}

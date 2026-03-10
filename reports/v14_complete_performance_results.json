@@ -1,0 +1,51 @@
+{
+  "test_timestamp": "2026-03-06T10:39:58.556634",
+  "system_version": "V14.0-Production-Scalable",
+  "scenarios_tested": [
+    "v14_smoke",
+    "v14_light_load"
+  ],
+  "load_test_results": {},
+  "quality_metrics": {
+    "test_cases": 4,
+    "passed_cases": 4,
+    "avg_formatting_score": 100.0,
+    "structure_validity": 4,
+    "cache_performance": 0.0,
+    "async_performance": 0.0
+  },
+  "cache_metrics": {
+    "cold_requests": 5,
+    "warm_requests": 10,
+    "cache_hits": 10,
+    "avg_cold_time": 2.0315226554870605,
+    "avg_warm_time": 2.0283530235290526,
+    "cache_hit_rate": 100.0,
+    "redis_connected": false
+  },
+  "overall_assessment": {
+    "production_ready": false,
+    "overall_score": 0,
+    "load_test_average": 0,
+    "quality_score": 100.0,
+    "cache_score": 100.0,
+    "v14_targets_met": 0,
+    "total_targets": 5
+  },
+  "v14_vs_v13_comparison": {
+    "v13_metrics": {
+      "avg_latency": 8.24,
+      "p95_latency": 14.0,
+      "throughput": 1.02,
+      "success_rate": 100.0
+    },
+    "v14_metrics": {
+      "avg_latency": 0,
+      "p95_latency": 0,
+      "throughput": 0,
+      "success_rate": 0
+    },
+    "improvements": {},
+    "overall_improvement": 0
+  }
+}

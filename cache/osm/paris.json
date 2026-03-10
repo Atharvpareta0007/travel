@@ -1,0 +1,141 @@
+{
+  "city": "Paris",
+  "fetched_at": "2026-03-06T17:55:34.818413",
+  "pois": [
+    {
+      "name": "Eiffel Tower",
+      "category": "monument",
+      "lat": 48.8584,
+      "lon": 2.2945,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Eiffel Tower"
+      },
+      "_normalized_name": "eiffel tower"
+    },
+    {
+      "name": "Louvre Museum",
+      "category": "museum",
+      "lat": 48.8606,
+      "lon": 2.3376,
+      "osm_tags": {
+        "tourism": "museum",
+        "wikipedia": "en:Louvre"
+      },
+      "_normalized_name": "louvre museum"
+    },
+    {
+      "name": "Notre-Dame de Paris",
+      "category": "monument",
+      "lat": 48.853,
+      "lon": 2.3499,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Notre-Dame de Paris"
+      },
+      "_normalized_name": "notredame de paris"
+    },
+    {
+      "name": "Arc de Triomphe",
+      "category": "monument",
+      "lat": 48.8738,
+      "lon": 2.295,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Arc de Triomphe"
+      },
+      "_normalized_name": "arc de triomphe"
+    },
+    {
+      "name": "Musée d'Orsay",
+      "category": "museum",
+      "lat": 48.8599,
+      "lon": 2.3265,
+      "osm_tags": {
+        "tourism": "museum",
+        "wikipedia": "en:Musée d'Orsay"
+      },
+      "_normalized_name": "musee dorsay"
+    },
+    {
+      "name": "Sacré-Cœur",
+      "category": "temple",
+      "lat": 48.8867,
+      "lon": 2.3431,
+      "osm_tags": {
+        "tourism": "viewpoint",
+        "wikipedia": "en:Sacré-Cœur, Paris"
+      },
+      "_normalized_name": "sacrecur"
+    },
+    {
+      "name": "Jardin des Tuileries",
+      "category": "garden",
+      "lat": 48.8635,
+      "lon": 2.3274,
+      "osm_tags": {
+        "leisure": "garden",
+        "wikipedia": "en:Tuileries Garden"
+      },
+      "_normalized_name": "jardin des tuileries"
+    },
+    {
+      "name": "Panthéon",
+      "category": "monument",
+      "lat": 48.8462,
+      "lon": 2.3464,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Panthéon"
+      },
+      "_normalized_name": "pantheon"
+    },
+    {
+      "name": "Palais Garnier",
+      "category": "attraction",
+      "lat": 48.8719,
+      "lon": 2.3316,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Palais Garnier"
+      },
+      "_normalized_name": "palais garnier"
+    },
+    {
+      "name": "Sainte-Chapelle",
+      "category": "temple",
+      "lat": 48.8554,
+      "lon": 2.345,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Sainte-Chapelle"
+      },
+      "_normalized_name": "saintechapelle"
+    },
+    {
+      "name": "Les Halles",
+      "category": "market",
+      "lat": 48.8617,
+      "lon": 2.3444,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "les halles"
+    },
+    {
+      "name": "Le Marais",
+      "category": "attraction",
+      "lat": 48.8575,
+      "lon": 2.3592,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "le marais"
+    }
+  ],
+  "metadata": {
+    "count": 12,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

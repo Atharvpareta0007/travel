@@ -1,0 +1,964 @@
+{
+  "nominatim_95ea4fd280743aa18be42e4cff980ae1": {
+    "data": {
+      "place_id": 88715228,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 7444,
+      "lat": "48.8588897",
+      "lon": "2.3200410",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 15,
+      "importance": 0.897098092136026,
+      "addresstype": "suburb",
+      "name": "Paris",
+      "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+      "address": {
+        "suburb": "Paris",
+        "city_district": "Paris",
+        "city": "Paris",
+        "ISO3166-2-lvl6": "FR-75C",
+        "state": "Ile-de-France",
+        "ISO3166-2-lvl4": "FR-IDF",
+        "region": "Metropolitan France",
+        "country": "France",
+        "country_code": "fr"
+      },
+      "extratags": {
+        "capital": "yes",
+        "wikidata": "Q90",
+        "ref:INSEE": "75056",
+        "wikipedia": "fr:Paris",
+        "population": "2133111",
+        "ref:FR:MGP": "T1",
+        "ref:FR:SIREN": "217500016",
+        "population:date": "2021"
+      },
+      "boundingbox": [
+        "48.8155755",
+        "48.9021560",
+        "2.2241220",
+        "2.4697602"
+      ]
+    },
+    "timestamp": 1772692526.8575206
+  },
+  "nominatim_0b0edd40bbe45d307a7dcabbaaeee51a": {
+    "data": {
+      "place_id": 241611141,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1543125,
+      "lat": "35.6768601",
+      "lon": "139.7638947",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 8,
+      "importance": 0.8337626616070368,
+      "addresstype": "province",
+      "name": "Tokyo",
+      "display_name": "Tokyo, Japan",
+      "address": {
+        "province": "Tokyo",
+        "ISO3166-2-lvl4": "JP-13",
+        "country": "Japan",
+        "country_code": "jp"
+      },
+      "extratags": {
+        "rank": "0",
+        "place": "province",
+        "capital": "yes",
+        "website": "https://www.metro.tokyo.lg.jp/",
+        "wikidata": "Q1490",
+        "wikipedia": "ja:東京都",
+        "population": "13613660",
+        "linked_place": "city",
+        "wikipedia:en": "Tokyo",
+        "capital_ISO3166-1": "yes",
+        "wikimedia_commons": "Category:Tokyo",
+        "wikidata_unofficial": "Q7473516"
+      },
+      "boundingbox": [
+        "20.2145811",
+        "35.8984245",
+        "135.8536855",
+        "154.2055410"
+      ]
+    },
+    "timestamp": 1772692779.6773598
+  },
+  "nominatim_109f723116fd1083280b1dd812fffa01": {
+    "data": {
+      "place_id": 423955799,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 175905,
+      "lat": "40.7127281",
+      "lon": "-74.0060152",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 10,
+      "importance": 0.8817923363604117,
+      "addresstype": "city",
+      "name": "New York",
+      "display_name": "New York, United States",
+      "address": {
+        "city": "New York",
+        "state": "New York",
+        "ISO3166-2-lvl4": "US-NY",
+        "country": "United States",
+        "country_code": "us"
+      },
+      "extratags": {
+        "ele": "10",
+        "rank": "0",
+        "capital": "5",
+        "website": "https://www.nyc.gov",
+        "nickname": "The Big Apple",
+        "wikidata": "Q60",
+        "wikipedia": "en:New York City",
+        "importance": "international",
+        "population": "8467513",
+        "start_date": "1674-11-01",
+        "border_type": "city",
+        "linked_place": "city",
+        "nist:fips_code": "3608151000",
+        "ref:us:ny:swis": "650000",
+        "population:date": "2021-07-01",
+        "wikimedia_commons": "Category:New York City"
+      },
+      "boundingbox": [
+        "40.4765780",
+        "40.9176300",
+        "-74.2588430",
+        "-73.7002330"
+      ]
+    },
+    "timestamp": 1772693269.8775532
+  },
+  "nominatim_57ad6390477a5728bd176f5bd31a3e1e": {
+    "data": {
+      "place_id": 406351842,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 12803764,
+      "lat": "5.5571096",
+      "lon": "-0.2012376",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.6429385255465778,
+      "addresstype": "city",
+      "name": "Accra",
+      "display_name": "Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana",
+      "address": {
+        "city": "Accra",
+        "county": "Korle-Klottey Municipal District",
+        "state": "Greater Accra Region",
+        "ISO3166-2-lvl4": "GH-AA",
+        "country": "Ghana",
+        "country_code": "gh"
+      },
+      "extratags": {
+        "ele": "61",
+        "capital": "yes",
+        "wikidata": "Q3761",
+        "wikipedia": "en:Accra",
+        "population": "2388000",
+        "linked_place": "city",
+        "capital_ISO3166-1": "yes"
+      },
+      "boundingbox": [
+        "5.5171908",
+        "5.6673682",
+        "-0.2841318",
+        "-0.0548565"
+      ]
+    },
+    "timestamp": 1772693487.2079623
+  },
+  "nominatim_f287da69d1fcfc5f16c850f94ed19061": {
+    "data": {
+      "place_id": 229334339,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 245709027,
+      "lat": "22.7203616",
+      "lon": "75.8681996",
+      "class": "place",
+      "type": "city",
+      "place_rank": 16,
+      "importance": 0.5545639867893586,
+      "addresstype": "city",
+      "name": "Indore",
+      "display_name": "Indore, Juni Indore Tahsil, Indore, Madhya Pradesh, 452001, India",
+      "address": {
+        "city": "Indore",
+        "county": "Juni Indore Tahsil",
+        "state_district": "Indore",
+        "state": "Madhya Pradesh",
+        "ISO3166-2-lvl4": "IN-MP",
+        "postcode": "452001",
+        "country": "India",
+        "country_code": "in"
+      },
+      "extratags": {
+        "capital": "5",
+        "wikidata": "Q66616",
+        "place:cca": "b1",
+        "population": "3272335"
+      },
+      "boundingbox": [
+        "22.5603616",
+        "22.8803616",
+        "75.7081996",
+        "76.0281996"
+      ]
+    },
+    "timestamp": 1772693513.6220398
+  },
+  "nominatim_2fafea4772929a4c83a631173300d872": {
+    "data": {
+      "place_id": 425938087,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 11251493,
+      "lat": "15.3004543",
+      "lon": "74.0855134",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 8,
+      "importance": 0.6492493093357226,
+      "addresstype": "state",
+      "name": "Goa",
+      "display_name": "Goa, India",
+      "address": {
+        "state": "Goa",
+        "ISO3166-2-lvl4": "IN-GA",
+        "country": "India",
+        "country_code": "in"
+      },
+      "extratags": {
+        "wikidata": "Q1171",
+        "wikipedia": "en:Goa",
+        "state_code": "GA",
+        "linked_place": "state",
+        "ref:LGD:state": "30"
+      },
+      "boundingbox": [
+        "14.7529315",
+        "15.8007631",
+        "73.6756012",
+        "74.3361139"
+      ]
+    },
+    "timestamp": 1772694608.0802042
+  },
+  "nominatim_122da26d39be29188285c2d537c001c1": {
+    "data": {
+      "place_id": 25579454,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 1615621,
+      "lat": "-8.2271303",
+      "lon": "115.1919203",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 8,
+      "importance": 0.6459385175276573,
+      "addresstype": "state",
+      "name": "Bali",
+      "display_name": "Bali, Lesser Sunda Islands, Indonesia",
+      "address": {
+        "state": "Bali",
+        "ISO3166-2-lvl4": "ID-BA",
+        "archipelago": "Lesser Sunda Islands",
+        "ISO3166-2-lvl3": "ID-NU",
+        "country": "Indonesia",
+        "country_code": "id"
+      },
+      "extratags": {
+        "website": "https://baliprov.go.id/",
+        "timezone": "Asia/Makassar",
+        "wikidata": "Q3125978",
+        "wikipedia": "id:Bali",
+        "population": "4375263",
+        "linked_place": "state",
+        "population:date": "2024",
+        "ref:ID:kemendagri": "51"
+      },
+      "boundingbox": [
+        "-9.0502287",
+        "-7.4627963",
+        "114.4126778",
+        "115.8324222"
+      ]
+    },
+    "timestamp": 1772694769.3788497
+  },
+  "nominatim_8e0a9f767f427e773afa1c72bf13d220": {
+    "data": {
+      "place_id": 429419996,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 20172352,
+      "lat": "46.3802707",
+      "lon": "8.8713127",
+      "class": "natural",
+      "type": "mountain_range",
+      "place_rank": 18,
+      "importance": 0.5225262944760339,
+      "addresstype": "mountain_range",
+      "name": "Swiss Alps",
+      "display_name": "Swiss Alps, Ticino, Switzerland",
+      "address": {
+        "mountain_range": "Swiss Alps",
+        "state": "Ticino",
+        "ISO3166-2-lvl4": "CH-TI",
+        "country": "Switzerland",
+        "country_code": "ch"
+      },
+      "extratags": {
+        "wikidata": "Q25220",
+        "wikipedia": "en:Swiss Alps"
+      },
+      "boundingbox": [
+        "45.9103162",
+        "46.8205027",
+        "8.0458485",
+        "9.6907402"
+      ]
+    },
+    "timestamp": 1772694985.6593754
+  },
+  "nominatim_1bc12c52592b40ecbaa6ccda16aaebf8": {
+    "data": {
+      "place_id": 278071850,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2202162,
+      "lat": "46.6033540",
+      "lon": "1.8883335",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 4,
+      "importance": 0.9781609870055644,
+      "addresstype": "country",
+      "name": "France",
+      "display_name": "France",
+      "address": {
+        "country": "France",
+        "country_code": "fr"
+      },
+      "extratags": {
+        "flag": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Flag_of_France.svg",
+        "sqkm": "643801",
+        "currency": "EUR",
+        "wikidata": "Q142",
+        "wikipedia": "fr:France",
+        "euro_const": "FR",
+        "population": "67852556",
+        "border_type": "territorial",
+        "capital_city": "Paris",
+        "driving_side": "right",
+        "linked_place": "country",
+        "population:date": "2021-01-01",
+        "ISO3166-1:alpha2": "FR",
+        "ISO3166-1:alpha3": "FRA",
+        "default_language": "fr",
+        "ISO3166-1:numeric": "250",
+        "country_code_fips": "FR",
+        "wikimedia_commons": "Category:France"
+      },
+      "boundingbox": [
+        "-50.2187169",
+        "51.3055721",
+        "-178.3873749",
+        "172.3057152"
+      ]
+    },
+    "timestamp": 1772695021.2050874
+  },
+  "nominatim_fd4cb91c45aeaaea21a216e385b49524": {
+    "data": {
+      "place_id": 73011404,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 365331,
+      "lat": "42.6384261",
+      "lon": "12.6742970",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 4,
+      "importance": 0.9472892328660153,
+      "addresstype": "country",
+      "name": "Italy",
+      "display_name": "Italy",
+      "address": {
+        "country": "Italy",
+        "country_code": "it"
+      },
+      "extratags": {
+        "flag": "https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg",
+        "sqkm": "301340",
+        "currency": "EUR",
+        "timezone": "Europe/Rome",
+        "wikidata": "Q38",
+        "wikipedia": "it:Italia",
+        "population": "58983000",
+        "start_date": "1946-06-10",
+        "capital_city": "Rome",
+        "driving_side": "right",
+        "linked_place": "country",
+        "population:date": "2022-04-08",
+        "ISO3166-1:alpha2": "IT",
+        "ISO3166-1:alpha3": "ITA",
+        "default_language": "it",
+        "ISO3166-1:numeric": "380",
+        "country_code_fips": "IT",
+        "official_language": "it",
+        "wikimedia_commons": "Category:Italy",
+        "TMC:cid_58:tabcd_1:Class": "Area",
+        "TMC:cid_58:tabcd_1:LCLversion": "8.00",
+        "TMC:cid_58:tabcd_1:LocationCode": "11"
+      },
+      "boundingbox": [
+        "35.2889616",
+        "47.0921485",
+        "6.6272658",
+        "18.7844746"
+      ]
+    },
+    "timestamp": 1772695241.9097507
+  },
+  "nominatim_adfb529fae6d88489fae46d21ed7eb78": {
+    "data": {
+      "place_id": 242980897,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 382313,
+      "lat": "36.5748441",
+      "lon": "139.2394179",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 4,
+      "importance": 0.9383765725984483,
+      "addresstype": "country",
+      "name": "Japan",
+      "display_name": "Japan",
+      "address": {
+        "country": "Japan",
+        "country_code": "jp"
+      },
+      "extratags": {
+        "flag": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Flag_of_Japan.svg",
+        "sqkm": "377915",
+        "place": "country",
+        "timezone": "Asia/Tokyo",
+        "wikidata": "Q17",
+        "wikipedia": "ja:日本",
+        "population": "127360000",
+        "source:sqkm": "CIA World Factbook",
+        "capital_city": "Tokyo",
+        "driving_side": "left",
+        "linked_place": "country",
+        "ISO3166-1:alpha2": "JP",
+        "ISO3166-1:alpha3": "JPN",
+        "default_language": "ja",
+        "ISO3166-1:numeric": "392",
+        "country_code_fips": "JA",
+        "source:population": "http://www.stat.go.jp/english/data/jinsui/tsuki/index.htm 2010",
+        "wikimedia_commons": "Category:Japan",
+        "country_code_iso3166_1_alpha_2": "JP"
+      },
+      "boundingbox": [
+        "20.2145811",
+        "45.7112046",
+        "122.7141754",
+        "154.2055410"
+      ]
+    },
+    "timestamp": 1772695483.2336392
+  },
+  "nominatim_adaa7045db8f5b9c27d693f066a5e537": {
+    "data": {
+      "place_id": 248315243,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 4383050917,
+      "lat": "34.7807264",
+      "lon": "135.4210165",
+      "class": "tourism",
+      "type": "information",
+      "place_rank": 30,
+      "importance": 5.737468528262787e-05,
+      "addresstype": "tourism",
+      "name": "Major Public Facilities in Itami City",
+      "display_name": "Major Public Facilities in Itami City, 古城橋, Itami 1-chome, Itami, Hyogo Prefecture, 664-8799, Japan",
+      "address": {
+        "tourism": "Major Public Facilities in Itami City",
+        "road": "古城橋",
+        "neighbourhood": "Itami 1-chome",
+        "city": "Itami",
+        "province": "Hyogo Prefecture",
+        "ISO3166-2-lvl4": "JP-28",
+        "postcode": "664-8799",
+        "country": "Japan",
+        "country_code": "jp"
+      },
+      "extratags": {
+        "information": "map"
+      },
+      "boundingbox": [
+        "34.7806764",
+        "34.7807764",
+        "135.4209665",
+        "135.4210665"
+      ]
+    },
+    "timestamp": 1772695945.2468827
+  },
+  "nominatim_dfea07ee2daedaca57165cbce50f23c3": {
+    "data": {
+      "place_id": 259398780,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 175342,
+      "lat": "51.5074456",
+      "lon": "-0.1277653",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 10,
+      "importance": 0.8920997258748663,
+      "addresstype": "city",
+      "name": "Greater London",
+      "display_name": "Greater London, England, United Kingdom",
+      "address": {
+        "city": "Greater London",
+        "state": "England",
+        "ISO3166-2-lvl4": "GB-ENG",
+        "country": "United Kingdom",
+        "country_code": "gb"
+      },
+      "extratags": {
+        "ele": "15",
+        "capital": "yes",
+        "ref:gss": "E61000001",
+        "website": "https://www.london.gov.uk/",
+        "wikidata": "Q84",
+        "wikipedia": "en:Greater London",
+        "importance": "international",
+        "is_capital": "country",
+        "population": "8908083",
+        "ref:nuts:1": "UKI",
+        "council_name": "Greater London Authority",
+        "linked_place": "city",
+        "wikimedia_commons": "Category:London"
+      },
+      "boundingbox": [
+        "51.2867601",
+        "51.6918741",
+        "-0.5103751",
+        "0.3340155"
+      ]
+    },
+    "timestamp": 1772714209.8966203
+  },
+  "nominatim_65fa7690fe8d60edf9abd44c1765ed17": {
+    "data": {
+      "place_id": 413506254,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 41485,
+      "lat": "41.8933203",
+      "lon": "12.4829321",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.8563247902186547,
+      "addresstype": "city",
+      "name": "Rome",
+      "display_name": "Rome, Roma Capitale, Lazio, Italy",
+      "address": {
+        "city": "Rome",
+        "county": "Roma Capitale",
+        "ISO3166-2-lvl6": "IT-RM",
+        "state": "Lazio",
+        "ISO3166-2-lvl4": "IT-62",
+        "country": "Italy",
+        "country_code": "it"
+      },
+      "extratags": {
+        "ele": "21",
+        "flag": "File:Flag of Rome.svg",
+        "rank": "0",
+        "capital": "yes",
+        "website": "https://www.comune.roma.it/",
+        "gfoss_id": "5002",
+        "nickname": "La città eterna",
+        "wikidata": "Q220",
+        "ref:ISTAT": "058091",
+        "wikipedia": "it:Roma Capitale",
+        "is_capital": "country",
+        "population": "2848084",
+        "ref:catasto": "H501",
+        "coat_of_arms": "File:Roma-Stemma.svg",
+        "linked_place": "city",
+        "population:date": "2019",
+        "capital_ISO3166-1": "yes",
+        "old_official_name": "Comune di Roma",
+        "wikimedia_commons": "Category:Rome"
+      },
+      "boundingbox": [
+        "41.6556417",
+        "42.1410285",
+        "12.2344669",
+        "12.8557603"
+      ]
+    },
+    "timestamp": 1772714212.4565682
+  },
+  "nominatim_78568802c96278cf26138b73b41ab5b3": {
+    "data": {
+      "place_id": 75980625,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 347950,
+      "lat": "41.3825802",
+      "lon": "2.1770730",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 16,
+      "importance": 0.8035003209691789,
+      "addresstype": "city",
+      "name": "Barcelona",
+      "display_name": "Barcelona, Barcelonès, Barcelona, Catalonia, Spain",
+      "address": {
+        "city": "Barcelona",
+        "county": "Barcelonès",
+        "province": "Barcelona",
+        "ISO3166-2-lvl6": "ES-B",
+        "state": "Catalonia",
+        "ISO3166-2-lvl4": "ES-CT",
+        "country": "Spain",
+        "country_code": "es"
+      },
+      "extratags": {
+        "ele": "13",
+        "capital": "4",
+        "ref:ine": "08019000000",
+        "wikidata": "Q1492",
+        "idee:name": "Barcelona",
+        "wikipedia": "ca:Barcelona",
+        "population": "1686208",
+        "border_type": "municipi",
+        "ref:idescat": "080193",
+        "linked_place": "city",
+        "ine:municipio": "08019",
+        "population:date": "2024",
+        "wikimedia_commons": "Category:Barcelona"
+      },
+      "boundingbox": [
+        "41.3170353",
+        "41.4679135",
+        "2.0524977",
+        "2.2283555"
+      ]
+    },
+    "timestamp": 1772714217.6786807
+  },
+  "nominatim_e3f7fe3dfd22636770490ce96492f64d": {
+    "data": {
+      "place_id": 238275290,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 92277,
+      "lat": "13.7524938",
+      "lon": "100.4935089",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 8,
+      "importance": 0.729044574018172,
+      "addresstype": "city",
+      "name": "Bangkok",
+      "display_name": "Bangkok, Thailand",
+      "address": {
+        "city": "Bangkok",
+        "ISO3166-2-lvl4": "TH-10",
+        "country": "Thailand",
+        "country_code": "th"
+      },
+      "extratags": {
+        "ele": "5",
+        "flag": "File:Flag of Bangkok.svg",
+        "rank": "0",
+        "capital": "yes",
+        "wikidata": "Q1861",
+        "wikipedia": "en:Bangkok",
+        "population": "5666264",
+        "coat_of_arms": "File:Seal Bangkok Metropolitan Admin (green).svg",
+        "linked_place": "city",
+        "alt_official_name:zh": "帝釋天旨述、工巧天神築，天子御駐，極宮浮出，九玉樂都，宏偉盛處，金湯天固，玉佛永屬之天神京都"
+      },
+      "boundingbox": [
+        "13.2191019",
+        "13.9551693",
+        "100.3278772",
+        "100.9386039"
+      ]
+    },
+    "timestamp": 1772714218.6287537
+  },
+  "nominatim_d644880d1530a90a1c2102b71fc9aac0": {
+    "data": {
+      "place_id": 397303210,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 4479752,
+      "lat": "25.0742823",
+      "lon": "55.1885387",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 25,
+      "importance": 0.7025259019274822,
+      "addresstype": "administrative",
+      "name": "Dubai Emirate",
+      "display_name": "Dubai Emirate, Dubai, United Arab Emirates",
+      "address": {
+        "administrative": "Dubai Emirate",
+        "state": "Dubai",
+        "ISO3166-2-lvl4": "AE-DU",
+        "country": "United Arab Emirates",
+        "country_code": "ae"
+      },
+      "extratags": {
+        "wikidata": "Q612",
+        "wikipedia": "ar:دبي"
+      },
+      "boundingbox": [
+        "24.6230661",
+        "25.5250676",
+        "54.7153981",
+        "56.2052980"
+      ]
+    },
+    "timestamp": 1772714220.4166353
+  },
+  "nominatim_cb71ecec767aab130a82684e0feb1c28": {
+    "data": {
+      "place_id": 399452659,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1882099475,
+      "lat": "41.0063810",
+      "lon": "28.9758715",
+      "class": "place",
+      "type": "city",
+      "place_rank": 16,
+      "importance": 0.7828175079468411,
+      "addresstype": "city",
+      "name": "Istanbul",
+      "display_name": "Istanbul, Fatih, Istanbul, Marmara Region, 34122, Turkey",
+      "address": {
+        "city": "Istanbul",
+        "town": "Fatih",
+        "province": "Istanbul",
+        "ISO3166-2-lvl4": "TR-34",
+        "region": "Marmara Region",
+        "postcode": "34122",
+        "country": "Turkey",
+        "country_code": "tr"
+      },
+      "extratags": {
+        "capital": "4",
+        "website": "http://istanbul.gov.tr",
+        "wikidata": "Q406",
+        "wikipedia": "tr:İstanbul",
+        "population": "15701602",
+        "name:tr:suffix": "Büyükşehir Belediyesi",
+        "population:date": "2025",
+        "wikimedia_commons": "Category:Istanbul"
+      },
+      "boundingbox": [
+        "40.8463810",
+        "41.1663810",
+        "28.8158715",
+        "29.1358715"
+      ]
+    },
+    "timestamp": 1772714221.483101
+  },
+  "nominatim_dfb7eb2b228c8109ad1d877f68e080fc": {
+    "data": {
+      "place_id": 421167494,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2763541,
+      "lat": "28.6138954",
+      "lon": "77.2090057",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 9,
+      "importance": 0.7026378883992134,
+      "addresstype": "city",
+      "name": "New Delhi",
+      "display_name": "New Delhi, Delhi, India",
+      "address": {
+        "city": "New Delhi",
+        "ISO3166-2-lvl4": "IN-DL",
+        "country": "India",
+        "country_code": "in"
+      },
+      "extratags": {
+        "capital": "yes",
+        "operator": "New Delhi Municipal Council",
+        "wikidata": "Q8560886",
+        "wikipedia": "en:New Delhi district",
+        "is_capital": "country",
+        "population": "249998",
+        "linked_place": "city",
+        "wikipedia:ks": "نٔو دِل",
+        "wikipedia:pa": "ਨਵੀਂ ਦਿੱਲੀ",
+        "wikipedia:ur": "نئی دہلی",
+        "population:date": "2011",
+        "ref:LGD:district": "79"
+      },
+      "boundingbox": [
+        "28.4812209",
+        "28.6456842",
+        "77.0503708",
+        "77.2551392"
+      ]
+    },
+    "timestamp": 1772714221.7785115
+  },
+  "nominatim_70ede688a4ff6f69af05559c94e5d156": {
+    "data": {
+      "place_id": 230315199,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 16173235,
+      "lat": "19.0549990",
+      "lon": "72.8692035",
+      "class": "place",
+      "type": "city",
+      "place_rank": 16,
+      "importance": 0.7153284564294777,
+      "addresstype": "city",
+      "name": "Mumbai",
+      "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, 400051, India",
+      "address": {
+        "city": "Mumbai",
+        "state_district": "Mumbai Suburban District",
+        "state": "Maharashtra",
+        "ISO3166-2-lvl4": "IN-MH",
+        "postcode": "400051",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "18.8949990",
+        "19.2149990",
+        "72.7092035",
+        "73.0292035"
+      ]
+    },
+    "timestamp": 1772784975.4492872
+  },
+  "nominatim_edd752712eb0e2089797413723463531": {
+    "data": {
+      "place_id": 228768191,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 315734346,
+      "lat": "26.9154576",
+      "lon": "75.8189817",
+      "class": "place",
+      "type": "city",
+      "place_rank": 16,
+      "importance": 0.6109736038762036,
+      "addresstype": "city",
+      "name": "Jaipur",
+      "display_name": "Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India",
+      "address": {
+        "city": "Jaipur",
+        "county": "Jaipur Tehsil",
+        "state_district": "Jaipur",
+        "state": "Rajasthan",
+        "ISO3166-2-lvl4": "IN-RJ",
+        "postcode": "302001",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "26.7554576",
+        "27.0754576",
+        "75.6589817",
+        "75.9789817"
+      ]
+    },
+    "timestamp": 1772791114.9960034
+  },
+  "nominatim_bc180dbc583491c00f8a1cd134f7517b": {
+    "data": {
+      "place_id": 259211129,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 175342,
+      "lat": "51.5074456",
+      "lon": "-0.1277653",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 10,
+      "importance": 0.8920997258748663,
+      "addresstype": "city",
+      "name": "Greater London",
+      "display_name": "Greater London, England, United Kingdom",
+      "address": {
+        "city": "Greater London",
+        "state": "England",
+        "ISO3166-2-lvl4": "GB-ENG",
+        "country": "United Kingdom",
+        "country_code": "gb"
+      },
+      "boundingbox": [
+        "51.2867601",
+        "51.6918741",
+        "-0.5103751",
+        "0.3340155"
+      ]
+    },
+    "timestamp": 1772791196.6374698
+  },
+  "nominatim_76597d97e36fb7adda5d26b609a23452": {
+    "data": {
+      "place_id": 421167494,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "relation",
+      "osm_id": 2763541,
+      "lat": "28.6138954",
+      "lon": "77.2090057",
+      "class": "boundary",
+      "type": "administrative",
+      "place_rank": 9,
+      "importance": 0.7026378883992134,
+      "addresstype": "city",
+      "name": "New Delhi",
+      "display_name": "New Delhi, Delhi, India",
+      "address": {
+        "city": "New Delhi",
+        "ISO3166-2-lvl4": "IN-DL",
+        "country": "India",
+        "country_code": "in"
+      },
+      "boundingbox": [
+        "28.4812209",
+        "28.6456842",
+        "77.0503708",
+        "77.2551392"
+      ]
+    },
+    "timestamp": 1772800029.3807275
+  }
+}

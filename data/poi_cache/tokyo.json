@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Tokyo Skytree",
+        "category": "viewpoint",
+        "lat": 35.7101,
+        "lon": 139.8107,
+        "osm_tags": {
+            "tourism": "viewpoint",
+            "wikipedia": "en:Tokyo Skytree"
+        }
+    },
+    {
+        "name": "Senso-ji",
+        "category": "attraction",
+        "lat": 35.7148,
+        "lon": 139.7967,
+        "osm_tags": {
+            "tourism": "attraction",
+            "historic": "temple",
+            "wikipedia": "en:Senso-ji"
+        }
+    },
+    {
+        "name": "Shibuya Crossing",
+        "category": "attraction",
+        "lat": 35.6595,
+        "lon": 139.7005,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Shibuya Crossing"
+        }
+    },
+    {
+        "name": "Meiji Jingu",
+        "category": "attraction",
+        "lat": 35.6764,
+        "lon": 139.6993,
+        "osm_tags": {
+            "tourism": "attraction",
+            "historic": "temple",
+            "wikipedia": "en:Meiji Jingu"
+        }
+    },
+    {
+        "name": "Tokyo Tower",
+        "category": "viewpoint",
+        "lat": 35.6586,
+        "lon": 139.7454,
+        "osm_tags": {
+            "tourism": "viewpoint",
+            "wikipedia": "en:Tokyo Tower"
+        }
+    },
+    {
+        "name": "Imperial Palace",
+        "category": "historic",
+        "lat": 35.6852,
+        "lon": 139.7528,
+        "osm_tags": {
+            "historic": "palace",
+            "wikipedia": "en:Imperial Palace, Tokyo"
+        }
+    },
+    {
+        "name": "Ueno Park",
+        "category": "park",
+        "lat": 35.7126,
+        "lon": 139.7712,
+        "osm_tags": {
+            "leisure": "park",
+            "wikipedia": "en:Ueno Park"
+        }
+    },
+    {
+        "name": "Tokyo National Museum",
+        "category": "museum",
+        "lat": 35.7189,
+        "lon": 139.7765,
+        "osm_tags": {
+            "tourism": "museum",
+            "wikipedia": "en:Tokyo National Museum"
+        }
+    },
+    {
+        "name": "Shinjuku Gyoen",
+        "category": "park",
+        "lat": 35.6852,
+        "lon": 139.7101,
+        "osm_tags": {
+            "leisure": "park",
+            "wikipedia": "en:Shinjuku Gyoen National Garden"
+        }
+    },
+    {
+        "name": "Akihabara Electric Town",
+        "category": "attraction",
+        "lat": 35.6997,
+        "lon": 139.7711,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Akihabara"
+        }
+    },
+    {
+        "name": "Tsukiji Outer Market",
+        "category": "marketplace",
+        "lat": 35.6655,
+        "lon": 139.7707,
+        "osm_tags": {
+            "amenity": "marketplace"
+        }
+    },
+    {
+        "name": "Roppongi Hills",
+        "category": "attraction",
+        "lat": 35.6605,
+        "lon": 139.7291,
+        "osm_tags": {
+            "tourism": "attraction"
+        }
+    }
+]

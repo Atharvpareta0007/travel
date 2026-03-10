@@ -1,0 +1,120 @@
+[
+    {
+        "name": "Eiffel Tower",
+        "category": "monument",
+        "lat": 48.8584,
+        "lon": 2.2945,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Eiffel Tower"
+        }
+    },
+    {
+        "name": "Louvre Museum",
+        "category": "museum",
+        "lat": 48.8606,
+        "lon": 2.3376,
+        "osm_tags": {
+            "tourism": "museum",
+            "wikipedia": "en:Louvre"
+        }
+    },
+    {
+        "name": "Notre-Dame de Paris",
+        "category": "monument",
+        "lat": 48.8530,
+        "lon": 2.3499,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Notre-Dame de Paris"
+        }
+    },
+    {
+        "name": "Arc de Triomphe",
+        "category": "monument",
+        "lat": 48.8738,
+        "lon": 2.2950,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Arc de Triomphe"
+        }
+    },
+    {
+        "name": "Musée d'Orsay",
+        "category": "museum",
+        "lat": 48.8599,
+        "lon": 2.3265,
+        "osm_tags": {
+            "tourism": "museum",
+            "wikipedia": "en:Musée d'Orsay"
+        }
+    },
+    {
+        "name": "Sacré-Cœur",
+        "category": "temple",
+        "lat": 48.8867,
+        "lon": 2.3431,
+        "osm_tags": {
+            "tourism": "viewpoint",
+            "wikipedia": "en:Sacré-Cœur, Paris"
+        }
+    },
+    {
+        "name": "Jardin des Tuileries",
+        "category": "garden",
+        "lat": 48.8635,
+        "lon": 2.3274,
+        "osm_tags": {
+            "leisure": "garden",
+            "wikipedia": "en:Tuileries Garden"
+        }
+    },
+    {
+        "name": "Panthéon",
+        "category": "monument",
+        "lat": 48.8462,
+        "lon": 2.3464,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Panthéon"
+        }
+    },
+    {
+        "name": "Palais Garnier",
+        "category": "attraction",
+        "lat": 48.8719,
+        "lon": 2.3316,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Palais Garnier"
+        }
+    },
+    {
+        "name": "Sainte-Chapelle",
+        "category": "temple",
+        "lat": 48.8554,
+        "lon": 2.3450,
+        "osm_tags": {
+            "tourism": "attraction",
+            "wikipedia": "en:Sainte-Chapelle"
+        }
+    },
+    {
+        "name": "Les Halles",
+        "category": "market",
+        "lat": 48.8617,
+        "lon": 2.3444,
+        "osm_tags": {
+            "amenity": "marketplace"
+        }
+    },
+    {
+        "name": "Le Marais",
+        "category": "attraction",
+        "lat": 48.8575,
+        "lon": 2.3592,
+        "osm_tags": {
+            "tourism": "attraction"
+        }
+    }
+]

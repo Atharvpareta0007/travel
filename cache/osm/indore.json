@@ -1,0 +1,5124 @@
+{
+  "city": "Indore",
+  "fetched_at": "2026-03-09T10:12:51.009929",
+  "pois": [
+    {
+      "name": "Central Museum - Indore",
+      "category": "museum",
+      "lat": 22.7052316,
+      "lon": 75.8793076,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "central museum indore"
+    },
+    {
+      "name": "Gurudwara",
+      "category": "temple",
+      "lat": 22.7354438,
+      "lon": 75.8904244,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gurudwara"
+    },
+    {
+      "name": "Shoppers Stop",
+      "category": "market",
+      "lat": 22.7361225,
+      "lon": 75.8914751,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "shoppers stop"
+    },
+    {
+      "name": "GNG",
+      "category": "monument",
+      "lat": 22.7222343,
+      "lon": 75.9089565,
+      "osm_tags": {
+        "historic": "monument",
+        "website": "https://www.10dollardigitizing.com/"
+      },
+      "_normalized_name": "gng"
+    },
+    {
+      "name": "Hanuman Mandir",
+      "category": "temple",
+      "lat": 22.7305252,
+      "lon": 75.8967762,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hanuman mandir"
+    },
+    {
+      "name": "Mandir",
+      "category": "temple",
+      "lat": 22.754534,
+      "lon": 75.8879116,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mandir"
+    },
+    {
+      "name": "Sarafa Bazaar",
+      "category": "attraction",
+      "lat": 22.7178947,
+      "lon": 75.8518582,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sarafa bazaar"
+    },
+    {
+      "name": "Temple",
+      "category": "temple",
+      "lat": 22.7795002,
+      "lon": 75.885983,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "temple"
+    },
+    {
+      "name": "Hanuman Temple",
+      "category": "temple",
+      "lat": 22.7325514,
+      "lon": 75.8893852,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hanuman temple"
+    },
+    {
+      "name": "Gita bhawan",
+      "category": "temple",
+      "lat": 22.7182157,
+      "lon": 75.8877336,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "wikidata": "Q5529940",
+        "wikipedia": "en:Geeta Bhawan"
+      },
+      "_normalized_name": "gita bhawan"
+    },
+    {
+      "name": "Ranjeet Hanuman Temple",
+      "category": "temple",
+      "lat": 22.700054,
+      "lon": 75.8356692,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ranjeet hanuman temple"
+    },
+    {
+      "name": "Sheetalnath Jain Temple",
+      "category": "temple",
+      "lat": 22.6901186,
+      "lon": 75.825717,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sheetalnath jain temple"
+    },
+    {
+      "name": "ganesh temple",
+      "category": "temple",
+      "lat": 22.6984819,
+      "lon": 75.8360842,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ganesh temple"
+    },
+    {
+      "name": "sai mandir",
+      "category": "temple",
+      "lat": 22.7072508,
+      "lon": 75.8452708,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sai mandir"
+    },
+    {
+      "name": "dargah sarif",
+      "category": "temple",
+      "lat": 22.7088096,
+      "lon": 75.8449328,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "dargah sarif"
+    },
+    {
+      "name": "Sri Ram Mandir",
+      "category": "temple",
+      "lat": 22.7110102,
+      "lon": 75.8496607,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sri ram mandir"
+    },
+    {
+      "name": "sai baba mandir",
+      "category": "temple",
+      "lat": 22.7100867,
+      "lon": 75.84981,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sai baba mandir"
+    },
+    {
+      "name": "Jhulelal Mandir",
+      "category": "temple",
+      "lat": 22.7118938,
+      "lon": 75.8498034,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jhulelal mandir"
+    },
+    {
+      "name": "ramdwara chhatribagh",
+      "category": "temple",
+      "lat": 22.709088,
+      "lon": 75.8477037,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ramdwara chhatribagh"
+    },
+    {
+      "name": "dravid nagar colony park",
+      "category": "park",
+      "lat": 22.7028278,
+      "lon": 75.8376881,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dravid nagar colony park"
+    },
+    {
+      "name": "hingkargiri jain dharamsala",
+      "category": "temple",
+      "lat": 22.7296125,
+      "lon": 75.805081,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hingkargiri jain dharamsala"
+    },
+    {
+      "name": "Annapurna Mandir",
+      "category": "temple",
+      "lat": 22.690129,
+      "lon": 75.8381576,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "annapurna mandir"
+    },
+    {
+      "name": "Zulelal Mandir",
+      "category": "temple",
+      "lat": 22.6907453,
+      "lon": 75.8381087,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "zulelal mandir"
+    },
+    {
+      "name": "Gulzar colony masjid (mosque)",
+      "category": "temple",
+      "lat": 22.6969466,
+      "lon": 75.8545928,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gulzar colony masjid mosque"
+    },
+    {
+      "name": "Sardar Patel Statue",
+      "category": "monument",
+      "lat": 22.7510787,
+      "lon": 75.8954966,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "sardar patel statue"
+    },
+    {
+      "name": "Kanch Mandir",
+      "category": "temple",
+      "lat": 22.7163957,
+      "lon": 75.849208,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kanch mandir"
+    },
+    {
+      "name": "Laxman Sing Gaur Udyan",
+      "category": "park",
+      "lat": 22.6995331,
+      "lon": 75.8338421,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "laxman sing gaur udyan"
+    },
+    {
+      "name": "Sri Nagar Colony Masjid",
+      "category": "temple",
+      "lat": 22.7300626,
+      "lon": 75.8943958,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sri nagar colony masjid"
+    },
+    {
+      "name": "Yashwant Club",
+      "category": "monument",
+      "lat": 22.7240771,
+      "lon": 75.8773685,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "yashwant club"
+    },
+    {
+      "name": "Marimata Ganesh Mandir",
+      "category": "temple",
+      "lat": 22.7340617,
+      "lon": 75.8494102,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "marimata ganesh mandir"
+    },
+    {
+      "name": "Divine",
+      "category": "market",
+      "lat": 22.7336065,
+      "lon": 75.8502497,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "divine"
+    },
+    {
+      "name": "Shri Swaminarayan Temple",
+      "category": "temple",
+      "lat": 22.6775032,
+      "lon": 75.8785729,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri swaminarayan temple"
+    },
+    {
+      "name": "Shri Sai Mandir",
+      "category": "temple",
+      "lat": 22.6763594,
+      "lon": 75.8773394,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri sai mandir"
+    },
+    {
+      "name": "Sai Temple",
+      "category": "temple",
+      "lat": 22.7704657,
+      "lon": 75.9047705,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sai temple"
+    },
+    {
+      "name": "Jain mandir",
+      "category": "temple",
+      "lat": 22.7186182,
+      "lon": 75.851194,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jain mandir"
+    },
+    {
+      "name": "Sant Asharam Ashram",
+      "category": "temple",
+      "lat": 22.6673514,
+      "lon": 75.8774342,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sant asharam ashram"
+    },
+    {
+      "name": "Shiv Mandir",
+      "category": "temple",
+      "lat": 22.717324,
+      "lon": 75.9072113,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiv mandir"
+    },
+    {
+      "name": "Digamber jain temple",
+      "category": "temple",
+      "lat": 22.7194484,
+      "lon": 75.9054126,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "digamber jain temple"
+    },
+    {
+      "name": "Shani Mandir",
+      "category": "temple",
+      "lat": 22.7201141,
+      "lon": 75.904441,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shani mandir"
+    },
+    {
+      "name": "Mahadev Mandir",
+      "category": "temple",
+      "lat": 22.717292,
+      "lon": 75.9055679,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mahadev mandir"
+    },
+    {
+      "name": "Sampat hills garden",
+      "category": "park",
+      "lat": 22.6934897,
+      "lon": 75.9256219,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sampat hills garden"
+    },
+    {
+      "name": "Bhandari Greens",
+      "category": "garden",
+      "lat": 22.692474,
+      "lon": 75.9246466,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "bhandari greens"
+    },
+    {
+      "name": "Mars mission monument",
+      "category": "monument",
+      "lat": 22.7356215,
+      "lon": 75.7956799,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "mars mission monument"
+    },
+    {
+      "name": "Sant Nagar Gurudwara",
+      "category": "temple",
+      "lat": 22.673564,
+      "lon": 75.8754539,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sant nagar gurudwara"
+    },
+    {
+      "name": "Sukhnivas Palace",
+      "category": "castle",
+      "lat": 22.6691623,
+      "lon": 75.8026236,
+      "osm_tags": {
+        "historic": "castle"
+      },
+      "_normalized_name": "sukhnivas palace"
+    },
+    {
+      "name": "Holy Spirit Convent",
+      "category": "temple",
+      "lat": 22.6735323,
+      "lon": 75.8734538,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy spirit convent"
+    },
+    {
+      "name": "Mangeshi mandir",
+      "category": "temple",
+      "lat": 22.7216495,
+      "lon": 75.8626924,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mangeshi mandir"
+    },
+    {
+      "name": "Kabir bhatia khel maidan",
+      "category": "park",
+      "lat": 22.691094,
+      "lon": 75.8622922,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "kabir bhatia khel maidan"
+    },
+    {
+      "name": "Arjinder singh vilkhu",
+      "category": "park",
+      "lat": 22.6912284,
+      "lon": 75.862013,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "arjinder singh vilkhu"
+    },
+    {
+      "name": "ISKCON CENTRE VISHNUPURI",
+      "category": "temple",
+      "lat": 22.6895374,
+      "lon": 75.8612683,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "iskcon centre vishnupuri"
+    },
+    {
+      "name": "DD Garden",
+      "category": "park",
+      "lat": 22.6882372,
+      "lon": 75.862064,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 10:00-22:00"
+      },
+      "_normalized_name": "dd garden"
+    },
+    {
+      "name": "BABALDHAM",
+      "category": "temple",
+      "lat": 22.7068659,
+      "lon": 75.858584,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "babaldham"
+    },
+    {
+      "name": "KESARI",
+      "category": "temple",
+      "lat": 22.7070973,
+      "lon": 75.858517,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kesari"
+    },
+    {
+      "name": "GURUDHWAWA",
+      "category": "temple",
+      "lat": 22.7063701,
+      "lon": 75.8592069,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gurudhwawa"
+    },
+    {
+      "name": "JAGDAMBA",
+      "category": "temple",
+      "lat": 22.7030512,
+      "lon": 75.8551174,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jagdamba"
+    },
+    {
+      "name": "SHANI MADIR",
+      "category": "temple",
+      "lat": 22.7049131,
+      "lon": 75.855395,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shani madir"
+    },
+    {
+      "name": "CHANU (AMLA) FROM",
+      "category": "park",
+      "lat": 22.7596113,
+      "lon": 75.9271409,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "chanu amla from"
+    },
+    {
+      "name": "Gopur colony mark",
+      "category": "park",
+      "lat": 22.685263,
+      "lon": 75.8302939,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "gopur colony mark"
+    },
+    {
+      "name": "Gopur Mandir",
+      "category": "temple",
+      "lat": 22.6850922,
+      "lon": 75.8310913,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gopur mandir"
+    },
+    {
+      "name": "Pre Conco Colony Park",
+      "category": "park",
+      "lat": 22.6852425,
+      "lon": 75.832831,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "pre conco colony park"
+    },
+    {
+      "name": "Shri Sankat Mochan Hanuman Mandir",
+      "category": "temple",
+      "lat": 22.6843469,
+      "lon": 75.8360374,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri sankat mochan hanuman mandir"
+    },
+    {
+      "name": "Chintaman Ganesh Mandir",
+      "category": "temple",
+      "lat": 22.6841302,
+      "lon": 75.8355976,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "chintaman ganesh mandir"
+    },
+    {
+      "name": "Gopur Colony Extension Garden",
+      "category": "park",
+      "lat": 22.6843895,
+      "lon": 75.828338,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "gopur colony extension garden"
+    },
+    {
+      "name": "Vaishali Garden",
+      "category": "park",
+      "lat": 22.6835463,
+      "lon": 75.8277799,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "vaishali garden"
+    },
+    {
+      "name": "Devendra Nagr Garden",
+      "category": "park",
+      "lat": 22.6843217,
+      "lon": 75.8401754,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "devendra nagr garden"
+    },
+    {
+      "name": "Shree Surya Mandir",
+      "category": "temple",
+      "lat": 22.6588209,
+      "lon": 75.8044329,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree surya mandir"
+    },
+    {
+      "name": "Jain Temple",
+      "category": "temple",
+      "lat": 22.6492509,
+      "lon": 75.8230717,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jain temple"
+    },
+    {
+      "name": "Shree Bada Ganpati Mandir",
+      "category": "temple",
+      "lat": 22.7205354,
+      "lon": 75.8418722,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree bada ganpati mandir"
+    },
+    {
+      "name": "Holy Spirit Church",
+      "category": "temple",
+      "lat": 22.7133279,
+      "lon": 75.8849904,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "holy spirit church"
+    },
+    {
+      "name": "Kamla Nehru Prani Sangralaya",
+      "category": "zoo",
+      "lat": 22.7042532,
+      "lon": 75.8778515,
+      "osm_tags": {
+        "opening_hours": "Tu-Su 09:00-18:00",
+        "tourism": "zoo"
+      },
+      "_normalized_name": "kamla nehru prani sangralaya"
+    },
+    {
+      "name": "Shree Siddheshwar Veer Hanuman Mandir",
+      "category": "temple",
+      "lat": 22.7050632,
+      "lon": 75.8775757,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree siddheshwar veer hanuman mandir"
+    },
+    {
+      "name": "Shri Shri Kali Mandir",
+      "category": "temple",
+      "lat": 22.7048787,
+      "lon": 75.8765292,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri shri kali mandir"
+    },
+    {
+      "name": "Shri Krishna Temple",
+      "category": "temple",
+      "lat": 22.7266292,
+      "lon": 75.8917203,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri krishna temple"
+    },
+    {
+      "name": "Khajrana Ganesh Mandir",
+      "category": "temple",
+      "lat": 22.7312255,
+      "lon": 75.908126,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "khajrana ganesh mandir"
+    },
+    {
+      "name": "Ganeshpuri Park",
+      "category": "park",
+      "lat": 22.7306099,
+      "lon": 75.9070139,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ganeshpuri park"
+    },
+    {
+      "name": "Regional Park",
+      "category": "park",
+      "lat": 22.6770019,
+      "lon": 75.8561342,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "regional park"
+    },
+    {
+      "name": "Treasure Island(TI)",
+      "category": "market",
+      "lat": 22.7215716,
+      "lon": 75.8786226,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "treasure islandti"
+    },
+    {
+      "name": "Chintaman Bag Ground",
+      "category": "park",
+      "lat": 22.7260826,
+      "lon": 75.8617104,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "chintaman bag ground"
+    },
+    {
+      "name": "The Holkar Gallery",
+      "category": "art_gallery",
+      "lat": 22.718569,
+      "lon": 75.8544986,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "the holkar gallery"
+    },
+    {
+      "name": "decathalon",
+      "category": "market",
+      "lat": 22.7651703,
+      "lon": 75.9374324,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "decathalon"
+    },
+    {
+      "name": "Solitaire Park",
+      "category": "park",
+      "lat": 22.760518,
+      "lon": 75.9373214,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "solitaire park"
+    },
+    {
+      "name": "Gurudwara Guru Nanak Bunga Sahib",
+      "category": "temple",
+      "lat": 22.7702446,
+      "lon": 75.9342285,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gurudwara guru nanak bunga sahib"
+    },
+    {
+      "name": "ISKCON Radha Govind Temple",
+      "category": "temple",
+      "lat": 22.7564359,
+      "lon": 75.9314272,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "iskcon radha govind temple"
+    },
+    {
+      "name": "Pure Home + Living",
+      "category": "market",
+      "lat": 22.7462037,
+      "lon": 75.9362383,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "pure home living"
+    },
+    {
+      "name": "common park",
+      "category": "park",
+      "lat": 22.7678172,
+      "lon": 75.8828811,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "common park"
+    },
+    {
+      "name": "FH sector garden",
+      "category": "garden",
+      "lat": 22.7562549,
+      "lon": 75.8857209,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "fh sector garden"
+    },
+    {
+      "name": "Kart",
+      "category": "market",
+      "lat": 22.7558456,
+      "lon": 75.8954472,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "kart"
+    },
+    {
+      "name": "Ayesha Masjid",
+      "category": "temple",
+      "lat": 22.7308476,
+      "lon": 75.9132777,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ayesha masjid"
+    },
+    {
+      "name": "Shiv Shankar BholeNath Mandir",
+      "category": "temple",
+      "lat": 22.6951692,
+      "lon": 75.9098918,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiv shankar bholenath mandir"
+    },
+    {
+      "name": "Hrideshwar Dham",
+      "category": "temple",
+      "lat": 22.6954009,
+      "lon": 75.908739,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "8223014444"
+      },
+      "_normalized_name": "hrideshwar dham"
+    },
+    {
+      "name": "Shri Gangeshwar Mahadev Temple",
+      "category": "temple",
+      "lat": 22.709871,
+      "lon": 75.8536651,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri gangeshwar mahadev temple"
+    },
+    {
+      "name": "Praneshwar Mahadev Mandir",
+      "category": "temple",
+      "lat": 22.6951768,
+      "lon": 75.9092795,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "praneshwar mahadev mandir"
+    },
+    {
+      "name": "Devguradia Temple",
+      "category": "temple",
+      "lat": 22.6737291,
+      "lon": 75.9342479,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "devguradia temple"
+    },
+    {
+      "name": "Mangal City Mall",
+      "category": "market",
+      "lat": 22.7524805,
+      "lon": 75.8965334,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "mangal city mall"
+    },
+    {
+      "name": "Rajesh Joshi Garden",
+      "category": "park",
+      "lat": 22.7599867,
+      "lon": 75.8821802,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "rajesh joshi garden"
+    },
+    {
+      "name": "Mahaveer Nagar Park",
+      "category": "park",
+      "lat": 22.7194298,
+      "lon": 75.902528,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "mahaveer nagar park"
+    },
+    {
+      "name": "Mishra Vihar Garden",
+      "category": "park",
+      "lat": 22.716367,
+      "lon": 75.8886664,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "mishra vihar garden"
+    },
+    {
+      "name": "shri swami vivekanand park",
+      "category": "park",
+      "lat": 22.716394,
+      "lon": 75.9024764,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "shri swami vivekanand park"
+    },
+    {
+      "name": "Kamla Nehru Prani Sangrahalaya",
+      "category": "zoo",
+      "lat": 22.7010275,
+      "lon": 75.8800592,
+      "osm_tags": {
+        "tourism": "zoo",
+        "wikidata": "Q24038908",
+        "wikipedia": "en:Kamla Nehru Prani Sangrahalay"
+      },
+      "_normalized_name": "kamla nehru prani sangrahalaya"
+    },
+    {
+      "name": "Central Mall",
+      "category": "market",
+      "lat": 22.7181506,
+      "lon": 75.871505,
+      "osm_tags": {
+        "opening_hours": "08:00-22:00",
+        "shop": "mall"
+      },
+      "_normalized_name": "central mall"
+    },
+    {
+      "name": "Holkar Cricket Stadium",
+      "category": "park",
+      "lat": 22.7242537,
+      "lon": 75.8796619,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Sa 12:00-19:00"
+      },
+      "_normalized_name": "holkar cricket stadium"
+    },
+    {
+      "name": "Krishna Pura Chatry",
+      "category": "monument",
+      "lat": 22.7189115,
+      "lon": 75.8580979,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "krishna pura chatry"
+    },
+    {
+      "name": "Rajwada Palace",
+      "category": "monument",
+      "lat": 22.7184344,
+      "lon": 75.8547755,
+      "osm_tags": {
+        "historic": "monument",
+        "wikidata": "Q7286493",
+        "wikipedia": "en:Rajwada"
+      },
+      "_normalized_name": "rajwada palace"
+    },
+    {
+      "name": "Boliasarkar ki Chatri",
+      "category": "temple",
+      "lat": 22.7194964,
+      "lon": 75.8595361,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "boliasarkar ki chatri"
+    },
+    {
+      "name": "Dusshera maidan",
+      "category": "park",
+      "lat": 22.6932185,
+      "lon": 75.8334366,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dusshera maidan"
+    },
+    {
+      "name": "Sardar Gokul Singh Udhyan",
+      "category": "park",
+      "lat": 22.6919298,
+      "lon": 75.8601405,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sardar gokul singh udhyan"
+    },
+    {
+      "name": "Ramesh Sharma Udhyan",
+      "category": "park",
+      "lat": 22.6916494,
+      "lon": 75.8640782,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-09:00,17:00-21:00"
+      },
+      "_normalized_name": "ramesh sharma udhyan"
+    },
+    {
+      "name": "Vaishali nagar Garden 2",
+      "category": "park",
+      "lat": 22.6810775,
+      "lon": 75.833613,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "vaishali nagar garden 2"
+    },
+    {
+      "name": "Lal Bagh Palace",
+      "category": "palace",
+      "lat": 22.7020389,
+      "lon": 75.8466805,
+      "osm_tags": {
+        "historic": "palace"
+      },
+      "_normalized_name": "lal bagh palace"
+    },
+    {
+      "name": "Harsiddhi Park",
+      "category": "park",
+      "lat": 22.7122878,
+      "lon": 75.8575747,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "harsiddhi park"
+    },
+    {
+      "name": "Ambedkar Nagar Garden",
+      "category": "park",
+      "lat": 22.7347094,
+      "lon": 75.886372,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ambedkar nagar garden"
+    },
+    {
+      "name": "Sanjay Upavan",
+      "category": "park",
+      "lat": 22.7335192,
+      "lon": 75.8872908,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sanjay upavan"
+    },
+    {
+      "name": "vaishali nagar Garden 1",
+      "category": "park",
+      "lat": 22.6823279,
+      "lon": 75.833369,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "vaishali nagar garden 1"
+    },
+    {
+      "name": "Mahalakshmi Mandir",
+      "category": "temple",
+      "lat": 22.7551018,
+      "lon": 75.9078739,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mahalakshmi mandir"
+    },
+    {
+      "name": "ISKCON",
+      "category": "temple",
+      "lat": 22.7564245,
+      "lon": 75.9314623,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "iskcon"
+    },
+    {
+      "name": "Sri Ayappa Temple",
+      "category": "temple",
+      "lat": 22.7545857,
+      "lon": 75.9085916,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sri ayappa temple"
+    },
+    {
+      "name": "Bada Ganapati Temple",
+      "category": "temple",
+      "lat": 22.7205793,
+      "lon": 75.8419023,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bada ganapati temple"
+    },
+    {
+      "name": "C21 Mall",
+      "category": "market",
+      "lat": 22.7439529,
+      "lon": 75.8942634,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "c21 mall"
+    },
+    {
+      "name": "Sapna Sangeeta Mall",
+      "category": "market",
+      "lat": 22.6991573,
+      "lon": 75.8671397,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "sapna sangeeta mall"
+    },
+    {
+      "name": "Sitlamata Mandir Ground",
+      "category": "park",
+      "lat": 22.7304099,
+      "lon": 75.8257647,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sitlamata mandir ground"
+    },
+    {
+      "name": "Panchmukhi Hanuman temple",
+      "category": "temple",
+      "lat": 22.7567312,
+      "lon": 75.8967563,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "panchmukhi hanuman temple"
+    },
+    {
+      "name": "Malhar Mega Mall",
+      "category": "market",
+      "lat": 22.7450028,
+      "lon": 75.8945545,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "malhar mega mall"
+    },
+    {
+      "name": "Footi kothi",
+      "category": "park",
+      "lat": 22.6925222,
+      "lon": 75.8271276,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "footi kothi"
+    },
+    {
+      "name": "Seva Sardar Nagar Park 2",
+      "category": "park",
+      "lat": 22.7165616,
+      "lon": 75.8892257,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "seva sardar nagar park 2"
+    },
+    {
+      "name": "Atal Bihari Vajpayee Regional Park",
+      "category": "park",
+      "lat": 22.677864,
+      "lon": 75.8572428,
+      "osm_tags": {
+        "leisure": "park",
+        "website": "http://indore.nic.in/Traveltourism_E.html",
+        "wikidata": "Q24942300",
+        "wikipedia": "en:Atal Bihari Vajpayee Regional Park"
+      },
+      "_normalized_name": "atal bihari vajpayee regional park"
+    },
+    {
+      "name": "Gulzaar Colony park",
+      "category": "park",
+      "lat": 22.693363,
+      "lon": 75.857255,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "gulzaar colony park"
+    },
+    {
+      "name": "Bohra Mosque Park",
+      "category": "park",
+      "lat": 22.6960993,
+      "lon": 75.8563427,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "bohra mosque park"
+    },
+    {
+      "name": "Bohra Mosque",
+      "category": "temple",
+      "lat": 22.696406,
+      "lon": 75.8566711,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bohra mosque"
+    },
+    {
+      "name": "Janjeerwala Square",
+      "category": "garden",
+      "lat": 22.7266009,
+      "lon": 75.8810152,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "janjeerwala square"
+    },
+    {
+      "name": "Gopal Mandir",
+      "category": "temple",
+      "lat": 22.7175275,
+      "lon": 75.8544779,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "gopal mandir"
+    },
+    {
+      "name": "Sainath Colony Garden",
+      "category": "park",
+      "lat": 22.7184619,
+      "lon": 75.9015412,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sainath colony garden"
+    },
+    {
+      "name": "Manpasand Park",
+      "category": "park",
+      "lat": 22.7288397,
+      "lon": 75.8838925,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "manpasand park"
+    },
+    {
+      "name": "Community Park",
+      "category": "park",
+      "lat": 22.7298234,
+      "lon": 75.8828712,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "community park"
+    },
+    {
+      "name": "Ruby Garden, Kalindi Gold City",
+      "category": "park",
+      "lat": 22.7938575,
+      "lon": 75.8637212,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ruby garden kalindi gold city"
+    },
+    {
+      "name": "One Centre",
+      "category": "market",
+      "lat": 22.7244959,
+      "lon": 75.8846388,
+      "osm_tags": {
+        "opening_hours": "10:30-22:00",
+        "phone": "+91-9826016606",
+        "shop": "mall"
+      },
+      "_normalized_name": "one centre"
+    },
+    {
+      "name": "RBB Garden",
+      "category": "park",
+      "lat": 22.6731714,
+      "lon": 75.8786791,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "rbb garden"
+    },
+    {
+      "name": "Gulab Bagh Park",
+      "category": "park",
+      "lat": 22.7684158,
+      "lon": 75.9073117,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "gulab bagh park"
+    },
+    {
+      "name": "Dindayal Upadhyay Garden",
+      "category": "park",
+      "lat": 22.7552121,
+      "lon": 75.8897527,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "dindayal upadhyay garden"
+    },
+    {
+      "name": "Chartered Accountants Udyaan",
+      "category": "park",
+      "lat": 22.7650275,
+      "lon": 75.8844459,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Fr 08:00-18:00"
+      },
+      "_normalized_name": "chartered accountants udyaan"
+    },
+    {
+      "name": "D Block Garden",
+      "category": "park",
+      "lat": 22.7698232,
+      "lon": 75.8898425,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "d block garden"
+    },
+    {
+      "name": "Atal Khel Parisar",
+      "category": "park",
+      "lat": 22.7635733,
+      "lon": 75.8944881,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "atal khel parisar"
+    },
+    {
+      "name": "Chikitsak Nagar Garden",
+      "category": "park",
+      "lat": 22.754606,
+      "lon": 75.9059197,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "chikitsak nagar garden"
+    },
+    {
+      "name": "Radha Krishna Vatika",
+      "category": "park",
+      "lat": 22.754321,
+      "lon": 75.8926602,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "radha krishna vatika"
+    },
+    {
+      "name": "Public Park",
+      "category": "park",
+      "lat": 22.7695449,
+      "lon": 75.8925167,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "public park"
+    },
+    {
+      "name": "Sant Shiromani Balinathji Maharaj Udyaan",
+      "category": "park",
+      "lat": 22.7665301,
+      "lon": 75.8927031,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:00,17:00-22:30"
+      },
+      "_normalized_name": "sant shiromani balinathji maharaj udyaan"
+    },
+    {
+      "name": "CJRM Ground",
+      "category": "park",
+      "lat": 22.7613202,
+      "lon": 75.8779563,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "cjrm ground"
+    },
+    {
+      "name": "Vaishnav Dham Mandir Garden",
+      "category": "park",
+      "lat": 22.7548027,
+      "lon": 75.8877035,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vaishnav dham mandir garden"
+    },
+    {
+      "name": "Navgrah Vatika Udyaan",
+      "category": "park",
+      "lat": 22.7665096,
+      "lon": 75.8985195,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "navgrah vatika udyaan"
+    },
+    {
+      "name": "Rahwasi Sangh Udyaan",
+      "category": "park",
+      "lat": 22.7561977,
+      "lon": 75.8856019,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 10:00-21:00"
+      },
+      "_normalized_name": "rahwasi sangh udyaan"
+    },
+    {
+      "name": "Chhatpuja Maidaan",
+      "category": "park",
+      "lat": 22.7535461,
+      "lon": 75.8887495,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Fr 06:00-22:00"
+      },
+      "_normalized_name": "chhatpuja maidaan"
+    },
+    {
+      "name": "Satya Sai Nagar Garden",
+      "category": "park",
+      "lat": 22.7652315,
+      "lon": 75.9027412,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "satya sai nagar garden"
+    },
+    {
+      "name": "Scheme Number 94 Park",
+      "category": "park",
+      "lat": 22.7606758,
+      "lon": 75.9049688,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "scheme number 94 park"
+    },
+    {
+      "name": "Tulsi Park",
+      "category": "park",
+      "lat": 22.7613015,
+      "lon": 75.9028727,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "tulsi park"
+    },
+    {
+      "name": "Chandra Shekhar Azaad Udyaan",
+      "category": "park",
+      "lat": 22.7573757,
+      "lon": 75.889992,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "chandra shekhar azaad udyaan"
+    },
+    {
+      "name": "Gurunanak Udyaan",
+      "category": "park",
+      "lat": 22.7597033,
+      "lon": 75.883305,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-20:00"
+      },
+      "_normalized_name": "gurunanak udyaan"
+    },
+    {
+      "name": "Meghdhoot Upwan",
+      "category": "park",
+      "lat": 22.751231,
+      "lon": 75.8863717,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 10:00-22:00"
+      },
+      "_normalized_name": "meghdhoot upwan"
+    },
+    {
+      "name": "Anurag Nagar Park",
+      "category": "park",
+      "lat": 22.7634039,
+      "lon": 75.9029223,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "anurag nagar park"
+    },
+    {
+      "name": "Mansarovar Nagar Park",
+      "category": "park",
+      "lat": 22.7600426,
+      "lon": 75.9084597,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mansarovar nagar park"
+    },
+    {
+      "name": "Colony Park",
+      "category": "park",
+      "lat": 22.7592474,
+      "lon": 75.8854156,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 8:00-22:00"
+      },
+      "_normalized_name": "colony park"
+    },
+    {
+      "name": "Nagar Nigam Park",
+      "category": "park",
+      "lat": 22.7570656,
+      "lon": 75.891451,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nagar nigam park"
+    },
+    {
+      "name": "Anurag Nagar Garden",
+      "category": "park",
+      "lat": 22.7618853,
+      "lon": 75.9034599,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "anurag nagar garden"
+    },
+    {
+      "name": "Gitanjali Vatika",
+      "category": "park",
+      "lat": 22.758869,
+      "lon": 75.881871,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-22:00"
+      },
+      "_normalized_name": "gitanjali vatika"
+    },
+    {
+      "name": "Basant Vihar Park",
+      "category": "park",
+      "lat": 22.75727,
+      "lon": 75.901661,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "basant vihar park"
+    },
+    {
+      "name": "Pathak Udyaan",
+      "category": "park",
+      "lat": 22.7594988,
+      "lon": 75.8844031,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "pathak udyaan"
+    },
+    {
+      "name": "Shanti Nagar Main Garden",
+      "category": "park",
+      "lat": 22.7597088,
+      "lon": 75.9030195,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shanti nagar main garden"
+    },
+    {
+      "name": "Bharat Mata Mandir Park",
+      "category": "park",
+      "lat": 22.7543797,
+      "lon": 75.8786724,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-12:00,17:00-22:00"
+      },
+      "_normalized_name": "bharat mata mandir park"
+    },
+    {
+      "name": "Parshuram Udhyaan",
+      "category": "park",
+      "lat": 22.7566825,
+      "lon": 75.8790815,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-09:00,17:00-21:00"
+      },
+      "_normalized_name": "parshuram udhyaan"
+    },
+    {
+      "name": "Chikatsak Nagar Park",
+      "category": "park",
+      "lat": 22.755719,
+      "lon": 75.9054295,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:00,16:00-21:00"
+      },
+      "_normalized_name": "chikatsak nagar park"
+    },
+    {
+      "name": "Veena Nagar Garden",
+      "category": "park",
+      "lat": 22.7586785,
+      "lon": 75.9072661,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "veena nagar garden"
+    },
+    {
+      "name": "Shree Krishna Vatika",
+      "category": "park",
+      "lat": 22.7573701,
+      "lon": 75.8817423,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 10:00-21:00"
+      },
+      "_normalized_name": "shree krishna vatika"
+    },
+    {
+      "name": "Gokul Udhyan",
+      "category": "park",
+      "lat": 22.7551564,
+      "lon": 75.8821698,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "gokul udhyan"
+    },
+    {
+      "name": "Mahalakshmi Nagar Park",
+      "category": "park",
+      "lat": 22.7561692,
+      "lon": 75.9086662,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mahalakshmi nagar park"
+    },
+    {
+      "name": "Residents Welfare Association",
+      "category": "park",
+      "lat": 22.7595652,
+      "lon": 75.8872532,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 8:00-22:00"
+      },
+      "_normalized_name": "residents welfare association"
+    },
+    {
+      "name": "Playing Ground",
+      "category": "park",
+      "lat": 22.7602788,
+      "lon": 75.8767171,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-18:00"
+      },
+      "_normalized_name": "playing ground"
+    },
+    {
+      "name": "Ambedkar Garden",
+      "category": "park",
+      "lat": 22.7487154,
+      "lon": 75.8826475,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-12:00,15:00-22:00"
+      },
+      "_normalized_name": "ambedkar garden"
+    },
+    {
+      "name": "Ekta Mandal Park",
+      "category": "park",
+      "lat": 22.7561532,
+      "lon": 75.8827427,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "ekta mandal park"
+    },
+    {
+      "name": "Suyash Vihar Udyan 1",
+      "category": "park",
+      "lat": 22.7506373,
+      "lon": 75.880668,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-12:00,15:00-22:00"
+      },
+      "_normalized_name": "suyash vihar udyan 1"
+    },
+    {
+      "name": "Suyash Vihar Garden 2",
+      "category": "park",
+      "lat": 22.7512187,
+      "lon": 75.8807317,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-12:00,15:00-22:00"
+      },
+      "_normalized_name": "suyash vihar garden 2"
+    },
+    {
+      "name": "Ma Vaishnav Dham Udyaan",
+      "category": "park",
+      "lat": 22.7680993,
+      "lon": 75.8904326,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ma vaishnav dham udyaan"
+    },
+    {
+      "name": "IDA Public Park",
+      "category": "park",
+      "lat": 22.7701162,
+      "lon": 75.8908967,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ida public park"
+    },
+    {
+      "name": "Triveneshwar Mahadev Mandir",
+      "category": "park",
+      "lat": 22.7647877,
+      "lon": 75.8896536,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "triveneshwar mahadev mandir"
+    },
+    {
+      "name": "Om Nagpal Garden",
+      "category": "park",
+      "lat": 22.7552183,
+      "lon": 75.8933669,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "om nagpal garden"
+    },
+    {
+      "name": "Suyash Vihar udyaan 3",
+      "category": "park",
+      "lat": 22.7517207,
+      "lon": 75.8807968,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-12:00,15:00-22:00"
+      },
+      "_normalized_name": "suyash vihar udyaan 3"
+    },
+    {
+      "name": "BH Bhaiyu Maharaj Udhyan",
+      "category": "park",
+      "lat": 22.7537855,
+      "lon": 75.8791767,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-18:00"
+      },
+      "_normalized_name": "bh bhaiyu maharaj udhyan"
+    },
+    {
+      "name": "Anand Park",
+      "category": "park",
+      "lat": 22.7549409,
+      "lon": 75.8835229,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "anand park"
+    },
+    {
+      "name": "Children's Park",
+      "category": "park",
+      "lat": 22.7373773,
+      "lon": 75.8946028,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "childrens park"
+    },
+    {
+      "name": "Ahinsa Garden",
+      "category": "park",
+      "lat": 22.7388543,
+      "lon": 75.8874406,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ahinsa garden"
+    },
+    {
+      "name": "Colonel Bist Park",
+      "category": "park",
+      "lat": 22.7382289,
+      "lon": 75.890047,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "\"Mo-Su 5:30-10:00; Mo-Su 17:00-20:00\""
+      },
+      "_normalized_name": "colonel bist park"
+    },
+    {
+      "name": "Shree Vardhman Vidyasagar Vatika",
+      "category": "park",
+      "lat": 22.7352035,
+      "lon": 75.8974965,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:00-20:00"
+      },
+      "_normalized_name": "shree vardhman vidyasagar vatika"
+    },
+    {
+      "name": "Shree Nagar Extension Garden",
+      "category": "park",
+      "lat": 22.7320611,
+      "lon": 75.8964876,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:30-10:30,15:30-20:30"
+      },
+      "_normalized_name": "shree nagar extension garden"
+    },
+    {
+      "name": "Anoop Nagar Rahwasi Sangh Udyaan",
+      "category": "park",
+      "lat": 22.7311922,
+      "lon": 75.8932587,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:30-10:30,15:30-20:30"
+      },
+      "_normalized_name": "anoop nagar rahwasi sangh udyaan"
+    },
+    {
+      "name": "Maa Narmade Har Udhyan",
+      "category": "park",
+      "lat": 22.7476162,
+      "lon": 75.8803341,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maa narmade har udhyan"
+    },
+    {
+      "name": "Ravi Nagar Udyaan",
+      "category": "park",
+      "lat": 22.7295711,
+      "lon": 75.8961578,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-11:00,17:00-21:00"
+      },
+      "_normalized_name": "ravi nagar udyaan"
+    },
+    {
+      "name": "Bajrang Nagar Garden",
+      "category": "park",
+      "lat": 22.7469613,
+      "lon": 75.8802027,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bajrang nagar garden"
+    },
+    {
+      "name": "Shreeji Mandir Garden",
+      "category": "park",
+      "lat": 22.727472,
+      "lon": 75.896666,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:30-21:30"
+      },
+      "_normalized_name": "shreeji mandir garden"
+    },
+    {
+      "name": "Bajrang Nagar Park",
+      "category": "park",
+      "lat": 22.7459481,
+      "lon": 75.8846578,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bajrang nagar park"
+    },
+    {
+      "name": "Balaji Mandir Garden",
+      "category": "park",
+      "lat": 22.7304343,
+      "lon": 75.9031483,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "balaji mandir garden"
+    },
+    {
+      "name": "P. Pu. Sadhvi Maa Kankashvari Devi Udhyan",
+      "category": "park",
+      "lat": 22.7465956,
+      "lon": 75.8834106,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "p pu sadhvi maa kankashvari devi udhyan"
+    },
+    {
+      "name": "Sheetal Nagar Udyaan",
+      "category": "park",
+      "lat": 22.7289861,
+      "lon": 75.9011118,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sheetal nagar udyaan"
+    },
+    {
+      "name": "Vishvakarma Suman Vatika",
+      "category": "park",
+      "lat": 22.7470123,
+      "lon": 75.8732517,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "vishvakarma suman vatika"
+    },
+    {
+      "name": "Shitla Mata Mandir Garden",
+      "category": "park",
+      "lat": 22.7448114,
+      "lon": 75.8813037,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shitla mata mandir garden"
+    },
+    {
+      "name": "Vrindavan Udyaan",
+      "category": "park",
+      "lat": 22.7273483,
+      "lon": 75.8919588,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-21:30"
+      },
+      "_normalized_name": "vrindavan udyaan"
+    },
+    {
+      "name": "Regency Garden",
+      "category": "park",
+      "lat": 22.7279963,
+      "lon": 75.8988059,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 10:00-18:00"
+      },
+      "_normalized_name": "regency garden"
+    },
+    {
+      "name": "Doctor Rekha Gandhi Udyaan",
+      "category": "park",
+      "lat": 22.7286539,
+      "lon": 75.893334,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-22:00"
+      },
+      "_normalized_name": "doctor rekha gandhi udyaan"
+    },
+    {
+      "name": "IDA Park",
+      "category": "park",
+      "lat": 22.747094,
+      "lon": 75.8773609,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ida park"
+    },
+    {
+      "name": "Chandra Lok Colony Udyaan",
+      "category": "park",
+      "lat": 22.7284619,
+      "lon": 75.8987086,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:30-10:30,17:00-22:00"
+      },
+      "_normalized_name": "chandra lok colony udyaan"
+    },
+    {
+      "name": "Baikunth Dham Garden Number 1",
+      "category": "park",
+      "lat": 22.7273124,
+      "lon": 75.8950111,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-20:00"
+      },
+      "_normalized_name": "baikunth dham garden number 1"
+    },
+    {
+      "name": "Vaikunth Dham Udyaan Number 2",
+      "category": "park",
+      "lat": 22.7282411,
+      "lon": 75.8959865,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-10:00,18:00-22:00"
+      },
+      "_normalized_name": "vaikunth dham udyaan number 2"
+    },
+    {
+      "name": "Radhe Nagar Park",
+      "category": "park",
+      "lat": 22.7405846,
+      "lon": 75.8876202,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "radhe nagar park"
+    },
+    {
+      "name": "Chandra Lok Colony Garden Number 2",
+      "category": "park",
+      "lat": 22.7270833,
+      "lon": 75.8978615,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-20:00"
+      },
+      "_normalized_name": "chandra lok colony garden number 2"
+    },
+    {
+      "name": "Ravidas Udyaan",
+      "category": "park",
+      "lat": 22.7328119,
+      "lon": 75.884757,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ravidas udyaan"
+    },
+    {
+      "name": "Shree Mahavir Garden",
+      "category": "park",
+      "lat": 22.7348862,
+      "lon": 75.8962451,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      },
+      "_normalized_name": "shree mahavir garden"
+    },
+    {
+      "name": "Triveni Udhyan",
+      "category": "park",
+      "lat": 22.7396415,
+      "lon": 75.8832254,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "triveni udhyan"
+    },
+    {
+      "name": "Kalpana Lok Garden",
+      "category": "park",
+      "lat": 22.728265,
+      "lon": 75.8972025,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      },
+      "_normalized_name": "kalpana lok garden"
+    },
+    {
+      "name": "Suniket Garden",
+      "category": "park",
+      "lat": 22.7308291,
+      "lon": 75.898207,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "suniket garden"
+    },
+    {
+      "name": "Rajendra Dharkar Udhyan",
+      "category": "park",
+      "lat": 22.7373812,
+      "lon": 75.8885897,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "rajendra dharkar udhyan"
+    },
+    {
+      "name": "General Vedhya Udhyan",
+      "category": "park",
+      "lat": 22.736728,
+      "lon": 75.8870664,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "general vedhya udhyan"
+    },
+    {
+      "name": "Swargiya Shree Rajesh Joshi Udyaan",
+      "category": "park",
+      "lat": 22.7485289,
+      "lon": 75.8709309,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "swargiya shree rajesh joshi udyaan"
+    },
+    {
+      "name": "Ahilya Mata Colony Udhyan",
+      "category": "park",
+      "lat": 22.7300505,
+      "lon": 75.8725664,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ahilya mata colony udhyan"
+    },
+    {
+      "name": "Jaay Builders Colony Udhyan",
+      "category": "park",
+      "lat": 22.7290412,
+      "lon": 75.8726496,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "jaay builders colony udhyan"
+    },
+    {
+      "name": "Motibaba Garden",
+      "category": "park",
+      "lat": 22.7398635,
+      "lon": 75.8758213,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-12:00,15:00-22:00"
+      },
+      "_normalized_name": "motibaba garden"
+    },
+    {
+      "name": "Jay Girnaari Udyaan",
+      "category": "park",
+      "lat": 22.7484606,
+      "lon": 75.8736929,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:00"
+      },
+      "_normalized_name": "jay girnaari udyaan"
+    },
+    {
+      "name": "Kankeshwari Infotech Udyaan",
+      "category": "park",
+      "lat": 22.7447242,
+      "lon": 75.8758118,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kankeshwari infotech udyaan"
+    },
+    {
+      "name": "Ayodhya Nagri Udyaan",
+      "category": "park",
+      "lat": 22.7411189,
+      "lon": 75.875032,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 5:00-18:00"
+      },
+      "_normalized_name": "ayodhya nagri udyaan"
+    },
+    {
+      "name": "Shivam Garden",
+      "category": "park",
+      "lat": 22.7420371,
+      "lon": 75.8945263,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 09:00-23:00"
+      },
+      "_normalized_name": "shivam garden"
+    },
+    {
+      "name": "Lions Citizen Udhyan",
+      "category": "park",
+      "lat": 22.7323104,
+      "lon": 75.8900269,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "lions citizen udhyan"
+    },
+    {
+      "name": "Keshav Vatika",
+      "category": "park",
+      "lat": 22.7317655,
+      "lon": 75.8777994,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "keshav vatika"
+    },
+    {
+      "name": "M Sector Udyaan",
+      "category": "park",
+      "lat": 22.7394429,
+      "lon": 75.8749187,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-24:00"
+      },
+      "_normalized_name": "m sector udyaan"
+    },
+    {
+      "name": "Geeta Nagar Garden",
+      "category": "park",
+      "lat": 22.7131936,
+      "lon": 75.8943527,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:00-22:00"
+      },
+      "_normalized_name": "geeta nagar garden"
+    },
+    {
+      "name": "Paricharika Nagar Chota Udhyaan",
+      "category": "park",
+      "lat": 22.7137379,
+      "lon": 75.8961317,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "paricharika nagar chota udhyaan"
+    },
+    {
+      "name": "Bakhtawar Park",
+      "category": "park",
+      "lat": 22.71503,
+      "lon": 75.8955703,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bakhtawar park"
+    },
+    {
+      "name": "Krishi Vihar Udhyaan",
+      "category": "park",
+      "lat": 22.7155131,
+      "lon": 75.8967262,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "krishi vihar udhyaan"
+    },
+    {
+      "name": "Girdhar Nagar Udhyaan",
+      "category": "park",
+      "lat": 22.7145871,
+      "lon": 75.8969276,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "girdhar nagar udhyaan"
+    },
+    {
+      "name": "Tirupati Garden",
+      "category": "park",
+      "lat": 22.7151179,
+      "lon": 75.8931704,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-11:00,17:00-22:30"
+      },
+      "_normalized_name": "tirupati garden"
+    },
+    {
+      "name": "Vandana Nagar Park",
+      "category": "park",
+      "lat": 22.7150643,
+      "lon": 75.8987404,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "vandana nagar park"
+    },
+    {
+      "name": "Baktawar Ram Nagar Bada Bagicha",
+      "category": "park",
+      "lat": 22.7163123,
+      "lon": 75.8966305,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "baktawar ram nagar bada bagicha"
+    },
+    {
+      "name": "Swargiya Shri Shankarlal Ji Pachori Udhyaan",
+      "category": "park",
+      "lat": 22.7162548,
+      "lon": 75.8975023,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "swargiya shri shankarlal ji pachori udhyaan"
+    },
+    {
+      "name": "Padmavati Garden",
+      "category": "park",
+      "lat": 22.7130454,
+      "lon": 75.8928666,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "padmavati garden"
+    },
+    {
+      "name": "Kanchan Bagh Park 1",
+      "category": "park",
+      "lat": 22.7192898,
+      "lon": 75.8827373,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 5:00-21:00"
+      },
+      "_normalized_name": "kanchan bagh park 1"
+    },
+    {
+      "name": "Ratlam Kothi udhyan 2",
+      "category": "park",
+      "lat": 22.7172791,
+      "lon": 75.882964,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ratlam kothi udhyan 2"
+    },
+    {
+      "name": "Lala Ram Nagar Park",
+      "category": "park",
+      "lat": 22.7151933,
+      "lon": 75.8914566,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "lala ram nagar park"
+    },
+    {
+      "name": "Lalaram Garden",
+      "category": "park",
+      "lat": 22.714696,
+      "lon": 75.8891102,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "lalaram garden"
+    },
+    {
+      "name": "Seva Sardar Nagar Udhyan",
+      "category": "park",
+      "lat": 22.7176019,
+      "lon": 75.8895012,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "seva sardar nagar udhyan"
+    },
+    {
+      "name": "Ratlam Kothi Udhyan",
+      "category": "park",
+      "lat": 22.716731,
+      "lon": 75.8814941,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ratlam kothi udhyan"
+    },
+    {
+      "name": "Kanchan Bagh 2",
+      "category": "park",
+      "lat": 22.7187128,
+      "lon": 75.8817328,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kanchan bagh 2"
+    },
+    {
+      "name": "kanchan bagh 3",
+      "category": "park",
+      "lat": 22.7193907,
+      "lon": 75.8815102,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "\"Mo-Su 6:00-10:00; Mo-Su 17:00-21:00\""
+      },
+      "_normalized_name": "kanchan bagh 3"
+    },
+    {
+      "name": "C K Naydu Park",
+      "category": "park",
+      "lat": 22.722749,
+      "lon": 75.8879357,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-20:00"
+      },
+      "_normalized_name": "c k naydu park"
+    },
+    {
+      "name": "Saket Nagar Bagicha",
+      "category": "park",
+      "lat": 22.7223181,
+      "lon": 75.8983014,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "saket nagar bagicha"
+    },
+    {
+      "name": "Saket Garden",
+      "category": "park",
+      "lat": 22.7242355,
+      "lon": 75.8974673,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-14:00,16:30-22:00"
+      },
+      "_normalized_name": "saket garden"
+    },
+    {
+      "name": "Gulmohar Bagicha",
+      "category": "park",
+      "lat": 22.7235483,
+      "lon": 75.900507,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "gulmohar bagicha"
+    },
+    {
+      "name": "Manishpuri Udyaan",
+      "category": "park",
+      "lat": 22.7264573,
+      "lon": 75.9007664,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "manishpuri udyaan"
+    },
+    {
+      "name": "Gulmarg Colony Udyaan",
+      "category": "park",
+      "lat": 22.7224103,
+      "lon": 75.9016161,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "gulmarg colony udyaan"
+    },
+    {
+      "name": "Gulmohar Garden",
+      "category": "park",
+      "lat": 22.7212772,
+      "lon": 75.8998861,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-11:00,16:00-19:00"
+      },
+      "_normalized_name": "gulmohar garden"
+    },
+    {
+      "name": "Sameer Chitnis Ekaant Park",
+      "category": "park",
+      "lat": 22.7245942,
+      "lon": 75.8984704,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:30-10:30,16:30-21:30"
+      },
+      "_normalized_name": "sameer chitnis ekaant park"
+    },
+    {
+      "name": "Lions Udyaan",
+      "category": "park",
+      "lat": 22.7248274,
+      "lon": 75.9023296,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "lions udyaan"
+    },
+    {
+      "name": "Patrakar Colony Garden",
+      "category": "park",
+      "lat": 22.7224072,
+      "lon": 75.8955268,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "patrakar colony garden"
+    },
+    {
+      "name": "Late Shree Sharad Chandra Kemkar Udyaan",
+      "category": "park",
+      "lat": 22.7229093,
+      "lon": 75.8748567,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "late shree sharad chandra kemkar udyaan"
+    },
+    {
+      "name": "Nehru Park",
+      "category": "park",
+      "lat": 22.7227394,
+      "lon": 75.8709222,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 04:00-22:00"
+      },
+      "_normalized_name": "nehru park"
+    },
+    {
+      "name": "Residency Garden",
+      "category": "park",
+      "lat": 22.7067667,
+      "lon": 75.880782,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:30,16:00-22:00"
+      },
+      "_normalized_name": "residency garden"
+    },
+    {
+      "name": "Yeshwant Club",
+      "category": "park",
+      "lat": 22.7239133,
+      "lon": 75.8769894,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 07:00-24:00"
+      },
+      "_normalized_name": "yeshwant club"
+    },
+    {
+      "name": "Sankat Mochan Hanuman Mandir Udhyan",
+      "category": "park",
+      "lat": 22.7030186,
+      "lon": 75.8346125,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sankat mochan hanuman mandir udhyan"
+    },
+    {
+      "name": "Shiv Mandir Udhyan",
+      "category": "park",
+      "lat": 22.7004799,
+      "lon": 75.8309439,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "shiv mandir udhyan"
+    },
+    {
+      "name": "Shreenath Garden",
+      "category": "park",
+      "lat": 22.6965696,
+      "lon": 75.8293694,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shreenath garden"
+    },
+    {
+      "name": "Sales Tax Colony Government Garden",
+      "category": "park",
+      "lat": 22.6993776,
+      "lon": 75.8287807,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:00"
+      },
+      "_normalized_name": "sales tax colony government garden"
+    },
+    {
+      "name": "Palsikar Gol Bagicha",
+      "category": "park",
+      "lat": 22.7053718,
+      "lon": 75.8579457,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:00,17:00-22:00"
+      },
+      "_normalized_name": "palsikar gol bagicha"
+    },
+    {
+      "name": "Vasudev Nagar Garden",
+      "category": "park",
+      "lat": 22.7067318,
+      "lon": 75.8540362,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      },
+      "_normalized_name": "vasudev nagar garden"
+    },
+    {
+      "name": "Shahid Bhagat Singh Udhyan",
+      "category": "park",
+      "lat": 22.7166094,
+      "lon": 75.8432968,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shahid bhagat singh udhyan"
+    },
+    {
+      "name": "Mahesh Nagar Park",
+      "category": "park",
+      "lat": 22.717023,
+      "lon": 75.8399802,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mahesh nagar park"
+    },
+    {
+      "name": "Mahesh Nagar Udhyan",
+      "category": "park",
+      "lat": 22.7163401,
+      "lon": 75.8393204,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mahesh nagar udhyan"
+    },
+    {
+      "name": "Butukeshwar Dutt Udhyan",
+      "category": "park",
+      "lat": 22.7141198,
+      "lon": 75.8441031,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "butukeshwar dutt udhyan"
+    },
+    {
+      "name": "D.R.P. Ground",
+      "category": "park",
+      "lat": 22.729821,
+      "lon": 75.862598,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "drp ground"
+    },
+    {
+      "name": "Narayan Bagh",
+      "category": "park",
+      "lat": 22.7297988,
+      "lon": 75.8562204,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "narayan bagh"
+    },
+    {
+      "name": "Chhatribagh Garden Trikon",
+      "category": "park",
+      "lat": 22.7123789,
+      "lon": 75.8492195,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "chhatribagh garden trikon"
+    },
+    {
+      "name": "Sadhna Nagar Udyaan",
+      "category": "park",
+      "lat": 22.7255919,
+      "lon": 75.8276743,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sadhna nagar udyaan"
+    },
+    {
+      "name": "Sukhdev Nagar Garden",
+      "category": "park",
+      "lat": 22.7279855,
+      "lon": 75.8240869,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sukhdev nagar garden"
+    },
+    {
+      "name": "Kanykubj Garden 2",
+      "category": "park",
+      "lat": 22.7276947,
+      "lon": 75.8195848,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "kanykubj garden 2"
+    },
+    {
+      "name": "Harsidhi Park",
+      "category": "park",
+      "lat": 22.7119725,
+      "lon": 75.8572952,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "harsidhi park"
+    },
+    {
+      "name": "Ahilyapaltan Udyaan",
+      "category": "park",
+      "lat": 22.7245002,
+      "lon": 75.8517364,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ahilyapaltan udyaan"
+    },
+    {
+      "name": "Chiman Bagh Ground",
+      "category": "park",
+      "lat": 22.7260025,
+      "lon": 75.8616418,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "chiman bagh ground"
+    },
+    {
+      "name": "Swargiya Veghraj Smriti Udyaan",
+      "category": "park",
+      "lat": 22.7156547,
+      "lon": 75.8560293,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "swargiya veghraj smriti udyaan"
+    },
+    {
+      "name": "Shree Lal Bahadur Shastri Football Club",
+      "category": "park",
+      "lat": 22.7271664,
+      "lon": 75.8607439,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree lal bahadur shastri football club"
+    },
+    {
+      "name": "Public Park Shree Krishna Nagar",
+      "category": "park",
+      "lat": 22.7270014,
+      "lon": 75.8182339,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "public park shree krishna nagar"
+    },
+    {
+      "name": "Vyankatesh Nagar Udyaan",
+      "category": "park",
+      "lat": 22.7261052,
+      "lon": 75.8223736,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vyankatesh nagar udyaan"
+    },
+    {
+      "name": "Vyankatesh Mahadev Mandir Udyaan",
+      "category": "park",
+      "lat": 22.7282723,
+      "lon": 75.8231641,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vyankatesh mahadev mandir udyaan"
+    },
+    {
+      "name": "Raj Mohalla Garden",
+      "category": "park",
+      "lat": 22.7147232,
+      "lon": 75.8379807,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "raj mohalla garden"
+    },
+    {
+      "name": "Bhakt Mahaprasad Nagar Garden",
+      "category": "park",
+      "lat": 22.7123542,
+      "lon": 75.8445038,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bhakt mahaprasad nagar garden"
+    },
+    {
+      "name": "Scheme No. 71 Park",
+      "category": "park",
+      "lat": 22.7043041,
+      "lon": 75.8287297,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "scheme no 71 park"
+    },
+    {
+      "name": "Maharana Pratap Chouk Garden",
+      "category": "park",
+      "lat": 22.7046657,
+      "lon": 75.8428619,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maharana pratap chouk garden"
+    },
+    {
+      "name": "Local Triangle Playground",
+      "category": "park",
+      "lat": 22.7264868,
+      "lon": 75.8645815,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "local triangle playground"
+    },
+    {
+      "name": "Bhagwat Garden",
+      "category": "park",
+      "lat": 22.7217089,
+      "lon": 75.8219317,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bhagwat garden"
+    },
+    {
+      "name": "Guru Bageecha",
+      "category": "park",
+      "lat": 22.7269871,
+      "lon": 75.8482187,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "guru bageecha"
+    },
+    {
+      "name": "Siddheshwar Hanuman Mandir Udyaan",
+      "category": "park",
+      "lat": 22.727208,
+      "lon": 75.8514822,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "siddheshwar hanuman mandir udyaan"
+    },
+    {
+      "name": "Rajabhau Mahakal Udyaan",
+      "category": "park",
+      "lat": 22.7236819,
+      "lon": 75.8560949,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "rajabhau mahakal udyaan"
+    },
+    {
+      "name": "Anjani Nagar Udyaan",
+      "category": "park",
+      "lat": 22.7254534,
+      "lon": 75.8250896,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "anjani nagar udyaan"
+    },
+    {
+      "name": "Shikshak Nagar Udyaan",
+      "category": "park",
+      "lat": 22.725274,
+      "lon": 75.8264217,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:30,18:00-23:00"
+      },
+      "_normalized_name": "shikshak nagar udyaan"
+    },
+    {
+      "name": "Daada Daadi Udyaan",
+      "category": "park",
+      "lat": 22.727336,
+      "lon": 75.8310337,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "daada daadi udyaan"
+    },
+    {
+      "name": "Ganesh Mandir Udhyan",
+      "category": "park",
+      "lat": 22.6984229,
+      "lon": 75.836026,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "ganesh mandir udhyan"
+    },
+    {
+      "name": "Shri Mahalaxmi Mandir Udhyan",
+      "category": "park",
+      "lat": 22.6970571,
+      "lon": 75.8382599,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "shri mahalaxmi mandir udhyan"
+    },
+    {
+      "name": "Vijay Udhyan",
+      "category": "park",
+      "lat": 22.6955285,
+      "lon": 75.8375883,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vijay udhyan"
+    },
+    {
+      "name": "Shiv Malhari Martand Mandir Udhyan",
+      "category": "park",
+      "lat": 22.7018501,
+      "lon": 75.8401791,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "shiv malhari martand mandir udhyan"
+    },
+    {
+      "name": "Usha Nagar Park",
+      "category": "park",
+      "lat": 22.7028033,
+      "lon": 75.8413113,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "usha nagar park"
+    },
+    {
+      "name": "Guru Nanak Colony Park",
+      "category": "park",
+      "lat": 22.7019693,
+      "lon": 75.8493485,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "guru nanak colony park"
+    },
+    {
+      "name": "Triveni Colony Udhyaan",
+      "category": "park",
+      "lat": 22.7008687,
+      "lon": 75.8491728,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "triveni colony udhyaan"
+    },
+    {
+      "name": "Vijay Nagar Udhyaan",
+      "category": "park",
+      "lat": 22.6948406,
+      "lon": 75.85399,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vijay nagar udhyaan"
+    },
+    {
+      "name": "Brook Bond Park",
+      "category": "park",
+      "lat": 22.6943878,
+      "lon": 75.8517102,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "brook bond park"
+    },
+    {
+      "name": "Nandanvan Public Park",
+      "category": "park",
+      "lat": 22.6935086,
+      "lon": 75.8517947,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:00,18:00-23:00"
+      },
+      "_normalized_name": "nandanvan public park"
+    },
+    {
+      "name": "Ashoka Colony Public Park",
+      "category": "park",
+      "lat": 22.6924966,
+      "lon": 75.8520059,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ashoka colony public park"
+    },
+    {
+      "name": "New Saify Nagar Public Park",
+      "category": "park",
+      "lat": 22.6931567,
+      "lon": 75.8534463,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "new saify nagar public park"
+    },
+    {
+      "name": "Vishnupuri Apna Garden",
+      "category": "park",
+      "lat": 22.6923004,
+      "lon": 75.8620722,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-12:00,17:00-22:30"
+      },
+      "_normalized_name": "vishnupuri apna garden"
+    },
+    {
+      "name": "Vishnupuri Colony Park",
+      "category": "park",
+      "lat": 22.6924784,
+      "lon": 75.8635126,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-10:00,17:00-21:00"
+      },
+      "_normalized_name": "vishnupuri colony park"
+    },
+    {
+      "name": "Shree Gangamata Bagicha",
+      "category": "park",
+      "lat": 22.7181932,
+      "lon": 75.8360937,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree gangamata bagicha"
+    },
+    {
+      "name": "Shree Gopalkrishna Shukla Garden",
+      "category": "park",
+      "lat": 22.7211689,
+      "lon": 75.8345877,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree gopalkrishna shukla garden"
+    },
+    {
+      "name": "Bijasan Colony Garden",
+      "category": "park",
+      "lat": 22.7221438,
+      "lon": 75.831829,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bijasan colony garden"
+    },
+    {
+      "name": "Tirupati Nagar Garden No. 1",
+      "category": "park",
+      "lat": 22.7226131,
+      "lon": 75.8297664,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "tirupati nagar garden no 1"
+    },
+    {
+      "name": "Tirupati Nagar Garden No. 2",
+      "category": "park",
+      "lat": 22.7220082,
+      "lon": 75.8288786,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "tirupati nagar garden no 2"
+    },
+    {
+      "name": "Khatiwala Tank Garden",
+      "category": "park",
+      "lat": 22.6976862,
+      "lon": 75.8611214,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "khatiwala tank garden"
+    },
+    {
+      "name": "Khanuja Garden",
+      "category": "park",
+      "lat": 22.6991264,
+      "lon": 75.8619905,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "khanuja garden"
+    },
+    {
+      "name": "Khatiwala Tank Small Garden",
+      "category": "park",
+      "lat": 22.6980191,
+      "lon": 75.8623365,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "khatiwala tank small garden"
+    },
+    {
+      "name": "Dashmesh Garden",
+      "category": "park",
+      "lat": 22.70047,
+      "lon": 75.86088,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "dashmesh garden"
+    },
+    {
+      "name": "Harumal Rijwani Garden",
+      "category": "park",
+      "lat": 22.6995148,
+      "lon": 75.8568567,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "harumal rijwani garden"
+    },
+    {
+      "name": "Dwarkadhish Colony Udyaan No.1",
+      "category": "park",
+      "lat": 22.7260653,
+      "lon": 75.832859,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dwarkadhish colony udyaan no1"
+    },
+    {
+      "name": "Dwarkadhish Colony Udyaan no.2",
+      "category": "park",
+      "lat": 22.7263253,
+      "lon": 75.831837,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "dwarkadhish colony udyaan no2"
+    },
+    {
+      "name": "Nana Nani Ka Bagicha",
+      "category": "park",
+      "lat": 22.7266748,
+      "lon": 75.8309325,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nana nani ka bagicha"
+    },
+    {
+      "name": "Mahaveer Bagh Garden",
+      "category": "park",
+      "lat": 22.7225302,
+      "lon": 75.8379149,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mahaveer bagh garden"
+    },
+    {
+      "name": "Saifee Nagar Udhyaan",
+      "category": "park",
+      "lat": 22.6963778,
+      "lon": 75.8581884,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "saifee nagar udhyaan"
+    },
+    {
+      "name": "Navdurga Mata Mandir",
+      "category": "park",
+      "lat": 22.7024792,
+      "lon": 75.8602121,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "navdurga mata mandir"
+    },
+    {
+      "name": "Maharana Pratap Udyaan",
+      "category": "park",
+      "lat": 22.7211596,
+      "lon": 75.8237154,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maharana pratap udyaan"
+    },
+    {
+      "name": "APTC Bal Udyaan",
+      "category": "park",
+      "lat": 22.7264367,
+      "lon": 75.8353829,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "aptc bal udyaan"
+    },
+    {
+      "name": "Matlani Garden",
+      "category": "park",
+      "lat": 22.6995099,
+      "lon": 75.8653915,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-23:00"
+      },
+      "_normalized_name": "matlani garden"
+    },
+    {
+      "name": "Shree Rameshwar Mahadev Mandir Udyaan",
+      "category": "park",
+      "lat": 22.7289614,
+      "lon": 75.8344965,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree rameshwar mahadev mandir udyaan"
+    },
+    {
+      "name": "Pilpeshwar Mahadev Mandir Udyaan",
+      "category": "park",
+      "lat": 22.7290541,
+      "lon": 75.8315018,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "pilpeshwar mahadev mandir udyaan"
+    },
+    {
+      "name": "Sindhi Colony Garden",
+      "category": "park",
+      "lat": 22.7017252,
+      "lon": 75.8666057,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "sindhi colony garden"
+    },
+    {
+      "name": "Godbole Udhyan",
+      "category": "park",
+      "lat": 22.6902849,
+      "lon": 75.8368354,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "godbole udhyan"
+    },
+    {
+      "name": "Shabri Udhyan",
+      "category": "park",
+      "lat": 22.6948418,
+      "lon": 75.8334933,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 10:00-18:00"
+      },
+      "_normalized_name": "shabri udhyan"
+    },
+    {
+      "name": "Anandeshwari Mata Mandir Udhyan",
+      "category": "park",
+      "lat": 22.6938761,
+      "lon": 75.8307125,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "anandeshwari mata mandir udhyan"
+    },
+    {
+      "name": "Vishwakarma Nagar Udhyan",
+      "category": "park",
+      "lat": 22.6933267,
+      "lon": 75.835167,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vishwakarma nagar udhyan"
+    },
+    {
+      "name": "Sai Mandir Udhyan",
+      "category": "park",
+      "lat": 22.6937611,
+      "lon": 75.8372611,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sai mandir udhyan"
+    },
+    {
+      "name": "Kadabin Udyaan",
+      "category": "park",
+      "lat": 22.7197581,
+      "lon": 75.8429226,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kadabin udyaan"
+    },
+    {
+      "name": "Nilkanth Colony Udyaan",
+      "category": "park",
+      "lat": 22.7233801,
+      "lon": 75.8476661,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nilkanth colony udyaan"
+    },
+    {
+      "name": "Madhuban Colony Goverment Park",
+      "category": "park",
+      "lat": 22.6975551,
+      "lon": 75.8430843,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-20:30"
+      },
+      "_normalized_name": "madhuban colony goverment park"
+    },
+    {
+      "name": "Ramanlal Sethia Udyan",
+      "category": "park",
+      "lat": 22.6967335,
+      "lon": 75.8420643,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-20:30"
+      },
+      "_normalized_name": "ramanlal sethia udyan"
+    },
+    {
+      "name": "Revenue Nagar Garden Shive Mandir",
+      "category": "park",
+      "lat": 22.6998415,
+      "lon": 75.8420737,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "revenue nagar garden shive mandir"
+    },
+    {
+      "name": "Sachchidanand Nagar Colony Chota Garden",
+      "category": "park",
+      "lat": 22.7008597,
+      "lon": 75.8441323,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sachchidanand nagar colony chota garden"
+    },
+    {
+      "name": "Sachchidanand Nagar Colony Bada Garden",
+      "category": "park",
+      "lat": 22.7008387,
+      "lon": 75.8427376,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sachchidanand nagar colony bada garden"
+    },
+    {
+      "name": "Shri Ram Nagar Rahwasi Sangh Udhyan",
+      "category": "park",
+      "lat": 22.702757,
+      "lon": 75.8433793,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shri ram nagar rahwasi sangh udhyan"
+    },
+    {
+      "name": "Nidhi Vihar Colony Garden",
+      "category": "park",
+      "lat": 22.7023456,
+      "lon": 75.8434362,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nidhi vihar colony garden"
+    },
+    {
+      "name": "Nidhi Vihar Colony Park",
+      "category": "park",
+      "lat": 22.7023382,
+      "lon": 75.8446566,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nidhi vihar colony park"
+    },
+    {
+      "name": "Indralok Colony Makan Number 101 k Samne Udhyan",
+      "category": "park",
+      "lat": 22.6946086,
+      "lon": 75.8434312,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "indralok colony makan number 101 k samne udhyan"
+    },
+    {
+      "name": "Indralok Colony Udhyan",
+      "category": "park",
+      "lat": 22.6942535,
+      "lon": 75.8423787,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "indralok colony udhyan"
+    },
+    {
+      "name": "Moon Palace Udhyan",
+      "category": "park",
+      "lat": 22.6943735,
+      "lon": 75.8412161,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "moon palace udhyan"
+    },
+    {
+      "name": "Moon Palace Colony Public Park",
+      "category": "park",
+      "lat": 22.6957178,
+      "lon": 75.8411095,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "moon palace colony public park"
+    },
+    {
+      "name": "Silver Palace Colony Park",
+      "category": "park",
+      "lat": 22.6927236,
+      "lon": 75.8412309,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "silver palace colony park"
+    },
+    {
+      "name": "Shree Mahant Tulsidas Kalyandas Park",
+      "category": "park",
+      "lat": 22.6920044,
+      "lon": 75.8388292,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree mahant tulsidas kalyandas park"
+    },
+    {
+      "name": "Kranti Kriplani Park",
+      "category": "park",
+      "lat": 22.691401,
+      "lon": 75.8395001,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kranti kriplani park"
+    },
+    {
+      "name": "Uttkarsh Park",
+      "category": "park",
+      "lat": 22.695041,
+      "lon": 75.8455707,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "uttkarsh park"
+    },
+    {
+      "name": "Triangle Garden",
+      "category": "park",
+      "lat": 22.6950816,
+      "lon": 75.8468534,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-19:00"
+      },
+      "_normalized_name": "triangle garden"
+    },
+    {
+      "name": "Tatya Nana Bagichi",
+      "category": "park",
+      "lat": 22.6933126,
+      "lon": 75.8475743,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "tatya nana bagichi"
+    },
+    {
+      "name": "Jain Colony Udhyan",
+      "category": "park",
+      "lat": 22.6918414,
+      "lon": 75.8473523,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "jain colony udhyan"
+    },
+    {
+      "name": "Siddharth Nagar Udhyan",
+      "category": "park",
+      "lat": 22.6903133,
+      "lon": 75.8448049,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "siddharth nagar udhyan"
+    },
+    {
+      "name": "Sarasvati Garden",
+      "category": "park",
+      "lat": 22.745851,
+      "lon": 75.8608317,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sarasvati garden"
+    },
+    {
+      "name": "Baneshwar Kund Ground",
+      "category": "park",
+      "lat": 22.7446365,
+      "lon": 75.8489764,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "baneshwar kund ground"
+    },
+    {
+      "name": "Shiv Mandir Garden",
+      "category": "park",
+      "lat": 22.7381776,
+      "lon": 75.8195659,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shiv mandir garden"
+    },
+    {
+      "name": "Shri Manokamneshwar Sai Mandir Udyaan",
+      "category": "park",
+      "lat": 22.7375172,
+      "lon": 75.8220912,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shri manokamneshwar sai mandir udyaan"
+    },
+    {
+      "name": "High Link City Park",
+      "category": "park",
+      "lat": 22.7371089,
+      "lon": 75.8107629,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "high link city park"
+    },
+    {
+      "name": "Somani Nagar Public Garden",
+      "category": "park",
+      "lat": 22.7299274,
+      "lon": 75.8233714,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "somani nagar public garden"
+    },
+    {
+      "name": "Prince Nagar Udyaan",
+      "category": "park",
+      "lat": 22.7507635,
+      "lon": 75.8413776,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "prince nagar udyaan"
+    },
+    {
+      "name": "Venkatesh Nagar Extension Garden",
+      "category": "park",
+      "lat": 22.7306473,
+      "lon": 75.8232862,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "venkatesh nagar extension garden"
+    },
+    {
+      "name": "Preet Mehta Garden",
+      "category": "park",
+      "lat": 22.7306016,
+      "lon": 75.8240359,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "preet mehta garden"
+    },
+    {
+      "name": "Maharana Pratap Udhyaan",
+      "category": "park",
+      "lat": 22.7452574,
+      "lon": 75.8466733,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maharana pratap udhyaan"
+    },
+    {
+      "name": "Maharana Pratap Nagar Ward No.19 Udhyaan",
+      "category": "park",
+      "lat": 22.744784,
+      "lon": 75.8457996,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maharana pratap nagar ward no19 udhyaan"
+    },
+    {
+      "name": "Panchvati Garden",
+      "category": "park",
+      "lat": 22.7429138,
+      "lon": 75.8394143,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "panchvati garden"
+    },
+    {
+      "name": "Pushp Vatika",
+      "category": "park",
+      "lat": 22.7615439,
+      "lon": 75.8662269,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-20:00"
+      },
+      "_normalized_name": "pushp vatika"
+    },
+    {
+      "name": "Hinglaj Garden",
+      "category": "park",
+      "lat": 22.7603728,
+      "lon": 75.8644628,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 07:00-21:00"
+      },
+      "_normalized_name": "hinglaj garden"
+    },
+    {
+      "name": "Abhinandan Park",
+      "category": "park",
+      "lat": 22.7619341,
+      "lon": 75.8650736,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "abhinandan park"
+    },
+    {
+      "name": "Sarvajanik Udyaan",
+      "category": "park",
+      "lat": 22.7574958,
+      "lon": 75.8628478,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sarvajanik udyaan"
+    },
+    {
+      "name": "Shyam Vatika",
+      "category": "park",
+      "lat": 22.7579202,
+      "lon": 75.8675445,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 07:00-23:00"
+      },
+      "_normalized_name": "shyam vatika"
+    },
+    {
+      "name": "Bhole Baba Garden",
+      "category": "park",
+      "lat": 22.7353965,
+      "lon": 75.8235094,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "bhole baba garden"
+    },
+    {
+      "name": "Vyankatesh Nagar Public Park",
+      "category": "park",
+      "lat": 22.7359228,
+      "lon": 75.8255781,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vyankatesh nagar public park"
+    },
+    {
+      "name": "Ramashankar Ambikapuri Extension Garden",
+      "category": "park",
+      "lat": 22.732342,
+      "lon": 75.8213576,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ramashankar ambikapuri extension garden"
+    },
+    {
+      "name": "Shakti's Garden",
+      "category": "park",
+      "lat": 22.7293074,
+      "lon": 75.8237764,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "shaktis garden"
+    },
+    {
+      "name": "Paramhans Nagar Public Ground",
+      "category": "park",
+      "lat": 22.7317198,
+      "lon": 75.8178145,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "paramhans nagar public ground"
+    },
+    {
+      "name": "Manushree Nagar Garden",
+      "category": "park",
+      "lat": 22.7349871,
+      "lon": 75.8171654,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "manushree nagar garden"
+    },
+    {
+      "name": "Hi-Link City Park 2",
+      "category": "park",
+      "lat": 22.7365511,
+      "lon": 75.8094621,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "hilink city park 2"
+    },
+    {
+      "name": "Amarkantak Mahadev Mandir Udhyan",
+      "category": "park",
+      "lat": 22.7313952,
+      "lon": 75.8099317,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "amarkantak mahadev mandir udhyan"
+    },
+    {
+      "name": "Maneshwari Kund",
+      "category": "park",
+      "lat": 22.7452672,
+      "lon": 75.8490506,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maneshwari kund"
+    },
+    {
+      "name": "Shankar Bagh Udyaan",
+      "category": "park",
+      "lat": 22.7328689,
+      "lon": 75.850913,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shankar bagh udyaan"
+    },
+    {
+      "name": "Vrindavan Colony Udyaan",
+      "category": "park",
+      "lat": 22.7401813,
+      "lon": 75.8491373,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vrindavan colony udyaan"
+    },
+    {
+      "name": "Penjohn Colony Udyaan",
+      "category": "park",
+      "lat": 22.7400404,
+      "lon": 75.8465892,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "penjohn colony udyaan"
+    },
+    {
+      "name": "Kamla Nehru Garden 2",
+      "category": "park",
+      "lat": 22.7389377,
+      "lon": 75.8466858,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kamla nehru garden 2"
+    },
+    {
+      "name": "Hemu Colony Udyaan",
+      "category": "park",
+      "lat": 22.7389098,
+      "lon": 75.8457992,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "hemu colony udyaan"
+    },
+    {
+      "name": "Kamla Nehru Garden No. 1",
+      "category": "park",
+      "lat": 22.737938,
+      "lon": 75.8465131,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kamla nehru garden no 1"
+    },
+    {
+      "name": "Jyotiba Phule Garden",
+      "category": "park",
+      "lat": 22.7403124,
+      "lon": 75.8360615,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "jyotiba phule garden"
+    },
+    {
+      "name": "Shivaji Vatika",
+      "category": "park",
+      "lat": 22.7396359,
+      "lon": 75.8351831,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shivaji vatika"
+    },
+    {
+      "name": "Public Park Vasundhara Colony",
+      "category": "park",
+      "lat": 22.7361733,
+      "lon": 75.8350269,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "public park vasundhara colony"
+    },
+    {
+      "name": "Saraswati Garden",
+      "category": "park",
+      "lat": 22.7373279,
+      "lon": 75.8328885,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "saraswati garden"
+    },
+    {
+      "name": "Public Park Vasundhra Nagar",
+      "category": "park",
+      "lat": 22.7365128,
+      "lon": 75.8366194,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "public park vasundhra nagar"
+    },
+    {
+      "name": "Sangameshwar Shiv Sai Dham Udyaan",
+      "category": "park",
+      "lat": 22.7359735,
+      "lon": 75.8381697,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 5:00-22:00"
+      },
+      "_normalized_name": "sangameshwar shiv sai dham udyaan"
+    },
+    {
+      "name": "Rose Garden",
+      "category": "park",
+      "lat": 22.7392166,
+      "lon": 75.8336341,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "rose garden"
+    },
+    {
+      "name": "Tricone Vatika",
+      "category": "park",
+      "lat": 22.7398511,
+      "lon": 75.8340565,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "tricone vatika"
+    },
+    {
+      "name": "Public Park Sangam Nagar",
+      "category": "park",
+      "lat": 22.7415122,
+      "lon": 75.8354527,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "public park sangam nagar"
+    },
+    {
+      "name": "Mata Ji Mandir Udyaan",
+      "category": "park",
+      "lat": 22.7410114,
+      "lon": 75.8393075,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "mata ji mandir udyaan"
+    },
+    {
+      "name": "Prime Launchpad Garden",
+      "category": "park",
+      "lat": 22.7613646,
+      "lon": 75.9141326,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "prime launchpad garden"
+    },
+    {
+      "name": "Rameshwar Dham Colony Park",
+      "category": "park",
+      "lat": 22.760562,
+      "lon": 75.9197987,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "rameshwar dham colony park"
+    },
+    {
+      "name": "Goyal Avenue Park 2",
+      "category": "park",
+      "lat": 22.7654504,
+      "lon": 75.9292985,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "goyal avenue park 2"
+    },
+    {
+      "name": "Samarth Park Mandir Udyaan",
+      "category": "park",
+      "lat": 22.7619854,
+      "lon": 75.9241466,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-10:00"
+      },
+      "_normalized_name": "samarth park mandir udyaan"
+    },
+    {
+      "name": "Sai Vatika",
+      "category": "park",
+      "lat": 22.7493573,
+      "lon": 75.913238,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sai vatika"
+    },
+    {
+      "name": "Saraswati Park",
+      "category": "park",
+      "lat": 22.7537874,
+      "lon": 75.9193481,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "saraswati park"
+    },
+    {
+      "name": "Hare Krishna Vihar Colony Udhyaan",
+      "category": "park",
+      "lat": 22.7542362,
+      "lon": 75.9311834,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "hare krishna vihar colony udhyaan"
+    },
+    {
+      "name": "Hazi Colony Park",
+      "category": "park",
+      "lat": 22.7398388,
+      "lon": 75.9146946,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "hazi colony park"
+    },
+    {
+      "name": "Hazi Colony 1 Park",
+      "category": "park",
+      "lat": 22.7388851,
+      "lon": 75.9136723,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "hazi colony 1 park"
+    },
+    {
+      "name": "Vijay Vatika",
+      "category": "park",
+      "lat": 22.7706924,
+      "lon": 75.8947697,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vijay vatika"
+    },
+    {
+      "name": "Vishwakarma Udyaan",
+      "category": "park",
+      "lat": 22.7740299,
+      "lon": 75.8893061,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "vishwakarma udyaan"
+    },
+    {
+      "name": "Khizarabad Garden",
+      "category": "park",
+      "lat": 22.7323759,
+      "lon": 75.9146865,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "khizarabad garden"
+    },
+    {
+      "name": "Aman Garden And Park",
+      "category": "park",
+      "lat": 22.7324953,
+      "lon": 75.9176395,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "aman garden and park"
+    },
+    {
+      "name": "Amrit Palace Garden",
+      "category": "park",
+      "lat": 22.7630026,
+      "lon": 75.9276804,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "amrit palace garden"
+    },
+    {
+      "name": "Goyal Avenue Park",
+      "category": "park",
+      "lat": 22.7650573,
+      "lon": 75.9285092,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "goyal avenue park"
+    },
+    {
+      "name": "Jogging Park",
+      "category": "park",
+      "lat": 22.7632987,
+      "lon": 75.9141139,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "jogging park"
+    },
+    {
+      "name": "Scheme No.134 Garden",
+      "category": "park",
+      "lat": 22.7483444,
+      "lon": 75.9221175,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "scheme no134 garden"
+    },
+    {
+      "name": "Paawan Dham Tanki Wala Udhyaan",
+      "category": "park",
+      "lat": 22.7536414,
+      "lon": 75.9238034,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "paawan dham tanki wala udhyaan"
+    },
+    {
+      "name": "Nano Nagar Garden",
+      "category": "park",
+      "lat": 22.7668616,
+      "lon": 75.9028263,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nano nagar garden"
+    },
+    {
+      "name": "Gulab Bagh Public Garden",
+      "category": "park",
+      "lat": 22.7697483,
+      "lon": 75.9049849,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "gulab bagh public garden"
+    },
+    {
+      "name": "Kanchan Vihar Public Park",
+      "category": "park",
+      "lat": 22.7721405,
+      "lon": 75.8964487,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kanchan vihar public park"
+    },
+    {
+      "name": "Maharana Pratap Udhyan",
+      "category": "park",
+      "lat": 22.7690737,
+      "lon": 75.899477,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maharana pratap udhyan"
+    },
+    {
+      "name": "Navgrah Vatika Udhyan",
+      "category": "park",
+      "lat": 22.7663742,
+      "lon": 75.8982687,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "navgrah vatika udhyan"
+    },
+    {
+      "name": "Narayan Baag Golbagicha Udyaan",
+      "category": "park",
+      "lat": 22.7298223,
+      "lon": 75.8563551,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "narayan baag golbagicha udyaan"
+    },
+    {
+      "name": "Public Park Pologround",
+      "category": "park",
+      "lat": 22.734791,
+      "lon": 75.8561271,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "public park pologround"
+    },
+    {
+      "name": "Kashi Vishwanath Udyaan",
+      "category": "park",
+      "lat": 22.7721219,
+      "lon": 75.8861319,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kashi vishwanath udyaan"
+    },
+    {
+      "name": "Ekta Udyaan",
+      "category": "park",
+      "lat": 22.7706128,
+      "lon": 75.8860524,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ekta udyaan"
+    },
+    {
+      "name": "Block-B Udyaan",
+      "category": "park",
+      "lat": 22.77126,
+      "lon": 75.8889212,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "blockb udyaan"
+    },
+    {
+      "name": "Kaushal Udyaan",
+      "category": "park",
+      "lat": 22.7722048,
+      "lon": 75.8893383,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kaushal udyaan"
+    },
+    {
+      "name": "Parshuram Vatika Udyaan",
+      "category": "park",
+      "lat": 22.7715593,
+      "lon": 75.8921278,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "parshuram vatika udyaan"
+    },
+    {
+      "name": "Paradise Home Colony Garden",
+      "category": "park",
+      "lat": 22.7670445,
+      "lon": 75.914091,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "paradise home colony garden"
+    },
+    {
+      "name": "Palhar Nagar Public Garden",
+      "category": "park",
+      "lat": 22.7290529,
+      "lon": 75.8314803,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "palhar nagar public garden"
+    },
+    {
+      "name": "Shree Sukhdeshwar Mahadev Mandir Park",
+      "category": "park",
+      "lat": 22.7291759,
+      "lon": 75.8257779,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree sukhdeshwar mahadev mandir park"
+    },
+    {
+      "name": "Ratan Bagh Udyaan",
+      "category": "park",
+      "lat": 22.728233,
+      "lon": 75.8211568,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ratan bagh udyaan"
+    },
+    {
+      "name": "Kanya Kunj Nagar Guruji Udyaan",
+      "category": "park",
+      "lat": 22.7288448,
+      "lon": 75.8195304,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kanya kunj nagar guruji udyaan"
+    },
+    {
+      "name": "Shiv Garden",
+      "category": "park",
+      "lat": 22.7276762,
+      "lon": 75.8196102,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shiv garden"
+    },
+    {
+      "name": "APJ Abdul Kalam Garden",
+      "category": "park",
+      "lat": 22.7942435,
+      "lon": 75.8977094,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "apj abdul kalam garden"
+    },
+    {
+      "name": "Palhar Nagar Garden",
+      "category": "park",
+      "lat": 22.7283311,
+      "lon": 75.8360649,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "palhar nagar garden"
+    },
+    {
+      "name": "Pipleshwar Mahadev Garden",
+      "category": "park",
+      "lat": 22.7274144,
+      "lon": 75.8226043,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "pipleshwar mahadev garden"
+    },
+    {
+      "name": "Sukhdev Nagar Public Park",
+      "category": "park",
+      "lat": 22.7284913,
+      "lon": 75.8225271,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sukhdev nagar public park"
+    },
+    {
+      "name": "Rani Bagh B Garden",
+      "category": "park",
+      "lat": 22.6731607,
+      "lon": 75.8786496,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "rani bagh b garden"
+    },
+    {
+      "name": "Sant Nagar Udyaan 2",
+      "category": "park",
+      "lat": 22.6717587,
+      "lon": 75.8778007,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sant nagar udyaan 2"
+    },
+    {
+      "name": "Krishnodaya Nagar Garden",
+      "category": "park",
+      "lat": 22.6743002,
+      "lon": 75.8772555,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "krishnodaya nagar garden"
+    },
+    {
+      "name": "Sant Nagar Colony Udyaan",
+      "category": "park",
+      "lat": 22.6744784,
+      "lon": 75.8743756,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "sant nagar colony udyaan"
+    },
+    {
+      "name": "Prakash Nagar Garden",
+      "category": "park",
+      "lat": 22.6961682,
+      "lon": 75.8805527,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "prakash nagar garden"
+    },
+    {
+      "name": "Shree Jagdish Ji Verma Udyaan",
+      "category": "park",
+      "lat": 22.6880324,
+      "lon": 75.8681186,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shree jagdish ji verma udyaan"
+    },
+    {
+      "name": "Ganesh Mandir Public Park",
+      "category": "park",
+      "lat": 22.6871062,
+      "lon": 75.8685484,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ganesh mandir public park"
+    },
+    {
+      "name": "Indrapuri Community Park",
+      "category": "park",
+      "lat": 22.6906326,
+      "lon": 75.8668426,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "indrapuri community park"
+    },
+    {
+      "name": "Somti Nagar Udyaan",
+      "category": "park",
+      "lat": 22.6929129,
+      "lon": 75.8889668,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "somti nagar udyaan"
+    },
+    {
+      "name": "Maa Kankeshwari Devi Udhyan",
+      "category": "park",
+      "lat": 22.7775694,
+      "lon": 75.8405528,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "maa kankeshwari devi udhyan"
+    },
+    {
+      "name": "Ambey Dham Mandir Park",
+      "category": "park",
+      "lat": 22.6875838,
+      "lon": 75.8664067,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "ambey dham mandir park"
+    },
+    {
+      "name": "Shivam Puri Public Park",
+      "category": "park",
+      "lat": 22.6840351,
+      "lon": 75.8656637,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "shivam puri public park"
+    },
+    {
+      "name": "Braham Puri Ganesh Mandir",
+      "category": "park",
+      "lat": 22.6857712,
+      "lon": 75.8650642,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "braham puri ganesh mandir"
+    },
+    {
+      "name": "Indrapuri Colony Park",
+      "category": "park",
+      "lat": 22.6893377,
+      "lon": 75.8676814,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "indrapuri colony park"
+    },
+    {
+      "name": "Aditya Nagar Garden",
+      "category": "park",
+      "lat": 22.68784,
+      "lon": 75.8605581,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "aditya nagar garden"
+    },
+    {
+      "name": "Deen Dayal Upadhyay Garden",
+      "category": "park",
+      "lat": 22.6882024,
+      "lon": 75.8620052,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:30"
+      },
+      "_normalized_name": "deen dayal upadhyay garden"
+    },
+    {
+      "name": "Garden Sirpur Talab",
+      "category": "park",
+      "lat": 22.7048695,
+      "lon": 75.8175248,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 6:00-22:00"
+      },
+      "_normalized_name": "garden sirpur talab"
+    },
+    {
+      "name": "24/7 Turf",
+      "category": "park",
+      "lat": 22.7650666,
+      "lon": 75.9180558,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "247 turf"
+    },
+    {
+      "name": "The Zodiac Mall",
+      "category": "market",
+      "lat": 22.7039133,
+      "lon": 75.9179511,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "the zodiac mall"
+    },
+    {
+      "name": "Kesar bagh adventure park",
+      "category": "theme_park",
+      "lat": 22.7040088,
+      "lon": 75.8461985,
+      "osm_tags": {
+        "tourism": "theme_park"
+      },
+      "_normalized_name": "kesar bagh adventure park"
+    },
+    {
+      "name": "Hanuman Mandir brajeshwari main",
+      "category": "temple",
+      "lat": 22.7122685,
+      "lon": 75.908162,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hanuman mandir brajeshwari main"
+    },
+    {
+      "name": "Kali Mata Mandir",
+      "category": "temple",
+      "lat": 22.718958,
+      "lon": 75.908495,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kali mata mandir"
+    },
+    {
+      "name": "Bohra Mosque Volleyball Field",
+      "category": "park",
+      "lat": 22.6966686,
+      "lon": 75.8564094,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "bohra mosque volleyball field"
+    },
+    {
+      "name": "Babool Ka Ped",
+      "category": "park",
+      "lat": 22.6809101,
+      "lon": 75.8804482,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7",
+        "wikidata": "Q17056633",
+        "wikipedia": "en:Institute of Engineering and Technology, DAVV"
+      },
+      "_normalized_name": "babool ka ped"
+    },
+    {
+      "name": "D-mart",
+      "category": "market",
+      "lat": 22.7621516,
+      "lon": 75.9283382,
+      "osm_tags": {
+        "phone": "07312970414",
+        "shop": "mall"
+      },
+      "_normalized_name": "dmart"
+    },
+    {
+      "name": "Utkarsh Estate Garden",
+      "category": "garden",
+      "lat": 22.7151737,
+      "lon": 75.9069815,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "utkarsh estate garden"
+    },
+    {
+      "name": "Tikona Garden",
+      "category": "garden",
+      "lat": 22.7172772,
+      "lon": 75.9087741,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "tikona garden"
+    },
+    {
+      "name": "Ashish Nagar Garden",
+      "category": "garden",
+      "lat": 22.7156815,
+      "lon": 75.9088408,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "ashish nagar garden"
+    },
+    {
+      "name": "Shakti Nagar Garden",
+      "category": "garden",
+      "lat": 22.7190406,
+      "lon": 75.9042117,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "shakti nagar garden"
+    },
+    {
+      "name": "Garden Of YoGa",
+      "category": "park",
+      "lat": 22.7052222,
+      "lon": 75.9132801,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "garden of yoga"
+    },
+    {
+      "name": "Road side park",
+      "category": "park",
+      "lat": 22.668735,
+      "lon": 75.8232736,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "road side park"
+    },
+    {
+      "name": "Vishnupuri Park",
+      "category": "park",
+      "lat": 22.6905352,
+      "lon": 75.8637651,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:00-17:00"
+      },
+      "_normalized_name": "vishnupuri park"
+    },
+    {
+      "name": "Meghdoot garden",
+      "category": "garden",
+      "lat": 22.7506111,
+      "lon": 75.891691,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "meghdoot garden"
+    },
+    {
+      "name": "Shri Maruti ji Temple",
+      "category": "temple",
+      "lat": 22.7332308,
+      "lon": 75.8498759,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri maruti ji temple"
+    },
+    {
+      "name": "Anandvan Phase 2 Park",
+      "category": "park",
+      "lat": 22.7053211,
+      "lon": 75.9167249,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "anandvan phase 2 park"
+    },
+    {
+      "name": "Bilawali Lake",
+      "category": "attraction",
+      "lat": 22.6549949,
+      "lon": 75.8727208,
+      "osm_tags": {
+        "natural": "water",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "bilawali lake"
+    }
+  ],
+  "metadata": {
+    "count": 477,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

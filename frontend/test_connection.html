@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V14 Frontend Connection Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .info { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover { background: #0056b3; }
+        .result {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            white-space: pre-wrap;
+            font-family: monospace;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 V14 Frontend Connection Test</h1>
+        <p>Testing connection between frontend and V14 backend.</p>
+        
+        <div id="status" class="status info">Checking backend connection...</div>
+        
+        <div>
+            <button onclick="testHealth()">Test Health Check</button>
+            <button onclick="testGenerate()">Test Itinerary Generation</button>
+            <button onclick="testMetrics()">Test Metrics</button>
+        </div>
+        
+        <div id="result" class="result" style="display: none;"></div>
+        
+        <h2>📊 V14 Backend Status</h2>
+        <div id="backend-info">
+            <p>Backend URL: <code>http://localhost:8001</code></p>
+            <p>Frontend URL: <code>http://localhost:3000</code></p>
+        </div>
+        
+        <h2>🎯 Test Results</h2>
+        <div id="test-results">
+            <p>Click the buttons above to test V14 backend functionality.</p>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:8001';
+        const statusDiv = document.getElementById('status');
+        const resultDiv = document.getElementById('result');
+        const testResultsDiv = document.getElementById('test-results');
+
+        function showStatus(message, type = 'info') {
+            statusDiv.className = `status ${type}`;
+            statusDiv.textContent = message;
+        }
+
+        function showResult(data) {
+            resultDiv.style.display = 'block';
+            resultDiv.textContent = JSON.stringify(data, null, 2);
+        }
+
+        function addTestResult(test, success, message) {
+            const div = document.createElement('div');
+            div.className = `status ${success ? 'success' : 'error'}`;
+            div.innerHTML = `<strong>${test}:</strong> ${message}`;
+            testResultsDiv.appendChild(div);
+        }
+
+        async function testHealth() {
+            try {
+                showStatus('Testing health check...', 'info');
+                const response = await fetch(`${API_BASE}/health`);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('✅ Health check successful!', 'success');
+                    addTestResult('Health Check', true, `Backend v${data.version} - ${data.status}`);
+                    showResult(data);
+                } else {
+                    showStatus('❌ Health check failed', 'error');
+                    addTestResult('Health Check', false, `HTTP ${response.status_code}`);
+                }
+            } catch (error) {
+                showStatus('❌ Health check error', 'error');
+                addTestResult('Health Check', false, error.message);
+            }
+        }
+
+        async function testGenerate() {
+            try {
+                showStatus('Testing itinerary generation...', 'info');
+                
+                const payload = {
+                    destination: "Paris",
+                    days: 2,
+                    traveler_type: "solo",
+                    interests: ["culture", "heritage"]
+                };
+
+                const response = await fetch(`${API_BASE}/generate-itinerary`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('✅ Itinerary generation successful!', 'success');
+                    addTestResult('Itinerary Generation', true, 
+                        `Generated ${data.days} days for ${data.destination} in ${data.processing_time}s`);
+                    showResult(data);
+                } else {
+                    showStatus('❌ Itinerary generation failed', 'error');
+                    addTestResult('Itinerary Generation', false, `HTTP ${response.status_code}: ${data.detail}`);
+                }
+            } catch (error) {
+                showStatus('❌ Itinerary generation error', 'error');
+                addTestResult('Itinerary Generation', false, error.message);
+            }
+        }
+
+        async function testMetrics() {
+            try {
+                showStatus('Testing metrics endpoint...', 'info');
+                const response = await fetch(`${API_BASE}/metrics`);
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('✅ Metrics endpoint successful!', 'success');
+                    addTestResult('Metrics', true, `Backend v${data.version} - Performance data available`);
+                    showResult(data);
+                } else {
+                    showStatus('❌ Metrics endpoint failed', 'error');
+                    addTestResult('Metrics', false, `HTTP ${response.status_code}`);
+                }
+            } catch (error) {
+                showStatus('❌ Metrics endpoint error', 'error');
+                addTestResult('Metrics', false, error.message);
+            }
+        }
+
+        // Auto-test health check on page load
+        window.onload = function() {
+            testHealth();
+        };
+    </script>
+</body>
+</html>

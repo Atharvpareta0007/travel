@@ -1,0 +1,31 @@
+{
+  "test_timestamp": "2026-03-06T10:19:26.079066",
+  "system_version": "V13.0-Stable-Semantic",
+  "scenarios_tested": [
+    "smoke",
+    "light_load"
+  ],
+  "load_test_results": {},
+  "llm_quality": {
+    "test_cases": 4,
+    "passed_cases": 4,
+    "avg_formatting_score": 100.0,
+    "structure_validity": 4,
+    "content_quality": 100
+  },
+  "cache_performance": {
+    "cold_requests": 5,
+    "warm_requests": 10,
+    "cache_hits": 0,
+    "avg_cold_time": 2.2281479358673097,
+    "avg_warm_time": 2.2300671339035034,
+    "cache_hit_rate": 0.0
+  },
+  "overall_assessment": {
+    "production_ready": false,
+    "overall_score": 0,
+    "load_test_average": 0,
+    "llm_quality_score": 100.0,
+    "cache_performance_score": 0.0
+  }
+}

@@ -1,0 +1,4953 @@
+{
+  "city": "Tokyo",
+  "fetched_at": "2026-03-06T14:36:56.391092",
+  "pois": [
+    {
+      "name": "Japan Traditional Crafts Centre",
+      "category": "museum",
+      "lat": 35.7288374,
+      "lon": 139.7093019,
+      "osm_tags": {
+        "opening_hours": "Mo-Su,PH 11:00-19:00",
+        "phone": "+81 03 7585 1301",
+        "tourism": "museum",
+        "website": "https://kougeihin.jp/"
+      },
+      "_normalized_name": "japan traditional crafts centre",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5546,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ntl Park Nature Study",
+      "category": "park",
+      "lat": 35.6397288,
+      "lon": 139.7177804,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ntl park nature study",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gallery TEN",
+      "category": "art_gallery",
+      "lat": 35.7210239,
+      "lon": 139.7647079,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery ten",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NHKスタジオパーク",
+      "category": "museum",
+      "lat": 35.6651148,
+      "lon": 139.6965929,
+      "osm_tags": {
+        "phone": "+81 3-3485-8034",
+        "tourism": "museum",
+        "website": "https://www.nhk.or.jp/studiopark/",
+        "wikidata": "Q10854719",
+        "wikipedia": "ja:NHKスタジオパーク"
+      },
+      "_normalized_name": "nhk",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5989,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Joyful Minowa Shopping Arcade Entrance",
+      "category": "attraction",
+      "lat": 35.7320702,
+      "lon": 139.7919512,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "joyful minowa shopping arcade entrance",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Zemaitis Museum",
+      "category": "museum",
+      "lat": 35.6937575,
+      "lon": 139.7716325,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "zemaitis museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Carrot Tower 26F",
+      "category": "viewpoint",
+      "lat": 35.6437992,
+      "lon": 139.6693258,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "carrot tower 26f",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "YEBISU BREWERY TOKYO",
+      "category": "museum",
+      "lat": 35.643088,
+      "lon": 139.714541,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.sapporobeer.jp/brewery/y_museum/"
+      },
+      "_normalized_name": "yebisu brewery tokyo",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sky Circus",
+      "category": "viewpoint",
+      "lat": 35.729442,
+      "lon": 139.7180675,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "sky circus",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.4165,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Water wheel",
+      "category": "attraction",
+      "lat": 35.712151,
+      "lon": 139.7251534,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "water wheel",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "visionary arts",
+      "category": "art_gallery",
+      "lat": 35.6558377,
+      "lon": 139.6997975,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "visionary arts",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Giant Panda ジャイアントパンダ",
+      "category": "monument",
+      "lat": 35.713167,
+      "lon": 139.776828,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "giant panda",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "KITTE",
+      "category": "market",
+      "lat": 35.6798593,
+      "lon": 139.7647819,
+      "osm_tags": {
+        "opening_hours": "Mo-Sa 11:00-21:00; Su 11:00-20:00",
+        "shop": "mall",
+        "website": "http://jptower-kitte.jp/"
+      },
+      "_normalized_name": "kitte",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.4248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Button Museum",
+      "category": "museum",
+      "lat": 35.6911909,
+      "lon": 139.7878718,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "button museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Lumine 2",
+      "category": "market",
+      "lat": 35.689736,
+      "lon": 139.700582,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "lumine 2",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "首都圏4000万人の生活と産業を支える東京港",
+      "category": "viewpoint",
+      "lat": 35.620496,
+      "lon": 139.769112,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "4000",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tamano-no-iso",
+      "category": "viewpoint",
+      "lat": 35.7325342,
+      "lon": 139.7466482,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "tamanonoiso",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "京急デハ268",
+      "category": "attraction",
+      "lat": 35.721599,
+      "lon": 139.6799848,
+      "osm_tags": {
+        "historic": "railway_car",
+        "tourism": "attraction",
+        "wikipedia": "ja:湘南電気鉄道デ1形電車"
+      },
+      "_normalized_name": "268",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Gallery Mosto",
+      "category": "art_gallery",
+      "lat": 35.6674604,
+      "lon": 139.7177987,
+      "osm_tags": {
+        "opening_hours": "Tu-Su 11:00-19:00",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery mosto",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "spaceyui",
+      "category": "art_gallery",
+      "lat": 35.6668181,
+      "lon": 139.7172527,
+      "osm_tags": {
+        "tourism": "gallery",
+        "website": "http://spaceyui.com/"
+      },
+      "_normalized_name": "spaceyui",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nadar",
+      "category": "art_gallery",
+      "lat": 35.6672757,
+      "lon": 139.715634,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "nadar",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Artcomplex Center of Tokyo",
+      "category": "art_gallery",
+      "lat": 35.6843446,
+      "lon": 139.7178873,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "the artcomplex center of tokyo",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shiseido Gallery",
+      "category": "museum",
+      "lat": 35.6685768,
+      "lon": 139.7618973,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "shiseido gallery",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "MMM Maison des Musees du Monde",
+      "category": "museum",
+      "lat": 35.6696832,
+      "lon": 139.7625645,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "mmm maison des musees du monde",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Observation deck",
+      "category": "viewpoint",
+      "lat": 35.7082294,
+      "lon": 139.7522196,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 08:15-20:30; Dec29-Jan 03 off; May Su [3] off",
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "observation deck",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.4165,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "T-Art Gallery",
+      "category": "art_gallery",
+      "lat": 35.6208332,
+      "lon": 139.7488988,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "tart gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "J-World Tokyo",
+      "category": "attraction",
+      "lat": 35.7289825,
+      "lon": 139.7197757,
+      "osm_tags": {
+        "tourism": "attraction",
+        "website": "http://www.namco.co.jp/tp/j-world/",
+        "wikidata": "Q17211017"
+      },
+      "_normalized_name": "jworld tokyo",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4648,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "FUKAGAWA BANSHO GALLERY",
+      "category": "art_gallery",
+      "lat": 35.6839346,
+      "lon": 139.7938865,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "fukagawa bansho gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gallery 2104",
+      "category": "art_gallery",
+      "lat": 35.6711106,
+      "lon": 139.7217918,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery 2104",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shibuya Mark City",
+      "category": "market",
+      "lat": 35.6582783,
+      "lon": 139.6988136,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "shibuya mark city",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Space 2*3",
+      "category": "art_gallery",
+      "lat": 35.6862158,
+      "lon": 139.7776097,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "space 23",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "parabolica-bis",
+      "category": "art_gallery",
+      "lat": 35.6987036,
+      "lon": 139.7894322,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "parabolicabis",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shoichiro",
+      "category": "art_gallery",
+      "lat": 35.6801773,
+      "lon": 139.7719477,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "shoichiro",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "MASATAKA CONTEMPORARY",
+      "category": "art_gallery",
+      "lat": 35.6801602,
+      "lon": 139.7719577,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "masataka contemporary",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "駒沢線№５９鉄塔",
+      "category": "monument",
+      "lat": 35.6532737,
+      "lon": 139.6637065,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "no59",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Restaurants Sushi e Cenas",
+      "category": "attraction",
+      "lat": 35.7082202,
+      "lon": 139.7742278,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "restaurants sushi e cenas",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Artone",
+      "category": "art_gallery",
+      "lat": 35.6670082,
+      "lon": 139.7158605,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "artone",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Taito Station Shinjuku South Exit",
+      "category": "attraction",
+      "lat": 35.689805,
+      "lon": 139.7022802,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "taito station shinjuku south exit",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Watch Shibuya Crossing",
+      "category": "viewpoint",
+      "lat": 35.658653,
+      "lon": 139.6998497,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "watch shibuya crossing",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "RED AND BLUE GALLERY",
+      "category": "art_gallery",
+      "lat": 35.67278,
+      "lon": 139.7731996,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "red and blue gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "atre vie",
+      "category": "market",
+      "lat": 35.6800547,
+      "lon": 139.7197362,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "atre vie",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Aoyama St. Grace Cathedral",
+      "category": "attraction",
+      "lat": 35.6646235,
+      "lon": 139.7095717,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "aoyama st grace cathedral",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Bay Lookout",
+      "category": "viewpoint",
+      "lat": 35.6557462,
+      "lon": 139.7643564,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "tokyo bay lookout",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Metrix",
+      "category": "attraction",
+      "lat": 35.6627325,
+      "lon": 139.7341023,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "metrix",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gardens Free Guided Tour",
+      "category": "attraction",
+      "lat": 35.6830719,
+      "lon": 139.7580866,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "gardens free guided tour",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Front of Main Gate of Tokyo Imperial Palace",
+      "category": "viewpoint",
+      "lat": 35.6796712,
+      "lon": 139.7555257,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "front of main gate of tokyo imperial palace",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Akio Nagasawa Gallery",
+      "category": "art_gallery",
+      "lat": 35.6706253,
+      "lon": 139.7670475,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "akio nagasawa gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alice on Wednesday",
+      "category": "attraction",
+      "lat": 35.6673035,
+      "lon": 139.7042469,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "phone": "0364279868",
+        "tourism": "attraction",
+        "website": "https://www.aliceonwednesday.jp/"
+      },
+      "_normalized_name": "alice on wednesday",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4746,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Up The Stairs",
+      "category": "viewpoint",
+      "lat": 35.6281932,
+      "lon": 139.7111826,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "up the stairs",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Snack Store Panorama",
+      "category": "attraction",
+      "lat": 35.7201722,
+      "lon": 139.7954152,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "snack store panorama",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Skytree viewing mirror",
+      "category": "attraction",
+      "lat": 35.7088781,
+      "lon": 139.8076793,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "skytree viewing mirror",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "D47 Museum",
+      "category": "museum",
+      "lat": 35.658959,
+      "lon": 139.703338,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "d47 museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mosaic Street",
+      "category": "attraction",
+      "lat": 35.6910955,
+      "lon": 139.6991799,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "mosaic street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Front of Nijūbashi",
+      "category": "viewpoint",
+      "lat": 35.6802604,
+      "lon": 139.7546722,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "front of nijubashi",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Naka-dori",
+      "category": "viewpoint",
+      "lat": 35.678537,
+      "lon": 139.7623099,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "nakadori",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bridge with river and cherry blossom view",
+      "category": "attraction",
+      "lat": 35.6358999,
+      "lon": 139.7084871,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "bridge with river and cherry blossom view",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Meiji Jingū Forest",
+      "category": "attraction",
+      "lat": 35.6754882,
+      "lon": 139.6973748,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "meiji jingu forest",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "La Porte Aoyama",
+      "category": "attraction",
+      "lat": 35.6628143,
+      "lon": 139.709538,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "la porte aoyama",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Electric Street",
+      "category": "attraction",
+      "lat": 35.688775,
+      "lon": 139.6975936,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "electric street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Daikanyama neighborhood",
+      "category": "attraction",
+      "lat": 35.6487983,
+      "lon": 139.7015874,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "daikanyama neighborhood",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "night Market",
+      "category": "attraction",
+      "lat": 35.6613765,
+      "lon": 139.668979,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "night market",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nanatsu Gallery",
+      "category": "art_gallery",
+      "lat": 35.6611518,
+      "lon": 139.7226346,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "nanatsu gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "D51機関車の動輪",
+      "category": "attraction",
+      "lat": 35.6661,
+      "lon": 139.7587437,
+      "osm_tags": {
+        "historic": "locomotive_driving_wheel",
+        "tourism": "attraction",
+        "wikipedia": "ja:国鉄D51形蒸気機関車"
+      },
+      "_normalized_name": "d51",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Time capsule 1982-2032",
+      "category": "attraction",
+      "lat": 35.6434256,
+      "lon": 139.6823485,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "time capsule 19822032",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Farmers Market @UNU",
+      "category": "market",
+      "lat": 35.6621659,
+      "lon": 139.7085589,
+      "osm_tags": {
+        "amenity": "marketplace",
+        "opening_hours": "Sa,Su 10:00-16:00",
+        "website": "https://farmersmarkets.jp/"
+      },
+      "_normalized_name": "farmers market unu",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.4248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "（株）秋華洞 Gallery Shukado",
+      "category": "museum",
+      "lat": 35.6710329,
+      "lon": 139.7614285,
+      "osm_tags": {
+        "opening_hours": "Mo-Sa 10:00-18:00; Su 11:00-18:00",
+        "tourism": "museum"
+      },
+      "_normalized_name": "gallery shukado",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "yayoi kusama museum",
+      "category": "museum",
+      "lat": 35.7032011,
+      "lon": 139.7264837,
+      "osm_tags": {
+        "opening_hours": "Mo-We off; Th-Su,PH 11:00-17:30",
+        "tourism": "museum",
+        "website": "https://yayoikusamamuseum.jp/",
+        "wikidata": "Q65941212",
+        "wikipedia": "ja:草間彌生美術館"
+      },
+      "_normalized_name": "yayoi kusama museum",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.6089,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Shinjuku Information Center",
+      "category": "attraction",
+      "lat": 35.6895874,
+      "lon": 139.701863,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "shinjuku information center",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "銀座レトロギャラリー　MUSEE",
+      "category": "art_gallery",
+      "lat": 35.6730917,
+      "lon": 139.7705481,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "musee",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Studio Booty",
+      "category": "attraction",
+      "lat": 35.6887858,
+      "lon": 139.8389295,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "studio booty",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Reflection of a Mineral House",
+      "category": "attraction",
+      "lat": 35.6863921,
+      "lon": 139.6756869,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "reflection of a mineral house",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "汐留SIO-SITE",
+      "category": "attraction",
+      "lat": 35.6646201,
+      "lon": 139.7604893,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q1185910",
+        "wikipedia": "ja:汐留"
+      },
+      "_normalized_name": "siosite",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Gallery Hinoki",
+      "category": "art_gallery",
+      "lat": 35.6952821,
+      "lon": 139.7597075,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery hinoki",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Saint gobain",
+      "category": "viewpoint",
+      "lat": 35.6831197,
+      "lon": 139.7400542,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "saint gobain",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Gate Bridge Viewpoint",
+      "category": "viewpoint",
+      "lat": 35.6178666,
+      "lon": 139.831387,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "tokyo gate bridge viewpoint",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TTower Road View",
+      "category": "monument",
+      "lat": 35.6518782,
+      "lon": 139.745212,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "ttower road view",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "ULALA",
+      "category": "art_gallery",
+      "lat": 35.7250065,
+      "lon": 139.7609963,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "ulala",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Yoyogi Park Rockers",
+      "category": "attraction",
+      "lat": 35.6690741,
+      "lon": 139.7011219,
+      "osm_tags": {
+        "opening_hours": "Su 00:00-24:00",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "yoyogi park rockers",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Big Neon Boards",
+      "category": "attraction",
+      "lat": 35.6907459,
+      "lon": 139.7015121,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "big neon boards",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "2549",
+      "category": "art_gallery",
+      "lat": 35.7136973,
+      "lon": 139.6690618,
+      "osm_tags": {
+        "shop": "art",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "2549",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "meee",
+      "category": "art_gallery",
+      "lat": 35.7113918,
+      "lon": 139.6672338,
+      "osm_tags": {
+        "tourism": "gallery",
+        "website": "http://www.meee.jp/"
+      },
+      "_normalized_name": "meee",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "YUNIKA VISION",
+      "category": "attraction",
+      "lat": 35.6934337,
+      "lon": 139.7005679,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "yunika vision",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "EUKARYOTE",
+      "category": "art_gallery",
+      "lat": 35.6710282,
+      "lon": 139.7136497,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "eukaryote",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ame Yocco Market",
+      "category": "attraction",
+      "lat": 35.7089093,
+      "lon": 139.7747832,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "ame yocco market",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "THIRD PLACE",
+      "category": "attraction",
+      "lat": 35.7020536,
+      "lon": 139.7704671,
+      "osm_tags": {
+        "amenity": "cafe",
+        "leisure": "board_game"
+      },
+      "_normalized_name": "third place",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Toy Museum",
+      "category": "museum",
+      "lat": 35.6897793,
+      "lon": 139.7179766,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "http://goodtoy.org",
+        "wikidata": "Q11524018",
+        "wikipedia": "ja:東京おもちゃ美術館"
+      },
+      "_normalized_name": "tokyo toy museum",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Maricar",
+      "category": "attraction",
+      "lat": 35.620969,
+      "lon": 139.7414976,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "maricar",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Amazake Yokocho",
+      "category": "attraction",
+      "lat": 35.6838236,
+      "lon": 139.7823296,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "amazake yokocho",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Galerie Adekat",
+      "category": "art_gallery",
+      "lat": 35.7103716,
+      "lon": 139.741987,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "galerie adekat",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gaiemmae Sta.",
+      "category": "viewpoint",
+      "lat": 35.6754032,
+      "lon": 139.7124667,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "gaiemmae sta",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Taito Station",
+      "category": "attraction",
+      "lat": 35.7126418,
+      "lon": 139.7939006,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-01:00",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "taito station",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sumida River Walk",
+      "category": "viewpoint",
+      "lat": 35.6803769,
+      "lon": 139.7910809,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "sumida river walk",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Basho Hermitage Sites Outlook Garden",
+      "category": "viewpoint",
+      "lat": 35.6837325,
+      "lon": 139.7939899,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "basho hermitage sites outlook garden",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Stairs to Street Level",
+      "category": "viewpoint",
+      "lat": 35.6906893,
+      "lon": 139.7903451,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "stairs to street level",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hinokicho Park (Tokyo MidTown Main Winter Illumination)",
+      "category": "attraction",
+      "lat": 35.6665798,
+      "lon": 139.7315986,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "hinokicho park tokyo midtown main winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Yebisu Garden Place Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6427745,
+      "lon": 139.713476,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "yebisu garden place winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Omotesando Dori Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6673218,
+      "lon": 139.7080856,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "omotesando dori winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chuo Dori",
+      "category": "attraction",
+      "lat": 35.6806608,
+      "lon": 139.7725393,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "chuo dori",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pedestrian Bridge",
+      "category": "viewpoint",
+      "lat": 35.752818,
+      "lon": 139.7382054,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "pedestrian bridge",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hibiya Subway Exit A9-2",
+      "category": "attraction",
+      "lat": 35.6745536,
+      "lon": 139.7596546,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "hibiya subway exit a92",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ginza Chuo Dori Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6791993,
+      "lon": 139.7716073,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "ginza chuo dori winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Yamamoto Bridge (North end of Meguro River Winter Illumination)",
+      "category": "viewpoint",
+      "lat": 35.6236614,
+      "lon": 139.7265977,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "yamamoto bridge north end of meguro river winter illumination",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Irukibashi Park",
+      "category": "attraction",
+      "lat": 35.6185668,
+      "lon": 139.7328053,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "irukibashi park",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sugamo Jizo Dori Shopping Street",
+      "category": "attraction",
+      "lat": 35.7367328,
+      "lon": 139.733417,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sugamo jizo dori shopping street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Godzilla Store",
+      "category": "attraction",
+      "lat": 35.69017,
+      "lon": 139.7060551,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "godzilla store",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shiodome City Center Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6653727,
+      "lon": 139.7611267,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "shiodome city center winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shinjuku Southern Terrace Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6868199,
+      "lon": 139.7004528,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "shinjuku southern terrace winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shibuya Blue Cave Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6660655,
+      "lon": 139.6982005,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "shibuya blue cave winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Illumia Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6810783,
+      "lon": 139.7718197,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tokyo illumia winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Meguro River Winter Illumination",
+      "category": "attraction",
+      "lat": 35.6242123,
+      "lon": 139.7259251,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "meguro river winter illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "South end of Ginza Illumination",
+      "category": "attraction",
+      "lat": 35.6667226,
+      "lon": 139.7605136,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "south end of ginza illumination",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Memorial Peace Flame",
+      "category": "attraction",
+      "lat": 35.655255,
+      "lon": 139.7493634,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "memorial peace flame",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Iruki Bridge (South end of Meguro River Winter Illumination)",
+      "category": "viewpoint",
+      "lat": 35.6181055,
+      "lon": 139.7341976,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "iruki bridge south end of meguro river winter illumination",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Laser Trap Harajuku",
+      "category": "attraction",
+      "lat": 35.6716343,
+      "lon": 139.7032967,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "laser trap harajuku",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ningyōchō Dori",
+      "category": "attraction",
+      "lat": 35.6877504,
+      "lon": 139.7810458,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "ningyocho dori",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bleu Curaçao France",
+      "category": "attraction",
+      "lat": 35.6595303,
+      "lon": 139.6678152,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "bleu curacao france",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shimokitazawa Gate",
+      "category": "attraction",
+      "lat": 35.6622042,
+      "lon": 139.6681299,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "shimokitazawa gate",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pig Design",
+      "category": "attraction",
+      "lat": 35.6629106,
+      "lon": 139.6674055,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "pig design",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Antique Life",
+      "category": "attraction",
+      "lat": 35.6631308,
+      "lon": 139.668208,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "antique life",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TenQ",
+      "category": "museum",
+      "lat": 35.7034876,
+      "lon": 139.7517679,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "tenq",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "LOVE sign, Statue of Liberty, and Rainbow Bridge view",
+      "category": "viewpoint",
+      "lat": 35.6274004,
+      "lon": 139.7722442,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "love sign statue of liberty and rainbow bridge view",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cherry Blossom Viewing",
+      "category": "attraction",
+      "lat": 35.6338144,
+      "lon": 139.7105706,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "cherry blossom viewing",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo International Forum",
+      "category": "attraction",
+      "lat": 35.676686,
+      "lon": 139.7644506,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tokyo international forum",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Boutique de baguettes artisanales",
+      "category": "attraction",
+      "lat": 35.7173548,
+      "lon": 139.814323,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "boutique de baguettes artisanales",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tsukishima Second Children's Park Farmers Market",
+      "category": "market",
+      "lat": 35.6591145,
+      "lon": 139.7764171,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "tsukishima second childrens park farmers market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Harajuku Station",
+      "category": "attraction",
+      "lat": 35.6709419,
+      "lon": 139.7023936,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "harajuku station",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cat cafe Nyankoto",
+      "category": "attraction",
+      "lat": 35.7128009,
+      "lon": 139.7065242,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "cat cafe nyankoto",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Silk Road cosmetic Ueno",
+      "category": "attraction",
+      "lat": 35.7081654,
+      "lon": 139.7746873,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "silk road cosmetic ueno",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kitchen Street",
+      "category": "attraction",
+      "lat": 35.6827329,
+      "lon": 139.7687319,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "kitchen street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sunamachi Ginza Shopping Street",
+      "category": "attraction",
+      "lat": 35.679295,
+      "lon": 139.8277181,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sunamachi ginza shopping street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "都電6080号",
+      "category": "attraction",
+      "lat": 35.7503675,
+      "lon": 139.7387432,
+      "osm_tags": {
+        "historic": "railway_car",
+        "tourism": "attraction",
+        "website": "https://www.asukayama.jp/stroll/st-25.html"
+      },
+      "_normalized_name": "6080",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "蒸気機関車D51 853",
+      "category": "attraction",
+      "lat": 35.7501111,
+      "lon": 139.7388469,
+      "osm_tags": {
+        "historic": "locomotive",
+        "tourism": "attraction",
+        "website": "https://www.asukayama.jp/stroll/st-26.html"
+      },
+      "_normalized_name": "d51 853",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sakura viewpoint",
+      "category": "viewpoint",
+      "lat": 35.690771,
+      "lon": 139.7474966,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "sakura viewpoint",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sprout Curation",
+      "category": "art_gallery",
+      "lat": 35.7062938,
+      "lon": 139.7376555,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "sprout curation",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Maki Fine Art",
+      "category": "art_gallery",
+      "lat": 35.7062715,
+      "lon": 139.737649,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "maki fine art",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ozu Washi",
+      "category": "museum",
+      "lat": 35.6888018,
+      "lon": 139.7763151,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "ozu washi",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The Gallery of Owner",
+      "category": "museum",
+      "lat": 35.5935379,
+      "lon": 139.7413736,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.tokyocitykeiba.com/en/area/10/"
+      },
+      "_normalized_name": "the gallery of owner",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Otome Road",
+      "category": "attraction",
+      "lat": 35.7307084,
+      "lon": 139.7183194,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "otome road",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "PIGMENT",
+      "category": "attraction",
+      "lat": 35.6212911,
+      "lon": 139.7495393,
+      "osm_tags": {
+        "shop": "paint",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "pigment",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bonsai Trees",
+      "category": "attraction",
+      "lat": 35.6383231,
+      "lon": 139.7290918,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "bonsai trees",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Place M - Red Photo Gallery",
+      "category": "attraction",
+      "lat": 35.6877509,
+      "lon": 139.7126698,
+      "osm_tags": {
+        "tourism": "attraction",
+        "website": "https://placem.com/"
+      },
+      "_normalized_name": "place m red photo gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bekkō (Turtle Shell Crafts) Museum",
+      "category": "museum",
+      "lat": 35.7006673,
+      "lon": 139.7956878,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "bekko turtle shell crafts museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NTT Docomo History Square",
+      "category": "museum",
+      "lat": 35.6980982,
+      "lon": 139.7957058,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "ntt docomo history square",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Japan Stationary Museum",
+      "category": "museum",
+      "lat": 35.6967717,
+      "lon": 139.788832,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "japan stationary museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo kart",
+      "category": "attraction",
+      "lat": 35.7082468,
+      "lon": 139.7993574,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tokyo kart",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tōkyō Station View",
+      "category": "viewpoint",
+      "lat": 35.679769,
+      "lon": 139.7653003,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "tokyo station view",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Torii Gates",
+      "category": "viewpoint",
+      "lat": 35.7199191,
+      "lon": 139.7603382,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "torii gates",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Harajuku Street",
+      "category": "attraction",
+      "lat": 35.6710162,
+      "lon": 139.7079177,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "harajuku street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SkyTree sunset viewpoint",
+      "category": "viewpoint",
+      "lat": 35.7064799,
+      "lon": 139.8229511,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "skytree sunset viewpoint",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Izakaya Area",
+      "category": "attraction",
+      "lat": 35.6974183,
+      "lon": 139.7854106,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "izakaya area",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Trainspotting",
+      "category": "viewpoint",
+      "lat": 35.7123748,
+      "lon": 139.7748368,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "trainspotting",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shibuya Sky",
+      "category": "viewpoint",
+      "lat": 35.6582857,
+      "lon": 139.7022617,
+      "osm_tags": {
+        "opening_hours": "10:00-20:00",
+        "tourism": "viewpoint",
+        "website": "https://www.shibuya-scramble-square.com/sky/",
+        "wikidata": "Q116281743",
+        "wikipedia": "ja:SHIBUYA SKY"
+      },
+      "_normalized_name": "shibuya sky",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5489,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Yurakucho [Seiko] Mullion Musical Clock",
+      "category": "attraction",
+      "lat": 35.6733202,
+      "lon": 139.7626088,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "yurakucho seiko mullion musical clock",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Unko Museum Tokyo",
+      "category": "museum",
+      "lat": 35.6254933,
+      "lon": 139.776392,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-20:00; PH 09:00-21:00",
+        "tourism": "museum",
+        "website": "https://unkomuseum.com/tokyo/"
+      },
+      "_normalized_name": "unko museum tokyo",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "A＊ka. アーカ",
+      "category": "art_gallery",
+      "lat": 35.7524428,
+      "lon": 139.7160352,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "aka",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "en∞juku",
+      "category": "art_gallery",
+      "lat": 35.750354,
+      "lon": 139.7128394,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "enjuku",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mita Arts Gallery",
+      "category": "art_gallery",
+      "lat": 35.6961627,
+      "lon": 139.7583926,
+      "osm_tags": {
+        "opening_hours": "Tu-Sa 10:30-18:00",
+        "phone": "+81 3 3294 4554",
+        "tourism": "gallery",
+        "website": "http://en.mita-arts.com"
+      },
+      "_normalized_name": "mita arts gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4746,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ameyoko Market Street",
+      "category": "attraction",
+      "lat": 35.7114931,
+      "lon": 139.7747862,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "ameyoko market street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Himalayan Cedar Tree",
+      "category": "viewpoint",
+      "lat": 35.7214795,
+      "lon": 139.7674963,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "himalayan cedar tree",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gallery 5610",
+      "category": "art_gallery",
+      "lat": 35.6632983,
+      "lon": 139.712233,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery 5610",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "WHAT Museum",
+      "category": "museum",
+      "lat": 35.6206847,
+      "lon": 139.7485642,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://what.warehouseofart.org",
+        "wikidata": "Q38266999",
+        "wikipedia": "ja:建築倉庫ミュージアム"
+      },
+      "_normalized_name": "what museum",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Good street photography",
+      "category": "viewpoint",
+      "lat": 35.6911887,
+      "lon": 139.7685268,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "good street photography",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo City Flea Market @ Oi Racecourse",
+      "category": "attraction",
+      "lat": 35.5956595,
+      "lon": 139.7426288,
+      "osm_tags": {
+        "opening_hours": "Sa-Su 09:00-14:30",
+        "tourism": "attraction",
+        "website": "https://mfmf.trx.jp/"
+      },
+      "_normalized_name": "tokyo city flea market oi racecourse",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4448,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ikenami Shōtarō Memorial Museum",
+      "category": "museum",
+      "lat": 35.7174338,
+      "lon": 139.7896284,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "ikenami shotaro memorial museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Span Art Gallery",
+      "category": "art_gallery",
+      "lat": 35.6764804,
+      "lon": 139.7702512,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "span art gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Love Letter Alley Site",
+      "category": "monument",
+      "lat": 35.6598331,
+      "lon": 139.6984889,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "love letter alley site",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Small Worlds Tokyo",
+      "category": "attraction",
+      "lat": 35.6378302,
+      "lon": 139.78825,
+      "osm_tags": {
+        "tourism": "attraction",
+        "website": "https://www.smallworlds.jp/",
+        "wikidata": "Q30926669",
+        "wikipedia": "ja:スモールワールズ"
+      },
+      "_normalized_name": "small worlds tokyo",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4946,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Rayard Miyashita Park",
+      "category": "market",
+      "lat": 35.6631354,
+      "lon": 139.7018698,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "rayard miyashita park",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "C-11型蒸気機関車 368号機",
+      "category": "attraction",
+      "lat": 35.7043073,
+      "lon": 139.6711388,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "c11 368",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Parque",
+      "category": "art_gallery",
+      "lat": 35.6133515,
+      "lon": 139.6999856,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "parque",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "K's Green Gallery",
+      "category": "art_gallery",
+      "lat": 35.7220412,
+      "lon": 139.770577,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "ks green gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Oyokogawa Shinsui Park (Long Slide)",
+      "category": "attraction",
+      "lat": 35.7092242,
+      "lon": 139.8078026,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "oyokogawa shinsui park long slide",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "San Francisco Fillmore Wolfgang's Vault Art Museum",
+      "category": "museum",
+      "lat": 35.6974008,
+      "lon": 139.7772749,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "san francisco fillmore wolfgangs vault art museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "jeu",
+      "category": "park",
+      "lat": 35.7507365,
+      "lon": 139.7239638,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jeu",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ebisu-dō Gallery",
+      "category": "art_gallery",
+      "lat": 35.6957884,
+      "lon": 139.7584412,
+      "osm_tags": {
+        "tourism": "gallery",
+        "website": "http://ebisu-do.com"
+      },
+      "_normalized_name": "ebisudo gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Komiyama Tokyo G",
+      "category": "art_gallery",
+      "lat": 35.6966451,
+      "lon": 139.7614764,
+      "osm_tags": {
+        "tourism": "gallery",
+        "website": "https://www.komiyamatokyo-g.com"
+      },
+      "_normalized_name": "komiyama tokyo g",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "playpark",
+      "category": "park",
+      "lat": 35.6537509,
+      "lon": 139.8639502,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "playpark",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Edogawa Rampo Memorial Center for Popular Culture Studies",
+      "category": "museum",
+      "lat": 35.7319059,
+      "lon": 139.7028814,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.rikkyo.ac.jp/research/institute/rampo/"
+      },
+      "_normalized_name": "edogawa rampo memorial center for popular culture studies",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Monument of the Fifth Master of Senryū",
+      "category": "monument",
+      "lat": 35.6680225,
+      "lon": 139.7831794,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "monument of the fifth master of senryu",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Kachidoki-Toyomi Historical Archive Museum",
+      "category": "museum",
+      "lat": 35.6590674,
+      "lon": 139.776216,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "kachidokitoyomi historical archive museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tsukuda Park",
+      "category": "park",
+      "lat": 35.6687185,
+      "lon": 139.7828665,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tsukuda park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Art Aquarium Museum GINZA",
+      "category": "museum",
+      "lat": 35.67138,
+      "lon": 139.7657079,
+      "osm_tags": {
+        "opening_hours": "Mo-Su,PH 10:00-19:00; Dec 31 10:00-17:30; Jan 01 off",
+        "tourism": "museum",
+        "wikidata": "Q116921556",
+        "wikipedia": "ja:アートアクアリウム"
+      },
+      "_normalized_name": "art aquarium museum ginza",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Galaxy Shop",
+      "category": "attraction",
+      "lat": 35.6697365,
+      "lon": 139.706195,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "galaxy shop",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Anime Center",
+      "category": "museum",
+      "lat": 35.6613939,
+      "lon": 139.7005702,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-20:00",
+        "tourism": "museum",
+        "wikidata": "Q6128676",
+        "wikipedia": "ja:東京アニメセンター"
+      },
+      "_normalized_name": "tokyo anime center",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Brass",
+      "category": "art_gallery",
+      "lat": 35.7155097,
+      "lon": 139.8006492,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "brass",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "V88 Building",
+      "category": "attraction",
+      "lat": 35.6734124,
+      "lon": 139.7664041,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q128687191"
+      },
+      "_normalized_name": "v88 building",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4165,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "reload roof terrace",
+      "category": "viewpoint",
+      "lat": 35.6631126,
+      "lon": 139.6696564,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "reload roof terrace",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Museum of Package Culture",
+      "category": "museum",
+      "lat": 35.6241292,
+      "lon": 139.7294909,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "museum of package culture",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mikado Game Center",
+      "category": "attraction",
+      "lat": 35.7127292,
+      "lon": 139.7034384,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q28690678",
+        "wikipedia": "ja:ミカド (ゲームセンター)"
+      },
+      "_normalized_name": "mikado game center",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "RETRO:G Retro Games (GiGO 6F)",
+      "category": "attraction",
+      "lat": 35.6992152,
+      "lon": 139.7709513,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-23:30",
+        "phone": "+81 70 1458 2284",
+        "tourism": "attraction",
+        "website": "https://tempo.gendagigo.jp/retrog/"
+      },
+      "_normalized_name": "retrog retro games gigo 6f",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4746,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cat Street",
+      "category": "attraction",
+      "lat": 35.666977,
+      "lon": 139.7063131,
+      "osm_tags": {
+        "tourism": "attraction",
+        "wikidata": "Q11511093"
+      },
+      "_normalized_name": "cat street",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4165,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "iiyo!!",
+      "category": "market",
+      "lat": 35.6842894,
+      "lon": 139.7650301,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "iiyo",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Otho Gallery",
+      "category": "art_gallery",
+      "lat": 35.6893819,
+      "lon": 139.7777146,
+      "osm_tags": {
+        "opening_hours": "Closed Monday",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "otho gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "続日本100名城スタンプ124・品川台場",
+      "category": "attraction",
+      "lat": 35.6299889,
+      "lon": 139.7754534,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "100124",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo mystery circus",
+      "category": "attraction",
+      "lat": 35.6953961,
+      "lon": 139.7007081,
+      "osm_tags": {
+        "tourism": "attraction",
+        "website": "https://mysterycircus.jp/"
+      },
+      "_normalized_name": "tokyo mystery circus",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mt. Mikasa",
+      "category": "viewpoint",
+      "lat": 35.675746,
+      "lon": 139.7560341,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "mt mikasa",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NEW ART LAB",
+      "category": "art_gallery",
+      "lat": 35.6739346,
+      "lon": 139.770143,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "new art lab",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "The History Museum of J-Koreans",
+      "category": "museum",
+      "lat": 35.6514755,
+      "lon": 139.737046,
+      "osm_tags": {
+        "opening_hours": "Tu-Sa 10:30-17:30",
+        "tourism": "museum",
+        "website": "http://www.j-koreans.org/",
+        "wikidata": "Q122929555"
+      },
+      "_normalized_name": "the history museum of jkoreans",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5846,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Akihabara (Manga, Anime, Electronics, Freaks, etc.)",
+      "category": "attraction",
+      "lat": 35.7005422,
+      "lon": 139.7716248,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "akihabara manga anime electronics freaks etc",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Great view above Tokyo (on the 26th floor)",
+      "category": "viewpoint",
+      "lat": 35.6435601,
+      "lon": 139.6690283,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "great view above tokyo on the 26th floor",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hellogallerytokyo",
+      "category": "art_gallery",
+      "lat": 35.6829541,
+      "lon": 139.6909055,
+      "osm_tags": {
+        "opening_hours": "4 Chome-28-7 Yoyogi, Shibuya City, Tokyo",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "hellogallerytokyo",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SAMURAI NINJA MUSEUM TOKYO With Experience",
+      "category": "museum",
+      "lat": 35.711573,
+      "lon": 139.7917829,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "samurai ninja museum tokyo with experience",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "teamLab Borderless Museum",
+      "category": "museum",
+      "lat": 35.6616023,
+      "lon": 139.7412674,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "tourism": "museum",
+        "website": "https://www.teamlab.art/e/tokyo/"
+      },
+      "_normalized_name": "teamlab borderless museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "HANASAKA STAND",
+      "category": "museum",
+      "lat": 35.6798127,
+      "lon": 139.7694768,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.yanmar.com/jp/about/hanasaka/#hanasaka-stand"
+      },
+      "_normalized_name": "hanasaka stand",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TOTOギャラリー・間",
+      "category": "museum",
+      "lat": 35.6675053,
+      "lon": 139.7268378,
+      "osm_tags": {
+        "tourism": "museum",
+        "wikidata": "Q55526821",
+        "wikipedia": "ja:TOTOギャラリー・間"
+      },
+      "_normalized_name": "toto",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5348,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "KOIZUMI YAKUMO PARK LAFKADIO HEARN",
+      "category": "attraction",
+      "lat": 35.6996534,
+      "lon": 139.7049386,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "koizumi yakumo park lafkadio hearn",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Multiple train tracks view",
+      "category": "viewpoint",
+      "lat": 35.6997471,
+      "lon": 139.7656317,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "multiple train tracks view",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Suica ペンギンの広場",
+      "category": "attraction",
+      "lat": 35.68812,
+      "lon": 139.7009331,
+      "osm_tags": {
+        "opening_hours": "24/7",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "suica",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "GINZA SIX ガーデン",
+      "category": "viewpoint",
+      "lat": 35.6697382,
+      "lon": 139.7637749,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "ginza six",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sunshine observatory",
+      "category": "viewpoint",
+      "lat": 35.7296483,
+      "lon": 139.717942,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "sunshine observatory",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Your Name (Kimi no na wa.) Stairs",
+      "category": "attraction",
+      "lat": 35.6850727,
+      "lon": 139.7233388,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "your name kimi no na wa stairs",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Reijinsha gallery",
+      "category": "art_gallery",
+      "lat": 35.6890437,
+      "lon": 139.7748693,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "reijinsha gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ギャラリー上田 / Gallery Ueda",
+      "category": "art_gallery",
+      "lat": 35.6686511,
+      "lon": 139.7618558,
+      "osm_tags": {
+        "opening_hours": "Mo-Fr 11:30-18:30",
+        "phone": "+81 3 3574 7553",
+        "tourism": "gallery",
+        "website": "https://www.gallery-ueda.com/"
+      },
+      "_normalized_name": "gallery ueda",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4746,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "アトリエFeng",
+      "category": "art_gallery",
+      "lat": 35.6961595,
+      "lon": 139.7688856,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "feng",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Uni Art Gallery",
+      "category": "art_gallery",
+      "lat": 35.6894768,
+      "lon": 139.7724191,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "uni art gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Toyomi Fish Museum",
+      "category": "museum",
+      "lat": 35.653554,
+      "lon": 139.7697666,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://museum.suisan-shinkou.or.jp"
+      },
+      "_normalized_name": "toyomi fish museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Miyano Old House Natural Garden",
+      "category": "attraction",
+      "lat": 35.6135298,
+      "lon": 139.6932263,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "miyano old house natural garden",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Skytree Town Campus, Chiba Institute of Technology",
+      "category": "museum",
+      "lat": 35.7100733,
+      "lon": 139.8127731,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://cit-skytree.jp"
+      },
+      "_normalized_name": "tokyo skytree town campus chiba institute of technology",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Crossing View & Rooftop Lounge MAG8",
+      "category": "viewpoint",
+      "lat": 35.6596594,
+      "lon": 139.7008409,
+      "osm_tags": {
+        "opening_hours": "10:00-22:00",
+        "tourism": "viewpoint",
+        "website": "https://magnetbyshibuya109.jp/shop/shibuya-mag8"
+      },
+      "_normalized_name": "crossing view rooftop lounge mag8",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.4648,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "動輪の広場(C62形蒸気機関車)",
+      "category": "attraction",
+      "lat": 35.6811103,
+      "lon": 139.7649563,
+      "osm_tags": {
+        "historic": "memorial",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "c62",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Street Kart Tokyo Bay",
+      "category": "attraction",
+      "lat": 35.638189,
+      "lon": 139.8244199,
+      "osm_tags": {
+        "tourism": "attraction",
+        "website": "https://streetkart.com/"
+      },
+      "_normalized_name": "street kart tokyo bay",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Station & Cat face Viewpoint 6F",
+      "category": "viewpoint",
+      "lat": 35.6800689,
+      "lon": 139.7650998,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "tokyo station cat face viewpoint 6f",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Station train tracks Viewpoint 6F",
+      "category": "viewpoint",
+      "lat": 35.6794006,
+      "lon": 139.7654879,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "tokyo station train tracks viewpoint 6f",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cat face facade",
+      "category": "attraction",
+      "lat": 35.6828884,
+      "lon": 139.765645,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "cat face facade",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo International Cruise Terminal",
+      "category": "attraction",
+      "lat": 35.6175829,
+      "lon": 139.7711012,
+      "osm_tags": {
+        "tourism": "attraction",
+        "website": "https://www.tptc.co.jp/"
+      },
+      "_normalized_name": "tokyo international cruise terminal",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NEWoMan高輪 LUFTBAUM",
+      "category": "market",
+      "lat": 35.6365247,
+      "lon": 139.740306,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "newoman luftbaum",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Creative Museum Tokyo",
+      "category": "museum",
+      "lat": 35.6781695,
+      "lon": 139.7716493,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.creative-museum.tokyo/"
+      },
+      "_normalized_name": "creative museum tokyo",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Thousand Torii",
+      "category": "attraction",
+      "lat": 35.6750149,
+      "lon": 139.7390775,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "thousand torii",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "KIMONO RENTAL TOKYO MAIKOYA Asakusa",
+      "category": "attraction",
+      "lat": 35.7119207,
+      "lon": 139.7925502,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "kimono rental tokyo maikoya asakusa",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "KIMONO TEA CEREMONY MAIKOYA TOKYO",
+      "category": "attraction",
+      "lat": 35.7119393,
+      "lon": 139.7925193,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "kimono tea ceremony maikoya tokyo",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Cooking Class by MAIKOYA",
+      "category": "attraction",
+      "lat": 35.7120295,
+      "lon": 139.7929843,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tokyo cooking class by maikoya",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Samurai Museum Tokyo Ticket Centre",
+      "category": "attraction",
+      "lat": 35.6854903,
+      "lon": 139.690713,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "samurai museum tokyo ticket centre",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sword Shop & Ninja Experience by Samurai Ninja Museum",
+      "category": "attraction",
+      "lat": 35.7120053,
+      "lon": 139.7929804,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sword shop ninja experience by samurai ninja museum",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "shrine ruins",
+      "category": "ruins",
+      "lat": 35.6617696,
+      "lon": 139.6810317,
+      "osm_tags": {
+        "historic": "ruins"
+      },
+      "_normalized_name": "shrine ruins",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "JOYSOUND カラオケ",
+      "category": "attraction",
+      "lat": 35.6576735,
+      "lon": 139.6989454,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "joysound",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ministry of Justice Museum",
+      "category": "museum",
+      "lat": 35.6767579,
+      "lon": 139.7539879,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.moj.go.jp/ENGLISH/mojm-01.html"
+      },
+      "_normalized_name": "ministry of justice museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TEKKO avenue",
+      "category": "market",
+      "lat": 35.6824083,
+      "lon": 139.7697676,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "tekko avenue",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TOKYO TORCH Terrace",
+      "category": "attraction",
+      "lat": 35.6843176,
+      "lon": 139.7703261,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tokyo torch terrace",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "丸の内MY PLAZA",
+      "category": "market",
+      "lat": 35.6791852,
+      "lon": 139.7621674,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "my plaza",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "shibuya-san tourist information＆art center",
+      "category": "attraction",
+      "lat": 35.6575928,
+      "lon": 139.7004876,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "shibuyasan tourist informationart center",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "MIYASHITA PARK North",
+      "category": "attraction",
+      "lat": 35.6628373,
+      "lon": 139.7018875,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "miyashita park north",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "MIYASHITA PARK South",
+      "category": "attraction",
+      "lat": 35.6611547,
+      "lon": 139.7017118,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "miyashita park south",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "C58407",
+      "category": "attraction",
+      "lat": 35.730109,
+      "lon": 139.7257102,
+      "osm_tags": {
+        "historic": "railway_car",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "c58407",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sailor Five Senshi (Spring Green) Manhole cover",
+      "category": "attraction",
+      "lat": 35.6611376,
+      "lon": 139.7458654,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sailor five senshi spring green manhole cover",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sailor Moon Manhole Cover (Usagi, Ami, Rei, Makoto, Minako)",
+      "category": "attraction",
+      "lat": 35.6606219,
+      "lon": 139.7346684,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sailor moon manhole cover usagi ami rei makoto minako",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "5 Sailor Senshi (Lemon Color) Manhole cover",
+      "category": "attraction",
+      "lat": 35.6472589,
+      "lon": 139.7470185,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "5 sailor senshi lemon color manhole cover",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "5 Sailor Senshi (blue) [manhole cover]",
+      "category": "attraction",
+      "lat": 35.659748,
+      "lon": 139.7501363,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "5 sailor senshi blue manhole cover",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Le Forum – Hermès",
+      "category": "art_gallery",
+      "lat": 35.6719565,
+      "lon": 139.7633922,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "le forum hermes",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Wholesale Market Observation Windows",
+      "category": "attraction",
+      "lat": 35.6434896,
+      "lon": 139.7810331,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "wholesale market observation windows",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tuna Auction Observation Windows",
+      "category": "attraction",
+      "lat": 35.6427874,
+      "lon": 139.7825549,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tuna auction observation windows",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Fresh Fish Auction Observation Windows",
+      "category": "attraction",
+      "lat": 35.6424016,
+      "lon": 139.7821217,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "fresh fish auction observation windows",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "teamLab Borderless: MORI Building DIGITAL ART MUSEUM",
+      "category": "museum",
+      "lat": 35.6620024,
+      "lon": 139.7434178,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 08:00-21:00",
+        "tourism": "museum",
+        "website": "https://teamlab.art/"
+      },
+      "_normalized_name": "teamlab borderless mori building digital art museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "PARCO_ya 上野",
+      "category": "market",
+      "lat": 35.7068054,
+      "lon": 139.7731409,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "parcoya",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Takeshita Street",
+      "category": "attraction",
+      "lat": 35.6715932,
+      "lon": 139.7030663,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "takeshita street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Vintage Shopping",
+      "category": "attraction",
+      "lat": 35.6592455,
+      "lon": 139.6674591,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "vintage shopping",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kawasaki Robostage",
+      "category": "museum",
+      "lat": 35.6278413,
+      "lon": 139.7761001,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://kawasakirobotics.com/jp-sp/robostage"
+      },
+      "_normalized_name": "kawasaki robostage",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Origami Museum",
+      "category": "museum",
+      "lat": 35.7048118,
+      "lon": 139.7983466,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "tokyo origami museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Entry to the East Gardens",
+      "category": "attraction",
+      "lat": 35.6858514,
+      "lon": 139.7604285,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "entry to the east gardens",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "View of Tokyo Skytree across Sumida river",
+      "category": "viewpoint",
+      "lat": 35.7136053,
+      "lon": 139.8016699,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "view of tokyo skytree across sumida river",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "View of Tokyo Skytree from Sumida River Walk",
+      "category": "viewpoint",
+      "lat": 35.7125282,
+      "lon": 139.8004618,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "view of tokyo skytree from sumida river walk",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "View of trains at Ueno Station, and Ameyayokocho",
+      "category": "viewpoint",
+      "lat": 35.7121554,
+      "lon": 139.7747091,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "view of trains at ueno station and ameyayokocho",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Winter Illumination at Tokyo Midtown Garden",
+      "category": "attraction",
+      "lat": 35.6672831,
+      "lon": 139.7305213,
+      "osm_tags": {
+        "opening_hours": "Nov 19-Dec 25 17:00-20:00",
+        "tourism": "attraction",
+        "website": "https://www.tokyo-midtown.com/jp/event/wintermoments/"
+      },
+      "_normalized_name": "winter illumination at tokyo midtown garden",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4448,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Super Labo",
+      "category": "art_gallery",
+      "lat": 35.6985068,
+      "lon": 139.7592455,
+      "osm_tags": {
+        "tourism": "gallery",
+        "website": "https://www.superlabostoretokyo.com/"
+      },
+      "_normalized_name": "super labo",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "How House East",
+      "category": "art_gallery",
+      "lat": 35.7257801,
+      "lon": 139.7661232,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "how house east",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Art Gallery M",
+      "category": "art_gallery",
+      "lat": 35.6700726,
+      "lon": 139.7174195,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "art gallery m",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Oi Ocha Museum",
+      "category": "museum",
+      "lat": 35.6660045,
+      "lon": 139.7613636,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "oi ocha museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Parco Museum Tokyo",
+      "category": "museum",
+      "lat": 35.661839,
+      "lon": 139.6990062,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-20:30",
+        "tourism": "museum"
+      },
+      "_normalized_name": "parco museum tokyo",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "GALLERY X BY PARCO",
+      "category": "art_gallery",
+      "lat": 35.6618836,
+      "lon": 139.6991162,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery x by parco",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3965,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "アクティブ・ミュージアム「女たちの戦争と平和資料館」（wam）",
+      "category": "museum",
+      "lat": 35.7079151,
+      "lon": 139.7162499,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "wam",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "QUARK MUSEUM",
+      "category": "museum",
+      "lat": 35.7076354,
+      "lon": 139.7752774,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "quark museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "三菱UFJ信託銀行 信託博物館",
+      "category": "museum",
+      "lat": 35.6832961,
+      "lon": 139.7649308,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "ufj",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ancient Scandinavian Epitaph",
+      "category": "monument",
+      "lat": 35.6742823,
+      "lon": 139.7578302,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "ancient scandinavian epitaph",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "NEWしんばしビル",
+      "category": "market",
+      "lat": 35.6663258,
+      "lon": 139.7573607,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "new",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "代田１－１４子供の遊び場",
+      "category": "park",
+      "lat": 35.656376,
+      "lon": 139.662425,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "114",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Fudou Dori Childrens park",
+      "category": "park",
+      "lat": 35.7504698,
+      "lon": 139.7143959,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "fudou dori childrens park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "2000ねん公園",
+      "category": "park",
+      "lat": 35.671556,
+      "lon": 139.6679388,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "2000",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "食違見附 (Kuichigae Mitsuke)",
+      "category": "ruins",
+      "lat": 35.6816124,
+      "lon": 139.7322917,
+      "osm_tags": {
+        "historic": "ruins"
+      },
+      "_normalized_name": "kuichigae mitsuke",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "赤坂見附 (Akasaka Mitsuke)",
+      "category": "ruins",
+      "lat": 35.6791112,
+      "lon": 139.7374388,
+      "osm_tags": {
+        "historic": "ruins"
+      },
+      "_normalized_name": "akasaka mitsuke",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shibuya 109",
+      "category": "market",
+      "lat": 35.6595997,
+      "lon": 139.6987592,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-21:00",
+        "shop": "mall",
+        "website": "https://shibuya109.jp",
+        "wikidata": "Q685328",
+        "wikipedia": "ja:109 (商業施設)"
+      },
+      "_normalized_name": "shibuya 109",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5089,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "代官山 T-SITE",
+      "category": "market",
+      "lat": 35.6493345,
+      "lon": 139.6998179,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 07:00-02:00",
+        "shop": "mall",
+        "website": "http://real.tsite.jp/daikanyama/",
+        "wikidata": "Q125555885"
+      },
+      "_normalized_name": "tsite",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4846,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "AKIBAカルチャーズZONE",
+      "category": "market",
+      "lat": 35.6995184,
+      "lon": 139.7704002,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-21:00",
+        "shop": "mall",
+        "website": "https://www.akibacultureszone.com",
+        "wikidata": "Q11189135",
+        "wikipedia": "ja:AKIBAカルチャーズZONE"
+      },
+      "_normalized_name": "akibazone",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5089,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Children's Playground",
+      "category": "park",
+      "lat": 35.723953,
+      "lon": 139.8151138,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "childrens playground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Oak Omotesando",
+      "category": "market",
+      "lat": 35.6656436,
+      "lon": 139.7105914,
+      "osm_tags": {
+        "shop": "mall",
+        "website": "http://oakomotesando.com"
+      },
+      "_normalized_name": "oak omotesando",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ROX・3G",
+      "category": "market",
+      "lat": 35.7127132,
+      "lon": 139.7934667,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "rox3g",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "浅草ROX",
+      "category": "market",
+      "lat": 35.7128894,
+      "lon": 139.7927737,
+      "osm_tags": {
+        "shop": "mall",
+        "website": "https://www.rox.co.jp/",
+        "wikidata": "Q11557205"
+      },
+      "_normalized_name": "rox",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4448,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "21_21 Design Sight",
+      "category": "museum",
+      "lat": 35.6674408,
+      "lon": 139.7304041,
+      "osm_tags": {
+        "opening_hours": "We-Mo 10:00-19:00; Tu off; Dec 27-Jan 03 off",
+        "tourism": "museum",
+        "wikidata": "Q863044",
+        "wikipedia": "ja:21 21 DESIGN SIGHT"
+      },
+      "_normalized_name": "2121 design sight",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "THE PRIME",
+      "category": "market",
+      "lat": 35.6595111,
+      "lon": 139.698316,
+      "osm_tags": {
+        "shop": "mall",
+        "website": "http://the-prime.net/shibuya/shibuya_top.html"
+      },
+      "_normalized_name": "the prime",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "LIXILギャラリー",
+      "category": "museum",
+      "lat": 35.6753464,
+      "lon": 139.7695745,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "lixil",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ルミネ新宿 LUMINE2",
+      "category": "market",
+      "lat": 35.6896894,
+      "lon": 139.7011501,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "lumine2",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "gyre",
+      "category": "market",
+      "lat": 35.6673649,
+      "lon": 139.7068836,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 11:00-23:00",
+        "shop": "mall",
+        "website": "https://gyre-omotesando.com",
+        "wikidata": "Q125394189"
+      },
+      "_normalized_name": "gyre",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4846,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Marronnier Gate Ginza 3",
+      "category": "market",
+      "lat": 35.6740761,
+      "lon": 139.7656938,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "marronnier gate ginza 3",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "アトレ目黒1 A館",
+      "category": "market",
+      "lat": 35.6340817,
+      "lon": 139.7157789,
+      "osm_tags": {
+        "opening_hours": "Mo-Su,PH 10:00-21:00",
+        "shop": "mall"
+      },
+      "_normalized_name": "1 a",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "アトレ目黒1 B館",
+      "category": "market",
+      "lat": 35.6344465,
+      "lon": 139.7159074,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "1 b",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SUNAMO",
+      "category": "market",
+      "lat": 35.6651705,
+      "lon": 139.8351682,
+      "osm_tags": {
+        "shop": "mall",
+        "website": "https://www.sunamo.jp/"
+      },
+      "_normalized_name": "sunamo",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "錦糸町PARCO",
+      "category": "market",
+      "lat": 35.6962666,
+      "lon": 139.8157698,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "parco",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shōkokan",
+      "category": "museum",
+      "lat": 35.6440061,
+      "lon": 139.6837567,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.mod.go.jp/gsdf/mss/sp/sp6-400-museum.html"
+      },
+      "_normalized_name": "shokokan",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TOCビル",
+      "category": "market",
+      "lat": 35.6218047,
+      "lon": 139.7189816,
+      "osm_tags": {
+        "shop": "mall",
+        "wikidata": "Q11249580",
+        "wikipedia": "ja:TOCビル"
+      },
+      "_normalized_name": "toc",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Recipe SHIMOKITA",
+      "category": "market",
+      "lat": 35.6609038,
+      "lon": 139.6670755,
+      "osm_tags": {
+        "shop": "mall",
+        "wikidata": "Q11241663",
+        "wikipedia": "ja:Recipe SHIMOKITA"
+      },
+      "_normalized_name": "recipe shimokita",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Portofino",
+      "category": "market",
+      "lat": 35.6644275,
+      "lon": 139.7093358,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "portofino",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ROX2G",
+      "category": "market",
+      "lat": 35.7123463,
+      "lon": 139.7929636,
+      "osm_tags": {
+        "shop": "mall",
+        "website": "https://www.rox.co.jp/"
+      },
+      "_normalized_name": "rox2g",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Musée Hamaguchi Yōzō: Yamasa Collection",
+      "category": "museum",
+      "lat": 35.6816723,
+      "lon": 139.785894,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "musee hamaguchi yozo yamasa collection",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "MINOWORLD",
+      "category": "market",
+      "lat": 35.731076,
+      "lon": 139.7892987,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "minoworld",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "P' PARCO",
+      "category": "market",
+      "lat": 35.7317236,
+      "lon": 139.7123493,
+      "osm_tags": {
+        "opening_hours": "10:00-21:00",
+        "phone": "+81 3-5391-8000",
+        "shop": "mall",
+        "website": "https://ikebukuro.parco.jp/"
+      },
+      "_normalized_name": "p parco",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.4546,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kurakoen",
+      "category": "attraction",
+      "lat": 35.7061166,
+      "lon": 139.7538109,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "kurakoen",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SL D51 231",
+      "category": "attraction",
+      "lat": 35.7160743,
+      "lon": 139.7760528,
+      "osm_tags": {
+        "historic": "locomotive",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sl d51 231",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hamamatsucho 4-Chrome Children's Park",
+      "category": "park",
+      "lat": 35.6533035,
+      "lon": 139.7545566,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "hamamatsucho 4chrome childrens park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gallery 蔵",
+      "category": "art_gallery",
+      "lat": 35.6983698,
+      "lon": 139.767175,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "2k540 AKI-OKA ARTISAN",
+      "category": "market",
+      "lat": 35.7035932,
+      "lon": 139.7741108,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-20:30; We off",
+        "shop": "mall",
+        "website": "http://www.jrtk.jp/2k540/",
+        "wikidata": "Q11187413",
+        "wikipedia": "ja:2k540 AKI-OKA ARTISAN"
+      },
+      "_normalized_name": "2k540 akioka artisan",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5089,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "WILDMAGIC The Rainbow Farm",
+      "category": "attraction",
+      "lat": 35.6505173,
+      "lon": 139.7897731,
+      "osm_tags": {
+        "cuisine": "barbecue",
+        "tourism": "attraction",
+        "website": "https://wildmagic.jp"
+      },
+      "_normalized_name": "wildmagic the rainbow farm",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "北沢4-26遊び場",
+      "category": "park",
+      "lat": 35.6684347,
+      "lon": 139.6693651,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "426",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "OOTEMORI",
+      "category": "park",
+      "lat": 35.6855317,
+      "lon": 139.7652025,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ootemori",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "都電6000系",
+      "category": "attraction",
+      "lat": 35.7330712,
+      "lon": 139.7549127,
+      "osm_tags": {
+        "historic": "railway_car",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "6000",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SOMPO美術館",
+      "category": "museum",
+      "lat": 35.6925831,
+      "lon": 139.6965364,
+      "osm_tags": {
+        "opening_hours": "Tu-Su 10:00-18:00",
+        "phone": "+81 3 3349 3081",
+        "tourism": "museum",
+        "website": "https://sompo-museum.org",
+        "wikidata": "Q1614504",
+        "wikipedia": "ja:SOMPO美術館"
+      },
+      "_normalized_name": "sompo",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.6295,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "都電7500形 (7506号車)",
+      "category": "attraction",
+      "lat": 35.7155691,
+      "lon": 139.7676116,
+      "osm_tags": {
+        "historic": "railway_car",
+        "tourism": "attraction",
+        "wikidata": "Q11525229",
+        "wikipedia": "ja:東京都交通局7500形電車"
+      },
+      "_normalized_name": "7500 7506",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4846,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Shibue Higashi Park",
+      "category": "park",
+      "lat": 35.730781,
+      "lon": 139.843374,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "shibue higashi park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kinegawa Chuo Park",
+      "category": "park",
+      "lat": 35.7293833,
+      "lon": 139.8404154,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "kinegawa chuo park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SHARE GREEN MINAMI AOYAMA",
+      "category": "park",
+      "lat": 35.6686384,
+      "lon": 139.7248715,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:00-20:00"
+      },
+      "_normalized_name": "share green minami aoyama",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "代田富士356広場",
+      "category": "park",
+      "lat": 35.6574571,
+      "lon": 139.6585475,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "356",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Museum of modern sculpture",
+      "category": "museum",
+      "lat": 35.635951,
+      "lon": 139.7030864,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "museum of modern sculpture",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nakasu Park",
+      "category": "park",
+      "lat": 35.6815472,
+      "lon": 139.7895691,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "nakasu park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ららテラス HARUMI FLAG",
+      "category": "market",
+      "lat": 35.6513385,
+      "lon": 139.7744019,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "harumi flag",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "イーノの森 Dog Garden",
+      "category": "park",
+      "lat": 35.6501855,
+      "lon": 139.8363128,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dog garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "YOYOGI Park 都立代々木公園",
+      "category": "park",
+      "lat": 35.6663168,
+      "lon": 139.7011359,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "yoyogi park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Terrain de foot",
+      "category": "park",
+      "lat": 35.7503107,
+      "lon": 139.7234287,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "terrain de foot",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "臨海副都心共同溝展示館K-MUSEUM",
+      "category": "museum",
+      "lat": 35.6299725,
+      "lon": 139.7860388,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "kmuseum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "KIRARITO GINZA",
+      "category": "market",
+      "lat": 35.6742731,
+      "lon": 139.7686594,
+      "osm_tags": {
+        "shop": "mall",
+        "website": "https://www.kirarito-ginza.jp"
+      },
+      "_normalized_name": "kirarito ginza",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NOVARE Archives",
+      "category": "museum",
+      "lat": 35.6597114,
+      "lon": 139.8195889,
+      "osm_tags": {
+        "tourism": "museum",
+        "website": "https://www.shimz.co.jp/novare/archives/index.html"
+      },
+      "_normalized_name": "novare archives",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Playground",
+      "category": "park",
+      "lat": 35.6426538,
+      "lon": 139.6754418,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "playground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sendagaya Children's Playground",
+      "category": "park",
+      "lat": 35.6782112,
+      "lon": 139.7062718,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sendagaya childrens playground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Plaza Harajuku 5F",
+      "category": "park",
+      "lat": 35.6684268,
+      "lon": 139.7050529,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tokyo plaza harajuku 5f",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Plaza Harajuku 6F",
+      "category": "park",
+      "lat": 35.6683802,
+      "lon": 139.7049785,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tokyo plaza harajuku 6f",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Plaza Harajuku 7F",
+      "category": "park",
+      "lat": 35.6683756,
+      "lon": 139.7048286,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tokyo plaza harajuku 7f",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Torch Park",
+      "category": "park",
+      "lat": 35.6843403,
+      "lon": 139.7701695,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tokyo torch park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tokyo Character Street",
+      "category": "attraction",
+      "lat": 35.6823717,
+      "lon": 139.7687508,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "tokyo character street",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Statue of Liberty",
+      "category": "attraction",
+      "lat": 35.6278606,
+      "lon": 139.7718514,
+      "osm_tags": {
+        "historic": "monument",
+        "tourism": "artwork",
+        "url": "https://youtu.be/EGnIEOedYzg?si=Lg5OVXF_WXc4_koz",
+        "wikidata": "Q106060693"
+      },
+      "_normalized_name": "statue of liberty",
+      "_wiki_authority": 0.88,
+      "_osm_importance": 0.4946,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "TAKANAWA LINK LINE",
+      "category": "park",
+      "lat": 35.635725,
+      "lon": 139.739301,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "takanawa link line",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Enokizakacho Green Space Park",
+      "category": "park",
+      "lat": 35.6688959,
+      "lon": 139.7418821,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "enokizakacho green space park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shinjuku Subnade",
+      "category": "market",
+      "lat": 35.6934337,
+      "lon": 139.7020533,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "shinjuku subnade",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "C11 292",
+      "category": "attraction",
+      "lat": 35.6671018,
+      "lon": 139.7573919,
+      "osm_tags": {
+        "historic": "locomotive",
+        "tourism": "attraction",
+        "wikidata": "Q11421726",
+        "wikipedia": "ja:国鉄C11形蒸気機関車"
+      },
+      "_normalized_name": "c11 292",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4846,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Yunth Midtown Ice Rink",
+      "category": "attraction",
+      "lat": 35.6671841,
+      "lon": 139.7315919,
+      "osm_tags": {
+        "leisure": "ice_rink",
+        "opening_hours": "Nov 21-Feb 23 11:00-21:00",
+        "tourism": "attraction",
+        "website": "https://www.tokyo-midtown.com/jp/event/7659"
+      },
+      "_normalized_name": "yunth midtown ice rink",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4746,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    }
+  ],
+  "metadata": {
+    "count": 340,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

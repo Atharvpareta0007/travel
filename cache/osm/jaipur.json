@@ -1,0 +1,5024 @@
+{
+  "city": "Jaipur",
+  "fetched_at": "2026-03-06T15:40:06.263329",
+  "pois": [
+    {
+      "name": "Hawa Mahal",
+      "category": "attraction",
+      "lat": 26.923932,
+      "lon": 75.8268652,
+      "osm_tags": {
+        "historic": "monument",
+        "opening_hours": "Mon-Su 09:00-18:30",
+        "tourism": "attraction",
+        "wikidata": "Q836531",
+        "wikipedia": "en:Hawa Mahal"
+      },
+      "_normalized_name": "hawa mahal",
+      "_wiki_authority": 0.65,
+      "_osm_importance": 0.5189,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Jaighar Fort",
+      "category": "attraction",
+      "lat": 26.9846903,
+      "lon": 75.8453997,
+      "osm_tags": {
+        "historic": "castle",
+        "opening_hours": "Mo-Su 09:00-18:30",
+        "tourism": "attraction",
+        "wikidata": "Q2722759"
+      },
+      "_normalized_name": "jaighar fort",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4946,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Galtaji",
+      "category": "temple",
+      "lat": 26.917056,
+      "lon": 75.8582201,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "galtaji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sun Temple, Jaipur",
+      "category": "temple",
+      "lat": 26.9171235,
+      "lon": 75.8522929,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sun temple jaipur",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jain Temple",
+      "category": "temple",
+      "lat": 26.9457198,
+      "lon": 75.7978395,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jain temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gaurav Tower I",
+      "category": "market",
+      "lat": 26.8556371,
+      "lon": 75.8065846,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "gaurav tower i",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gaurav Tower II",
+      "category": "market",
+      "lat": 26.855521,
+      "lon": 75.8072377,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "gaurav tower ii",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Amer Fort",
+      "category": "archaeological_site",
+      "lat": 26.9863104,
+      "lon": 75.8506607,
+      "osm_tags": {
+        "historic": "archaeological_site",
+        "opening_hours": "Mo-Su 08:00-17:30",
+        "wikidata": "Q456817",
+        "wikipedia": "en:Amer Fort"
+      },
+      "_normalized_name": "amer fort",
+      "_wiki_authority": 0.6,
+      "_osm_importance": 0.3746,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Moti Park",
+      "category": "park",
+      "lat": 26.8875343,
+      "lon": 75.8109605,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "moti park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Savitri Park",
+      "category": "park",
+      "lat": 26.8880625,
+      "lon": 75.8091472,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "savitri park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Iswari Minar Swarga Sali",
+      "category": "viewpoint",
+      "lat": 26.9244425,
+      "lon": 75.8208167,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 09:00-17:00",
+        "tourism": "viewpoint",
+        "website": "https://obms-tourist.rajasthan.gov.in/place-details/Isarlat"
+      },
+      "_normalized_name": "iswari minar swarga sali",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.4946,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Big Bazar",
+      "category": "market",
+      "lat": 26.8645463,
+      "lon": 75.7958423,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "big bazar",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sitaramji Temple",
+      "category": "temple",
+      "lat": 26.924589,
+      "lon": 75.8178018,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sitaramji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Govind Dev Ji Ka Mandir",
+      "category": "temple",
+      "lat": 26.9287662,
+      "lon": 75.8239003,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "govind dev ji ka mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sri Nrisinghji Mandir",
+      "category": "temple",
+      "lat": 26.9161162,
+      "lon": 75.8103552,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sri nrisinghji mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ram Mandir",
+      "category": "temple",
+      "lat": 26.9024219,
+      "lon": 75.7862058,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ram mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jayanti Market",
+      "category": "market",
+      "lat": 26.916658,
+      "lon": 75.8089072,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "jayanti market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sun n Moon",
+      "category": "market",
+      "lat": 26.9698926,
+      "lon": 75.7731906,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "sun n moon",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Khatu Shyam Mandir",
+      "category": "temple",
+      "lat": 26.8286529,
+      "lon": 75.8442812,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "khatu shyam mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gurudwara",
+      "category": "temple",
+      "lat": 26.8309327,
+      "lon": 75.8428982,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gurudwara",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ashok Vihar, Jagatpura",
+      "category": "viewpoint",
+      "lat": 26.8296105,
+      "lon": 75.8425582,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "ashok vihar jagatpura",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Palika Bazaar",
+      "category": "market",
+      "lat": 26.8907248,
+      "lon": 75.7728969,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "palika bazaar",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Big Bazaar",
+      "category": "market",
+      "lat": 26.8906866,
+      "lon": 75.7724248,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "big bazaar",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nahargarh Fort",
+      "category": "attraction",
+      "lat": 26.9400336,
+      "lon": 75.8165299,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "nahargarh fort",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sweet Dreams Hotel Rooftop Restaurant",
+      "category": "attraction",
+      "lat": 26.9170942,
+      "lon": 75.8200153,
+      "osm_tags": {
+        "amenity": "restaurant",
+        "tourism": "hotel"
+      },
+      "_normalized_name": "sweet dreams hotel rooftop restaurant",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sikar House , Jaipur",
+      "category": "market",
+      "lat": 26.9306298,
+      "lon": 75.804562,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "sikar house jaipur",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Clay Botik - Pottery Studio",
+      "category": "attraction",
+      "lat": 26.8455851,
+      "lon": 75.7998557,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "clay botik pottery studio",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sindhi Colony Market",
+      "category": "market",
+      "lat": 26.93374,
+      "lon": 75.7898598,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "sindhi colony market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hanuman Temple",
+      "category": "temple",
+      "lat": 26.9764494,
+      "lon": 75.772514,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hanuman temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kalyanji Temple",
+      "category": "temple",
+      "lat": 26.9770506,
+      "lon": 75.7723302,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "kalyanji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Temple",
+      "category": "temple",
+      "lat": 26.9791212,
+      "lon": 75.7676301,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shiv Temple",
+      "category": "temple",
+      "lat": 26.9764906,
+      "lon": 75.7716167,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiv temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shani Temple",
+      "category": "temple",
+      "lat": 26.9731548,
+      "lon": 75.7624373,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shani temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Maharaniyon , Jaipur",
+      "category": "attraction",
+      "lat": 26.9448268,
+      "lon": 75.8407405,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "maharaniyon jaipur",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jaipur Zoo",
+      "category": "park",
+      "lat": 26.9126972,
+      "lon": 75.8209769,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jaipur zoo",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tilak Market Park",
+      "category": "park",
+      "lat": 26.8914085,
+      "lon": 75.8240665,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tilak market park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Maharaja Sawai Mansingh II",
+      "category": "museum",
+      "lat": 26.926828,
+      "lon": 75.8238676,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "maharaja sawai mansingh ii",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sawai Mansingh Townhall",
+      "category": "attraction",
+      "lat": 26.9255317,
+      "lon": 75.8272703,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sawai mansingh townhall",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dhamma Thali",
+      "category": "temple",
+      "lat": 26.918594,
+      "lon": 75.8677845,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "+91 0141 217-7446",
+        "website": "https://thali.dhamma.org/"
+      },
+      "_normalized_name": "dhamma thali",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4748,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jaipur Wax Museum",
+      "category": "museum",
+      "lat": 26.9391114,
+      "lon": 75.8163025,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 10:00-18:30",
+        "phone": "+91 97832 31953",
+        "tourism": "museum",
+        "website": "https://jaipurwaxmuseum.com/"
+      },
+      "_normalized_name": "jaipur wax museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5546,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sheesh Mahal",
+      "category": "monument",
+      "lat": 26.9854678,
+      "lon": 75.8500935,
+      "osm_tags": {
+        "historic": "monument",
+        "phone": "+91 141 253 0293",
+        "website": "http://www.amberfort.org/"
+      },
+      "_normalized_name": "sheesh mahal",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.5548,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Suraj Pol",
+      "category": "attraction",
+      "lat": 26.9867318,
+      "lon": 75.8513521,
+      "osm_tags": {
+        "historic": "city_gate",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "suraj pol",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chand Pol",
+      "category": "attraction",
+      "lat": 26.987223,
+      "lon": 75.8508634,
+      "osm_tags": {
+        "historic": "city_gate",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "chand pol",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Diwan-i-Aam",
+      "category": "attraction",
+      "lat": 26.9862904,
+      "lon": 75.8509196,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "diwaniaam",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ganesh Pol",
+      "category": "monument",
+      "lat": 26.9860938,
+      "lon": 75.8505898,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "ganesh pol",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Pink city",
+      "category": "museum",
+      "lat": 26.9246636,
+      "lon": 75.818417,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "pink city",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Akshardham-Mandir Temple",
+      "category": "temple",
+      "lat": 26.902235,
+      "lon": 75.740735,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "akshardhammandir temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shiva Temple",
+      "category": "temple",
+      "lat": 26.8563028,
+      "lon": 75.7741405,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiva temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shiva Mandir",
+      "category": "temple",
+      "lat": 26.8642006,
+      "lon": 75.7673019,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiva mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shree Mahaveer Mandir",
+      "category": "temple",
+      "lat": 26.851119,
+      "lon": 75.7691169,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree mahaveer mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Alice Garg Seashell Museum",
+      "category": "museum",
+      "lat": 26.8443983,
+      "lon": 75.8072115,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "alice garg seashell museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sattais Kacheri",
+      "category": "attraction",
+      "lat": 26.9862093,
+      "lon": 75.8510547,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "sattais kacheri",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sankat Mochan Temple",
+      "category": "temple",
+      "lat": 26.9511782,
+      "lon": 75.857326,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sankat mochan temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Elephant ride",
+      "category": "attraction",
+      "lat": 26.9839833,
+      "lon": 75.8758551,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "elephant ride",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Elephant village",
+      "category": "attraction",
+      "lat": 26.9867146,
+      "lon": 75.8661354,
+      "osm_tags": {
+        "phone": "+918233976590",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "elephant village",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3865,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Paanch Batti",
+      "category": "monument",
+      "lat": 26.9162485,
+      "lon": 75.8098572,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "paanch batti",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "jtm mall jagatpura",
+      "category": "market",
+      "lat": 26.8374374,
+      "lon": 75.8335685,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "jtm mall jagatpura",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jawahar Kala Kendra",
+      "category": "museum",
+      "lat": 26.8763478,
+      "lon": 75.809091,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "jawahar kala kendra",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "nice viewpoint forts",
+      "category": "viewpoint",
+      "lat": 26.9847752,
+      "lon": 75.8563954,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "nice viewpoint forts",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Anokhi Museum",
+      "category": "museum",
+      "lat": 26.9925207,
+      "lon": 75.8504821,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "anokhi museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Khole Ke Hanuman Ji",
+      "category": "temple",
+      "lat": 26.9344492,
+      "lon": 75.8519272,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "khole ke hanuman ji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Badrinath Temple",
+      "category": "temple",
+      "lat": 26.9913594,
+      "lon": 75.8521042,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "badrinath temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Moti Doongri Ganesh Temple",
+      "category": "temple",
+      "lat": 26.8946581,
+      "lon": 75.8166822,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "opening_hours": "Mo-Su 05:30-13:30, 16:30-21:00"
+      },
+      "_normalized_name": "moti doongri ganesh temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Charan Mandir",
+      "category": "temple",
+      "lat": 26.9527483,
+      "lon": 75.8268016,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "charan mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Thursday Farmers Market",
+      "category": "market",
+      "lat": 26.9016649,
+      "lon": 75.7342198,
+      "osm_tags": {
+        "amenity": "marketplace",
+        "opening_hours": "Th 15:00 - 22:00"
+      },
+      "_normalized_name": "thursday farmers market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sunset Point",
+      "category": "viewpoint",
+      "lat": 26.9367309,
+      "lon": 75.8122387,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "sunset point",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "S R C Museum of indology",
+      "category": "museum",
+      "lat": 26.9021795,
+      "lon": 75.8193059,
+      "osm_tags": {
+        "phone": "+911412600688",
+        "tourism": "museum"
+      },
+      "_normalized_name": "s r c museum of indology",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4665,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ganesh Temple",
+      "category": "temple",
+      "lat": 26.9893954,
+      "lon": 75.8522442,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ganesh temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Lake Palace Viewpoint , JAIPUR",
+      "category": "viewpoint",
+      "lat": 26.9556144,
+      "lon": 75.8432692,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "lake palace viewpoint jaipur",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Fruits and Vegetable Market",
+      "category": "market",
+      "lat": 26.8991588,
+      "lon": 75.7676156,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "fruits and vegetable market",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ganpati Nagar Ground",
+      "category": "garden",
+      "lat": 26.9154928,
+      "lon": 75.7889389,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "ganpati nagar ground",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jharkhand Mahadev Mandir",
+      "category": "temple",
+      "lat": 26.913653,
+      "lon": 75.7561729,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jharkhand mahadev mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Amber Fort",
+      "category": "viewpoint",
+      "lat": 26.9828328,
+      "lon": 75.8529004,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "amber fort",
+      "_wiki_authority": 0.68,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Wind Palace",
+      "category": "viewpoint",
+      "lat": 26.9237834,
+      "lon": 75.8272706,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "wind palace",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St. Mary's Orthodox Church",
+      "category": "temple",
+      "lat": 26.9739577,
+      "lon": 75.7550967,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st marys orthodox church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mahadev Temple",
+      "category": "temple",
+      "lat": 26.8472681,
+      "lon": 75.7925579,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mahadev temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tejaji Temple",
+      "category": "temple",
+      "lat": 26.8462692,
+      "lon": 75.791885,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "tejaji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Devi Khol, Kholeshwar Mahadev Temple",
+      "category": "temple",
+      "lat": 26.9754216,
+      "lon": 75.8506759,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "devi khol kholeshwar mahadev temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "National Handloom - Vaishali Nagar",
+      "category": "market",
+      "lat": 26.9141322,
+      "lon": 75.7379587,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "national handloom vaishali nagar",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Raja Park Gurdwara",
+      "category": "temple",
+      "lat": 26.9065251,
+      "lon": 75.8413333,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "raja park gurdwara",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Vaishali Gurdwara",
+      "category": "temple",
+      "lat": 26.9158458,
+      "lon": 75.7478435,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "vaishali gurdwara",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Evershine Tower",
+      "category": "market",
+      "lat": 26.9110073,
+      "lon": 75.7431778,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "evershine tower",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kishan Bagh JDA",
+      "category": "park",
+      "lat": 26.9595013,
+      "lon": 75.7960104,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "kishan bagh jda",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Khaddewala Park",
+      "category": "park",
+      "lat": 26.9498733,
+      "lon": 75.7973556,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "khaddewala park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Indira Gandhi Nagar, Sector-1, park",
+      "category": "park",
+      "lat": 26.8373186,
+      "lon": 75.8582196,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "indira gandhi nagar sector1 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Trikon Shiv Mandir",
+      "category": "temple",
+      "lat": 26.8669011,
+      "lon": 75.7888786,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "trikon shiv mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Amer Palace",
+      "category": "attraction",
+      "lat": 26.9859367,
+      "lon": 75.8537139,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "amer palace",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Amrapali Museum",
+      "category": "museum",
+      "lat": 26.9150126,
+      "lon": 75.8019066,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "amrapali museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ground",
+      "category": "park",
+      "lat": 26.8589287,
+      "lon": 75.7681366,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Diwan-i-Khas",
+      "category": "attraction",
+      "lat": 26.985793,
+      "lon": 75.8506391,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "diwanikhas",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chhoti roundabout view",
+      "category": "viewpoint",
+      "lat": 26.9242036,
+      "lon": 75.8186173,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "chhoti roundabout view",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gangeshwar Mahadev Temple",
+      "category": "temple",
+      "lat": 26.8785414,
+      "lon": 75.8024635,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gangeshwar mahadev temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hindu Temple",
+      "category": "temple",
+      "lat": 26.8796086,
+      "lon": 75.8070953,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hindu temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bajaj Nagar Shopping Center",
+      "category": "market",
+      "lat": 26.8774723,
+      "lon": 75.8007645,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "bajaj nagar shopping center",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Farm land",
+      "category": "park",
+      "lat": 26.9134489,
+      "lon": 75.8110688,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "farm land",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Temple Shri Gyan Gopalji",
+      "category": "temple",
+      "lat": 26.916898,
+      "lon": 75.8580119,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "temple shri gyan gopalji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Temple Shri Sitaramji",
+      "category": "temple",
+      "lat": 26.9172849,
+      "lon": 75.8582264,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "temple shri sitaramji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Turban museum",
+      "category": "museum",
+      "lat": 26.9321605,
+      "lon": 75.8313232,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "turban museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chat Kebalaji",
+      "category": "temple",
+      "lat": 26.907082,
+      "lon": 75.8640626,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "chat kebalaji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "childern`s park",
+      "category": "park",
+      "lat": 26.9742529,
+      "lon": 75.7644403,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "childerns park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "golden park",
+      "category": "park",
+      "lat": 26.9641417,
+      "lon": 75.7846384,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "golden park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Papad Ke Hanumanji Temple",
+      "category": "temple",
+      "lat": 26.967751,
+      "lon": 75.7946324,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "papad ke hanumanji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "sabji mandi",
+      "category": "market",
+      "lat": 26.9705373,
+      "lon": 75.763755,
+      "osm_tags": {
+        "amenity": "marketplace"
+      },
+      "_normalized_name": "sabji mandi",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "KHATU SHYAM TEMPLE",
+      "category": "temple",
+      "lat": 26.9791207,
+      "lon": 75.7674915,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "khatu shyam temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Fun Kingdom",
+      "category": "theme_park",
+      "lat": 26.8379913,
+      "lon": 75.7827832,
+      "osm_tags": {
+        "tourism": "theme_park"
+      },
+      "_normalized_name": "fun kingdom",
+      "_wiki_authority": 0.225,
+      "_osm_importance": 0.3924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nahargarh Sunrise Viewpoint",
+      "category": "viewpoint",
+      "lat": 26.9681662,
+      "lon": 75.8351237,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "nahargarh sunrise viewpoint",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "PLACE OF WORSHIP , JAIPUR",
+      "category": "temple",
+      "lat": 26.9479082,
+      "lon": 75.8445471,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "place of worship jaipur",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "rooftop view metal staircase",
+      "category": "attraction",
+      "lat": 26.9238157,
+      "lon": 75.8206609,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "rooftop view metal staircase",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kalaneri Art Gallery",
+      "category": "art_gallery",
+      "lat": 26.8693883,
+      "lon": 75.8082757,
+      "osm_tags": {
+        "opening_hours": "Mo-Sa 11:00-20:00",
+        "tourism": "gallery",
+        "website": "http://www.kalaneri.com"
+      },
+      "_normalized_name": "kalaneri art gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4448,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mandir",
+      "category": "temple",
+      "lat": 26.8851735,
+      "lon": 75.7837833,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "gate",
+      "category": "park",
+      "lat": 26.8813523,
+      "lon": 75.7812358,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "gate",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "jewels gallery",
+      "category": "art_gallery",
+      "lat": 26.9226505,
+      "lon": 75.8277839,
+      "osm_tags": {
+        "tourism": "gallery"
+      },
+      "_normalized_name": "jewels gallery",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "purohit ji ka katla",
+      "category": "temple",
+      "lat": 26.9237313,
+      "lon": 75.8251449,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "purohit ji ka katla",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "shree chandra bihari ji",
+      "category": "temple",
+      "lat": 26.9226733,
+      "lon": 75.8271948,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree chandra bihari ji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "jal mandir",
+      "category": "temple",
+      "lat": 26.9234912,
+      "lon": 75.8233674,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jal mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "praer why durlabhaji",
+      "category": "temple",
+      "lat": 26.923719,
+      "lon": 75.8238633,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "praer why durlabhaji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shri Chandpol Hanuman Mandir",
+      "category": "temple",
+      "lat": 26.9265233,
+      "lon": 75.8095157,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri chandpol hanuman mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shree Mahadev Mandir",
+      "category": "temple",
+      "lat": 26.9046016,
+      "lon": 75.776047,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree mahadev mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sunrise point",
+      "category": "viewpoint",
+      "lat": 26.9400258,
+      "lon": 75.8170828,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "sunrise point",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "dune",
+      "category": "attraction",
+      "lat": 26.9401153,
+      "lon": 75.8131635,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "dune",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "rooftop view",
+      "category": "viewpoint",
+      "lat": 26.9240911,
+      "lon": 75.8207688,
+      "osm_tags": {
+        "tourism": "viewpoint"
+      },
+      "_normalized_name": "rooftop view",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "shiv mandir",
+      "category": "temple",
+      "lat": 26.9418854,
+      "lon": 75.7864866,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiv mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Green Park",
+      "category": "park",
+      "lat": 26.9415681,
+      "lon": 75.7882639,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "green park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "AB Ground",
+      "category": "park",
+      "lat": 26.9424986,
+      "lon": 75.7906837,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ab ground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "VDN playground",
+      "category": "park",
+      "lat": 26.9454126,
+      "lon": 75.7848535,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "vdn playground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "aaka",
+      "category": "park",
+      "lat": 26.942512,
+      "lon": 75.7930364,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "aaka",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Girdhar Park",
+      "category": "park",
+      "lat": 26.945714,
+      "lon": 75.7830221,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "girdhar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Greeen park",
+      "category": "park",
+      "lat": 26.9580244,
+      "lon": 75.7797959,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "greeen park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "maidan",
+      "category": "park",
+      "lat": 26.9239909,
+      "lon": 75.8045158,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:00-20:00"
+      },
+      "_normalized_name": "maidan",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Masjid e Ilahi",
+      "category": "temple",
+      "lat": 26.9501257,
+      "lon": 75.7490895,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "masjid e ilahi",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Madina Masjid",
+      "category": "temple",
+      "lat": 26.947552,
+      "lon": 75.7496994,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "madina masjid",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Maalmaleshwar Temple",
+      "category": "temple",
+      "lat": 26.9566743,
+      "lon": 75.7403591,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "maalmaleshwar temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ancient Sati Maata Mandir",
+      "category": "temple",
+      "lat": 26.9720165,
+      "lon": 75.8027321,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ancient sati maata mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ancient Papadeshwar Mandir",
+      "category": "temple",
+      "lat": 26.9734656,
+      "lon": 75.8044081,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ancient papadeshwar mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "sacred tree",
+      "category": "temple",
+      "lat": 26.9952041,
+      "lon": 75.8596487,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sacred tree",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ancient Hathuneshwar Mahadev Temple",
+      "category": "temple",
+      "lat": 26.9583124,
+      "lon": 75.8232435,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ancient hathuneshwar mahadev temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shree Mata Vaishno Devi Temple (Khole Ke Hanuman Ji)",
+      "category": "temple",
+      "lat": 26.9319463,
+      "lon": 75.8542423,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree mata vaishno devi temple khole ke hanuman ji",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Khole Ke Hanuman Ji Temple",
+      "category": "temple",
+      "lat": 26.9341315,
+      "lon": 75.8538375,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "khole ke hanuman ji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ancient Mahadev Temple",
+      "category": "temple",
+      "lat": 26.9659378,
+      "lon": 75.8510439,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ancient mahadev temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "jaipur traditional center",
+      "category": "market",
+      "lat": 26.8422328,
+      "lon": 75.8021621,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "jaipur traditional center",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "St Andrew's Church",
+      "category": "temple",
+      "lat": 26.9269281,
+      "lon": 75.8070338,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "st andrews church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Caravana",
+      "category": "attraction",
+      "lat": 26.9542366,
+      "lon": 75.8426342,
+      "osm_tags": {
+        "tourism": "attraction"
+      },
+      "_normalized_name": "caravana",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.3324,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tarkeshwar Mahadev",
+      "category": "temple",
+      "lat": 26.9227071,
+      "lon": 75.8226857,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "tarkeshwar mahadev",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Subash Nagar Park",
+      "category": "park",
+      "lat": 26.9372237,
+      "lon": 75.7973795,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "subash nagar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Deer Park",
+      "category": "park",
+      "lat": 26.9046154,
+      "lon": 75.7980146,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "deer park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nehru Park",
+      "category": "park",
+      "lat": 26.9057565,
+      "lon": 75.7991988,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "nehru park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dil-Aram Bagh",
+      "category": "park",
+      "lat": 26.9870075,
+      "lon": 75.8537077,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dilaram bagh",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Delram Bagh",
+      "category": "park",
+      "lat": 26.9862695,
+      "lon": 75.8533212,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "delram bagh",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mubarak Mahal",
+      "category": "museum",
+      "lat": 26.9257301,
+      "lon": 75.8236319,
+      "osm_tags": {
+        "tourism": "museum"
+      },
+      "_normalized_name": "mubarak mahal",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.4124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Aram Bagh",
+      "category": "garden",
+      "lat": 26.9859139,
+      "lon": 75.8503397,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "aram bagh",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kesar Kyari",
+      "category": "park",
+      "lat": 26.9848141,
+      "lon": 75.852504,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "wikidata": "Q110122752"
+      },
+      "_normalized_name": "kesar kyari",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4248,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "parking area",
+      "category": "park",
+      "lat": 26.9237833,
+      "lon": 75.8012971,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "parking area",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Albert Hall Museum",
+      "category": "museum",
+      "lat": 26.9116797,
+      "lon": 75.8195026,
+      "osm_tags": {
+        "opening_hours": "Mo-Su 09:00-20:00",
+        "tourism": "museum",
+        "website": "https://obms-tourist.rajasthan.gov.in/place-details/Government-Central-Museum-Albert-Hall-Jaipur"
+      },
+      "_normalized_name": "albert hall museum",
+      "_wiki_authority": 0.24,
+      "_osm_importance": 0.5248,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ambedker Circle",
+      "category": "garden",
+      "lat": 26.8984067,
+      "lon": 75.8008531,
+      "osm_tags": {
+        "leisure": "garden",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "ambedker circle",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.3365,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Moti Doongri Fort",
+      "category": "fort",
+      "lat": 26.8935929,
+      "lon": 75.816775,
+      "osm_tags": {
+        "historic": "fort"
+      },
+      "_normalized_name": "moti doongri fort",
+      "_wiki_authority": 0.255,
+      "_osm_importance": 0.4324,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Birla Mandir",
+      "category": "temple",
+      "lat": 26.8921584,
+      "lon": 75.8154896,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "wikidata": "Q4916529"
+      },
+      "_normalized_name": "birla mandir",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.4565,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Madho Singh Circle",
+      "category": "park",
+      "lat": 26.9306121,
+      "lon": 75.7935776,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "madho singh circle",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nagar Nigam Park",
+      "category": "park",
+      "lat": 26.9426962,
+      "lon": 75.838355,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "nagar nigam park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Royal Gaitor",
+      "category": "monument",
+      "lat": 26.9429134,
+      "lon": 75.8246611,
+      "osm_tags": {
+        "historic": "monument",
+        "wikidata": "Q12424215"
+      },
+      "_normalized_name": "royal gaitor",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5365,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Jama Masjid",
+      "category": "temple",
+      "lat": 26.9217019,
+      "lon": 75.8261538,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jama masjid",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ram Niwas Public Gardens",
+      "category": "park",
+      "lat": 26.9120324,
+      "lon": 75.81969,
+      "osm_tags": {
+        "leisure": "park",
+        "wikidata": "Q2770471"
+      },
+      "_normalized_name": "ram niwas public gardens",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Natawat Ji Ka Mandir , Jaipur",
+      "category": "temple",
+      "lat": 26.9645485,
+      "lon": 75.8484228,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "natawat ji ka mandir jaipur",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Govind Devji , Jaipur",
+      "category": "temple",
+      "lat": 26.9634954,
+      "lon": 75.8474448,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "govind devji jaipur",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kanak Vrindawan Park , Jaipur",
+      "category": "attraction",
+      "lat": 26.963505,
+      "lon": 75.8485336,
+      "osm_tags": {
+        "leisure": "garden",
+        "opening_hours": "09:00-19:00",
+        "tourism": "picnic_site"
+      },
+      "_normalized_name": "kanak vrindawan park jaipur",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kanak Ghathi Park , Jaipur",
+      "category": "park",
+      "lat": 26.9653695,
+      "lon": 75.8483719,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "kanak ghathi park jaipur",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jawahar Circle",
+      "category": "park",
+      "lat": 26.8397772,
+      "lon": 75.8009153,
+      "osm_tags": {
+        "leisure": "park",
+        "wikidata": "Q6165899"
+      },
+      "_normalized_name": "jawahar circle",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.3765,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Adarsh Nagar Park",
+      "category": "park",
+      "lat": 26.901343,
+      "lon": 75.8287218,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "adarsh nagar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pondrik Park",
+      "category": "park",
+      "lat": 26.934723,
+      "lon": 75.8257687,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "pondrik park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Parshuram Park",
+      "category": "park",
+      "lat": 26.9449759,
+      "lon": 75.8000693,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "parshuram park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ajay Park",
+      "category": "park",
+      "lat": 26.9637308,
+      "lon": 75.785148,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ajay park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Narayan Park",
+      "category": "park",
+      "lat": 26.9534711,
+      "lon": 75.7748495,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "narayan park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Public Park , jaipur",
+      "category": "park",
+      "lat": 26.911573,
+      "lon": 75.8171512,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "public park jaipur",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "City Pulse Mall",
+      "category": "market",
+      "lat": 26.899798,
+      "lon": 75.8135192,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "city pulse mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jyoti Nagar Park",
+      "category": "park",
+      "lat": 26.8936858,
+      "lon": 75.7946513,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jyoti nagar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pink Square Mall",
+      "category": "market",
+      "lat": 26.903032,
+      "lon": 75.8365788,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "pink square mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bihariji Temple",
+      "category": "temple",
+      "lat": 26.9912874,
+      "lon": 75.8507588,
+      "osm_tags": {
+        "amenity": "place_of_worship",
+        "phone": "+91-141-253-6264"
+      },
+      "_normalized_name": "bihariji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.4265,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sri Jagat Siromaniji Temple",
+      "category": "temple",
+      "lat": 26.9890242,
+      "lon": 75.8512408,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sri jagat siromaniji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Stepwell Panna Meena",
+      "category": "monument",
+      "lat": 26.9912076,
+      "lon": 75.851227,
+      "osm_tags": {
+        "historic": "monument",
+        "wikidata": "Q97119522"
+      },
+      "_normalized_name": "stepwell panna meena",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5365,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Central Park",
+      "category": "park",
+      "lat": 26.9042082,
+      "lon": 75.8103246,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "central park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "City Palace",
+      "category": "attraction",
+      "lat": 26.9262372,
+      "lon": 75.8238122,
+      "osm_tags": {
+        "historic": "castle",
+        "tourism": "attraction",
+        "url": "https://www.royaljaipur.in/",
+        "wikidata": "Q2723395",
+        "wikipedia": "en:City Palace, Jaipur"
+      },
+      "_normalized_name": "city palace",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5189,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Kanwar Kanan Park",
+      "category": "park",
+      "lat": 26.9329957,
+      "lon": 75.7889755,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "kanwar kanan park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Smriti Park",
+      "category": "park",
+      "lat": 26.9715083,
+      "lon": 75.7749886,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "smriti park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "BR Ambedkar Park",
+      "category": "park",
+      "lat": 26.9785189,
+      "lon": 75.7694994,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "br ambedkar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Neel Padam Sarovar Park",
+      "category": "park",
+      "lat": 26.9094247,
+      "lon": 75.7391995,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "neel padam sarovar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "geejgarj park",
+      "category": "park",
+      "lat": 26.9009215,
+      "lon": 75.7844532,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "geejgarj park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Indoor park",
+      "category": "park",
+      "lat": 26.929918,
+      "lon": 75.7923084,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "indoor park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Colony Park",
+      "category": "park",
+      "lat": 26.9346946,
+      "lon": 75.8238315,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "colony park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Agarsen park",
+      "category": "park",
+      "lat": 26.9653035,
+      "lon": 75.7843001,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "agarsen park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chulgiri Digamber Jain Temple",
+      "category": "castle",
+      "lat": 26.890849,
+      "lon": 75.8605003,
+      "osm_tags": {
+        "historic": "castle"
+      },
+      "_normalized_name": "chulgiri digamber jain temple",
+      "_wiki_authority": 0.255,
+      "_osm_importance": 0.4324,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Bhomiya Ji Temple",
+      "category": "temple",
+      "lat": 26.8824079,
+      "lon": 75.8628193,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bhomiya ji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "sri ram colony park",
+      "category": "park",
+      "lat": 26.9232004,
+      "lon": 75.8043092,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sri ram colony park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "dwarkadas park",
+      "category": "park",
+      "lat": 26.8406254,
+      "lon": 75.7755596,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dwarkadas park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Rose Garden Ground",
+      "category": "park",
+      "lat": 26.8585059,
+      "lon": 75.7683842,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su,PH 05:30-22:00"
+      },
+      "_normalized_name": "rose garden ground",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 72 Park",
+      "category": "park",
+      "lat": 26.8556634,
+      "lon": 75.7709618,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 72 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 151 Park",
+      "category": "park",
+      "lat": 26.8565607,
+      "lon": 75.7739624,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 151 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 153 Park",
+      "category": "park",
+      "lat": 26.8545165,
+      "lon": 75.7748576,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 153 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 150 Park",
+      "category": "park",
+      "lat": 26.8578972,
+      "lon": 75.7736566,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 150 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 7 Public Park",
+      "category": "park",
+      "lat": 26.8580603,
+      "lon": 75.7706969,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 7 public park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Children Park",
+      "category": "park",
+      "lat": 26.8571259,
+      "lon": 75.7708968,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "children park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Krishna Vihar Park",
+      "category": "park",
+      "lat": 26.8559404,
+      "lon": 75.7690408,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "krishna vihar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Joggers Park",
+      "category": "park",
+      "lat": 26.85498,
+      "lon": 75.7693151,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "joggers park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kid Park",
+      "category": "park",
+      "lat": 26.8552865,
+      "lon": 75.7696392,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "kid park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tagore Park",
+      "category": "park",
+      "lat": 26.8594257,
+      "lon": 75.7703209,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "tagore park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Radhe Krishna Temple Park",
+      "category": "park",
+      "lat": 26.8595368,
+      "lon": 75.7723985,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "radhe krishna temple park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jaipur City Park",
+      "category": "park",
+      "lat": 26.8614175,
+      "lon": 75.7698456,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "jaipur city park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sapteshwar Park",
+      "category": "park",
+      "lat": 26.8612618,
+      "lon": 75.7711883,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sapteshwar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Surya Paramal Udhan",
+      "category": "park",
+      "lat": 26.8520381,
+      "lon": 75.7720831,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "surya paramal udhan",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Main Patel Marg Park",
+      "category": "park",
+      "lat": 26.8534291,
+      "lon": 75.7676813,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "main patel marg park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chinmay Park",
+      "category": "park",
+      "lat": 26.8522959,
+      "lon": 75.769804,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "chinmay park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Chawla Garden",
+      "category": "park",
+      "lat": 26.8531952,
+      "lon": 75.7739438,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "chawla garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 9 Community Center",
+      "category": "park",
+      "lat": 26.8508424,
+      "lon": 75.7702735,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 9 community center",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 83 Park",
+      "category": "park",
+      "lat": 26.8551476,
+      "lon": 75.7632858,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 83 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "L Park",
+      "category": "park",
+      "lat": 26.853733,
+      "lon": 75.764876,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "l park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Veer Tejaji Park",
+      "category": "park",
+      "lat": 26.8521604,
+      "lon": 75.7650777,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "veer tejaji park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 82 Park",
+      "category": "park",
+      "lat": 26.8540836,
+      "lon": 75.7620239,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 82 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mandir Park",
+      "category": "park",
+      "lat": 26.8559984,
+      "lon": 75.7651018,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "mandir park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "V Park",
+      "category": "park",
+      "lat": 26.8570165,
+      "lon": 75.7655597,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "v park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shreeman Narayan Park",
+      "category": "park",
+      "lat": 26.8501665,
+      "lon": 75.7726309,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "shreeman narayan park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Public Park",
+      "category": "park",
+      "lat": 26.8497714,
+      "lon": 75.7727974,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "public park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 9 Public Park",
+      "category": "park",
+      "lat": 26.8483482,
+      "lon": 75.7729494,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 9 public park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nyay Park",
+      "category": "park",
+      "lat": 26.8527029,
+      "lon": 75.7663807,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "nyay park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Park",
+      "category": "park",
+      "lat": 26.8492776,
+      "lon": 75.7660262,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 103 Park",
+      "category": "park",
+      "lat": 26.8508916,
+      "lon": 75.7672597,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 103 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Adhaytm Vigyan Park",
+      "category": "park",
+      "lat": 26.8507825,
+      "lon": 75.7660039,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "adhaytm vigyan park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "amrapali park",
+      "category": "park",
+      "lat": 26.912215,
+      "lon": 75.7391137,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "amrapali park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hasanpura Public Park",
+      "category": "park",
+      "lat": 26.9154423,
+      "lon": 75.7793322,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "hasanpura public park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Stone Park",
+      "category": "park",
+      "lat": 26.8389221,
+      "lon": 75.77619,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "stone park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Community Center SFS",
+      "category": "park",
+      "lat": 26.8381379,
+      "lon": 75.772136,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "community center sfs",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Kanwar Nagar Public Park",
+      "category": "park",
+      "lat": 26.9296329,
+      "lon": 75.82727,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "kanwar nagar public park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Tilak Park",
+      "category": "park",
+      "lat": 26.8927833,
+      "lon": 75.8221195,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "tilak park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Rose Park",
+      "category": "park",
+      "lat": 26.9343293,
+      "lon": 75.8534834,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 05:00-22:00"
+      },
+      "_normalized_name": "rose park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jaipur Park",
+      "category": "park",
+      "lat": 26.9204852,
+      "lon": 75.8483332,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "jaipur park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Eidgah Park",
+      "category": "park",
+      "lat": 26.9249895,
+      "lon": 75.8457311,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "eidgah park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pulic Park",
+      "category": "park",
+      "lat": 26.9256539,
+      "lon": 75.8456505,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "pulic park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Purani Chungi Circle Park",
+      "category": "park",
+      "lat": 26.9459939,
+      "lon": 75.850333,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "purani chungi circle park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ganesh Park",
+      "category": "park",
+      "lat": 26.9456912,
+      "lon": 75.8510005,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "ganesh park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "National Institute Of Ayurved Park",
+      "category": "park",
+      "lat": 26.9355116,
+      "lon": 75.8330803,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "Mo-Su 06:00-22:00"
+      },
+      "_normalized_name": "national institute of ayurved park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Suresh Sharma Garden",
+      "category": "park",
+      "lat": 26.9362599,
+      "lon": 75.8342488,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "suresh sharma garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "National Institute Of Ayurved Hostal Park",
+      "category": "park",
+      "lat": 26.9343391,
+      "lon": 75.8328784,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "national institute of ayurved hostal park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Subhash Chowk New Amer Road Park",
+      "category": "park",
+      "lat": 26.9312129,
+      "lon": 75.8321162,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "subhash chowk new amer road park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jain Nasiya Park",
+      "category": "park",
+      "lat": 26.9418251,
+      "lon": 75.8465403,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jain nasiya park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jain Temple Mohanbari Park",
+      "category": "park",
+      "lat": 26.91662,
+      "lon": 75.8475873,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jain temple mohanbari park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Surya Nagar Park",
+      "category": "park",
+      "lat": 26.9223117,
+      "lon": 75.8507259,
+      "osm_tags": {
+        "leisure": "park",
+        "opening_hours": "24/7"
+      },
+      "_normalized_name": "surya nagar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.3565,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Saheed Bahgat Singh Park",
+      "category": "park",
+      "lat": 26.896855,
+      "lon": 75.8288777,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "saheed bahgat singh park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dushehera Maidan",
+      "category": "park",
+      "lat": 26.8976181,
+      "lon": 75.8312117,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dushehera maidan",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "TECHNOLOGY PARK",
+      "category": "park",
+      "lat": 26.868347,
+      "lon": 75.766465,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "technology park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sai Udhyaan",
+      "category": "park",
+      "lat": 26.8738946,
+      "lon": 75.7562421,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sai udhyaan",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Zorawar Park",
+      "category": "garden",
+      "lat": 26.9247992,
+      "lon": 75.7627607,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "zorawar park",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Suvidha Kendra",
+      "category": "market",
+      "lat": 26.9238549,
+      "lon": 75.7626983,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "suvidha kendra",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Girnar Park",
+      "category": "park",
+      "lat": 26.9066467,
+      "lon": 75.7446166,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "girnar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ajmera Garden",
+      "category": "garden",
+      "lat": 26.8938889,
+      "lon": 75.7492778,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "ajmera garden",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mahatama Gandi Nagar Park",
+      "category": "park",
+      "lat": 26.896208,
+      "lon": 75.7461337,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "mahatama gandi nagar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sankalp Tower",
+      "category": "market",
+      "lat": 26.9209344,
+      "lon": 75.7532601,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "sankalp tower",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Someshwar Park",
+      "category": "garden",
+      "lat": 26.8998284,
+      "lon": 75.7505724,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "someshwar park",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hanuman Vatika park",
+      "category": "park",
+      "lat": 26.9178052,
+      "lon": 75.7419729,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "hanuman vatika park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Children's park",
+      "category": "park",
+      "lat": 26.9147909,
+      "lon": 75.7349595,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "childrens park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Vivekananda Garden",
+      "category": "garden",
+      "lat": 26.8882388,
+      "lon": 75.8154134,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "vivekananda garden",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nandan Kadan",
+      "category": "park",
+      "lat": 26.8891978,
+      "lon": 75.744659,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "nandan kadan",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Durlabh Bagh Sandwana Garden",
+      "category": "garden",
+      "lat": 26.8942996,
+      "lon": 75.7527407,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "durlabh bagh sandwana garden",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Khem didi park",
+      "category": "park",
+      "lat": 26.8825206,
+      "lon": 75.7468119,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "khem didi park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ravi park",
+      "category": "park",
+      "lat": 26.8843266,
+      "lon": 75.7501186,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ravi park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ranvir shekhawat park",
+      "category": "park",
+      "lat": 26.8868192,
+      "lon": 75.757765,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ranvir shekhawat park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jai hanuman park",
+      "category": "park",
+      "lat": 26.8883165,
+      "lon": 75.7636927,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jai hanuman park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ahinsa Park",
+      "category": "park",
+      "lat": 26.8896739,
+      "lon": 75.7631866,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ahinsa park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Subhash Park",
+      "category": "park",
+      "lat": 26.8910294,
+      "lon": 75.7606406,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "subhash park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hari park",
+      "category": "park",
+      "lat": 26.8926299,
+      "lon": 75.7659635,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "hari park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gokul park",
+      "category": "park",
+      "lat": 26.8964032,
+      "lon": 75.7652389,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "gokul park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Krishna Vatika",
+      "category": "park",
+      "lat": 26.8974573,
+      "lon": 75.7666909,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "krishna vatika",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Regus",
+      "category": "market",
+      "lat": 26.8396226,
+      "lon": 75.7946634,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "regus",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ganesh Mandir",
+      "category": "temple",
+      "lat": 26.894634,
+      "lon": 75.816744,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "ganesh mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Crown Square",
+      "category": "market",
+      "lat": 26.9048819,
+      "lon": 75.7447141,
+      "osm_tags": {
+        "cuisine": "indian",
+        "shop": "mall"
+      },
+      "_normalized_name": "crown square",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3665,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mahaveer Park",
+      "category": "park",
+      "lat": 26.9651387,
+      "lon": 75.7878554,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "mahaveer park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ganpati Tower",
+      "category": "market",
+      "lat": 26.9192378,
+      "lon": 75.7993555,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "ganpati tower",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sector 2 Park",
+      "category": "park",
+      "lat": 26.8489893,
+      "lon": 75.8205954,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sector 2 park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Local park 1",
+      "category": "park",
+      "lat": 26.8871836,
+      "lon": 75.8297568,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "local park 1",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Maharana Pratap Park",
+      "category": "park",
+      "lat": 26.8874077,
+      "lon": 75.8319149,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "maharana pratap park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hanuman Park",
+      "category": "park",
+      "lat": 26.8485403,
+      "lon": 75.7739472,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "hanuman park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sunrise Garden",
+      "category": "park",
+      "lat": 26.8521878,
+      "lon": 75.8179479,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sunrise garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Woodland Park",
+      "category": "park",
+      "lat": 26.8434763,
+      "lon": 75.7786412,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "woodland park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "A block park",
+      "category": "park",
+      "lat": 26.9137087,
+      "lon": 75.7360578,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "a block park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Adinath Park",
+      "category": "park",
+      "lat": 26.8515734,
+      "lon": 75.8032996,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "adinath park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shobhit Park",
+      "category": "park",
+      "lat": 26.8538141,
+      "lon": 75.8039026,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "shobhit park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jai Jawan Colony Park",
+      "category": "park",
+      "lat": 26.85389,
+      "lon": 75.8005543,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jai jawan colony park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Durga park",
+      "category": "park",
+      "lat": 26.8498224,
+      "lon": 75.7924002,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "durga park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Manak Bairathi Park",
+      "category": "park",
+      "lat": 26.8879595,
+      "lon": 75.8359996,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "manak bairathi park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Satish Chand Agarwal Park",
+      "category": "park",
+      "lat": 26.8883223,
+      "lon": 75.8363815,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "satish chand agarwal park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Cactus Park",
+      "category": "park",
+      "lat": 26.889156,
+      "lon": 75.835558,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "cactus park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Walk Park and Event Garden of Jain Temple",
+      "category": "park",
+      "lat": 26.8891352,
+      "lon": 75.834807,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "walk park and event garden of jain temple",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Apna Park",
+      "category": "park",
+      "lat": 26.8872298,
+      "lon": 75.8358406,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "apna park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Suraj Maidan",
+      "category": "park",
+      "lat": 26.8945246,
+      "lon": 75.8339179,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "suraj maidan",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jhulelal Park",
+      "category": "park",
+      "lat": 26.8919219,
+      "lon": 75.8355423,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jhulelal park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "City Plaza Mall",
+      "category": "market",
+      "lat": 26.9354229,
+      "lon": 75.7917601,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "city plaza mall",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Suraj Pol Gate",
+      "category": "monument",
+      "lat": 26.919156,
+      "lon": 75.8449354,
+      "osm_tags": {
+        "historic": "monument"
+      },
+      "_normalized_name": "suraj pol gate",
+      "_wiki_authority": 0.27,
+      "_osm_importance": 0.4524,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Green Leaf",
+      "category": "market",
+      "lat": 26.8716651,
+      "lon": 75.7978379,
+      "osm_tags": {
+        "shop": "mall"
+      },
+      "_normalized_name": "green leaf",
+      "_wiki_authority": 0.165,
+      "_osm_importance": 0.3124,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mansa Mata Temple",
+      "category": "temple",
+      "lat": 26.9775672,
+      "lon": 75.8461973,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "mansa mata temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Patrika Gate",
+      "category": "attraction",
+      "lat": 26.8415071,
+      "lon": 75.8013646,
+      "osm_tags": {
+        "historic": "monument",
+        "opening_hours": "24/7",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "patrika gate",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Calgiri park",
+      "category": "garden",
+      "lat": 26.86008,
+      "lon": 75.8076892,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "calgiri park",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "JDA Jaldhara",
+      "category": "garden",
+      "lat": 26.8696815,
+      "lon": 75.8076014,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "jda jaldhara",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shree Baikunth Nath Temple",
+      "category": "temple",
+      "lat": 26.9015952,
+      "lon": 75.7739439,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shree baikunth nath temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Siddeshwar Hanuman Temple",
+      "category": "temple",
+      "lat": 26.8932689,
+      "lon": 75.7795081,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "siddeshwar hanuman temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Satya Path Park",
+      "category": "park",
+      "lat": 26.8828001,
+      "lon": 75.7796098,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "satya path park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Vivekananda Park",
+      "category": "park",
+      "lat": 26.8749804,
+      "lon": 75.7774509,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "vivekananda park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dr. Bhim Rao Ambedkar Park",
+      "category": "park",
+      "lat": 26.8808094,
+      "lon": 75.7809606,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dr bhim rao ambedkar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bhura Patel Nagar A Park",
+      "category": "park",
+      "lat": 26.8959103,
+      "lon": 75.7376429,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "bhura patel nagar a park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Mehta Garden",
+      "category": "garden",
+      "lat": 26.8938421,
+      "lon": 75.7744633,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "mehta garden",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Golf Area",
+      "category": "park",
+      "lat": 26.8562222,
+      "lon": 75.7733702,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "golf area",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Pandit Deendayal Upadhya Circle",
+      "category": "park",
+      "lat": 26.9051118,
+      "lon": 75.8353475,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "pandit deendayal upadhya circle",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Gurdwara Damdama Sahib Kalgidhar Shastra Asthan",
+      "category": "temple",
+      "lat": 26.9063511,
+      "lon": 75.8413937,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "gurdwara damdama sahib kalgidhar shastra asthan",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sudarshanpura park",
+      "category": "park",
+      "lat": 26.898904,
+      "lon": 75.7905819,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "sudarshanpura park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shiv Hanuman Mandir",
+      "category": "temple",
+      "lat": 26.8981645,
+      "lon": 75.7906346,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shiv hanuman mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Ridhi Sidhi Marriage Garden",
+      "category": "park",
+      "lat": 26.8387824,
+      "lon": 75.8711656,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ridhi sidhi marriage garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sarv Shakti Shiv Mandir",
+      "category": "temple",
+      "lat": 26.9089457,
+      "lon": 75.7455164,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "sarv shakti shiv mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Lakshminarayan Temple",
+      "category": "temple",
+      "lat": 26.9109896,
+      "lon": 75.7352382,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "lakshminarayan temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "jagatpura temple",
+      "category": "temple",
+      "lat": 26.8360824,
+      "lon": 75.827329,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jagatpura temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "balaji graound",
+      "category": "park",
+      "lat": 26.8338588,
+      "lon": 75.8315621,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "balaji graound",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "nurani masjid",
+      "category": "temple",
+      "lat": 26.8431871,
+      "lon": 75.8177174,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "nurani masjid",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "jaipur stadium",
+      "category": "park",
+      "lat": 26.8596404,
+      "lon": 75.8021818,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jaipur stadium",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Hanuman mandir",
+      "category": "temple",
+      "lat": 26.8376862,
+      "lon": 75.8281506,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "hanuman mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "vivak vihar park",
+      "category": "park",
+      "lat": 26.8360927,
+      "lon": 75.8275895,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "vivak vihar park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SAAT BEHNO KA MANDIR",
+      "category": "temple",
+      "lat": 26.836039,
+      "lon": 75.8289697,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "saat behno ka mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "KRISHNA  MANDIR",
+      "category": "temple",
+      "lat": 26.8350686,
+      "lon": 75.8337241,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "krishna mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NARAYAN SINGH CARCIL",
+      "category": "temple",
+      "lat": 26.8341464,
+      "lon": 75.8347926,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "narayan singh carcil",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "PRACHIN SHIV MANDIR",
+      "category": "temple",
+      "lat": 26.833139,
+      "lon": 75.835076,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "prachin shiv mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "BALAJI TEMPLE",
+      "category": "temple",
+      "lat": 26.8343118,
+      "lon": 75.8321605,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "balaji temple",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "NANDESHWER MAHADEV MANDIR",
+      "category": "temple",
+      "lat": 26.8385713,
+      "lon": 75.8221576,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "nandeshwer mahadev mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "JAIN MANDIR",
+      "category": "temple",
+      "lat": 26.83762,
+      "lon": 75.8212355,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "jain mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "SHRI SHEDESAVER MAHADEV MANDIR",
+      "category": "temple",
+      "lat": 26.8355102,
+      "lon": 75.8196911,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "shri shedesaver mahadev mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "LANDSCAPE GARDEN",
+      "category": "park",
+      "lat": 26.8380978,
+      "lon": 75.823317,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "landscape garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "ep park",
+      "category": "park",
+      "lat": 26.8371315,
+      "lon": 75.7983083,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ep park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "EP GARDEN",
+      "category": "park",
+      "lat": 26.836551,
+      "lon": 75.7962073,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "ep garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "UNIVESITY PARK",
+      "category": "park",
+      "lat": 26.8816813,
+      "lon": 75.8133552,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "univesity park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Agape Fellowship Church",
+      "category": "temple",
+      "lat": 26.897109,
+      "lon": 75.7433597,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "agape fellowship church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "colony garden",
+      "category": "garden",
+      "lat": 26.8862721,
+      "lon": 75.7972703,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "colony garden",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "nerhru garden park",
+      "category": "garden",
+      "lat": 26.8837393,
+      "lon": 75.8018602,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "nerhru garden park",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "statue circle park",
+      "category": "park",
+      "lat": 26.9080482,
+      "lon": 75.805291,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "statue circle park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Abhimanyu Park",
+      "category": "park",
+      "lat": 26.8593228,
+      "lon": 75.7593347,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "abhimanyu park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Shree Matsya Bhagwaan Mandir",
+      "category": "park",
+      "lat": 26.8602261,
+      "lon": 75.7596594,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "shree matsya bhagwaan mandir",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dakshin Mukhi Hanuman Mandir",
+      "category": "temple",
+      "lat": 26.9030598,
+      "lon": 75.77897,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "dakshin mukhi hanuman mandir",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "JDA Park",
+      "category": "park",
+      "lat": 26.8800045,
+      "lon": 75.754976,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jda park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Jaies Garden",
+      "category": "park",
+      "lat": 26.8839756,
+      "lon": 75.7518456,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "jaies garden",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Dolphin park",
+      "category": "park",
+      "lat": 26.8313158,
+      "lon": 75.8489302,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "dolphin park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Vidyadhar Garden",
+      "category": "attraction",
+      "lat": 26.8996805,
+      "lon": 75.8536914,
+      "osm_tags": {
+        "leisure": "garden",
+        "opening_hours": "Mo-Su 08:00-17:00, 18:00-20:00",
+        "tourism": "attraction"
+      },
+      "_normalized_name": "vidyadhar garden",
+      "_wiki_authority": 0.18,
+      "_osm_importance": 0.4348,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sisodia Rani Garden",
+      "category": "garden",
+      "lat": 26.8992074,
+      "lon": 75.8593917,
+      "osm_tags": {
+        "leisure": "garden"
+      },
+      "_normalized_name": "sisodia rani garden",
+      "_wiki_authority": 0.135,
+      "_osm_importance": 0.2724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Sisodiya Rani Bagh",
+      "category": "castle",
+      "lat": 26.8993536,
+      "lon": 75.8587376,
+      "osm_tags": {
+        "historic": "castle",
+        "wikipedia": "en:Sisodiya Rani Bagh"
+      },
+      "_normalized_name": "sisodiya rani bagh",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5165,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    },
+    {
+      "name": "Nalbandan Masjid",
+      "category": "temple",
+      "lat": 26.9318671,
+      "lon": 75.8360191,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "nalbandan masjid",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Narayan Puri Patk",
+      "category": "park",
+      "lat": 26.9523309,
+      "lon": 75.7416122,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "narayan puri patk",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bhagat Singh Park",
+      "category": "park",
+      "lat": 26.952222,
+      "lon": 75.7422387,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "bhagat singh park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Amagarh Leopard Reserve Safari",
+      "category": "zoo",
+      "lat": 26.9170058,
+      "lon": 75.8648928,
+      "osm_tags": {
+        "tourism": "zoo"
+      },
+      "_normalized_name": "amagarh leopard reserve safari",
+      "_wiki_authority": 0.195,
+      "_osm_importance": 0.3524,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bilal Masjid",
+      "category": "temple",
+      "lat": 26.94612,
+      "lon": 75.8067091,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "bilal masjid",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Landscape",
+      "category": "park",
+      "lat": 26.8619027,
+      "lon": 75.7740093,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "landscape",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Bike Park",
+      "category": "park",
+      "lat": 26.9068513,
+      "lon": 75.7351247,
+      "osm_tags": {
+        "leisure": "park"
+      },
+      "_normalized_name": "bike park",
+      "_wiki_authority": 0.15,
+      "_osm_importance": 0.2924,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Church",
+      "category": "temple",
+      "lat": 26.9064019,
+      "lon": 75.7366232,
+      "osm_tags": {
+        "amenity": "place_of_worship"
+      },
+      "_normalized_name": "church",
+      "_wiki_authority": 0.21,
+      "_osm_importance": 0.3724,
+      "is_global_landmark": false,
+      "_landmark_boost": 0.0
+    },
+    {
+      "name": "Nahargah Fort",
+      "category": "fort",
+      "lat": 26.9374923,
+      "lon": 75.8157287,
+      "osm_tags": {
+        "historic": "fort",
+        "wikipedia": "https://fr.wikipedia.org/wiki/Fort_Nahargarh"
+      },
+      "_normalized_name": "nahargah fort",
+      "_wiki_authority": 0.5,
+      "_osm_importance": 0.5165,
+      "is_global_landmark": true,
+      "_landmark_boost": 0.15
+    }
+  ],
+  "metadata": {
+    "count": 353,
+    "source": "overpass_api",
+    "version": "v9.6"
+  }
+}

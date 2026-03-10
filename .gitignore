@@ -1,0 +1,57 @@
+# Environment files
+.env
+.aider*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Frontend dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test and debug files
+.pytest_cache
+.coverage
+htmlcov/
+tests/results/*.json
+repro_*.txt
+tmp_*.txt
+
+# Build outputs
+build/
+dist/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# User requested exclusions
+database/
+**/models/
+*.db
+*.sqlite
+*.sqlite3
+
+# Large Binary Files
+*.exe
+*.msi
+OllamaSetup.exe
+
+# Cached data
+osm_cache.json
+*_cache.db
+
+# Logs
+logs/
+*.log
+pip_log.txt

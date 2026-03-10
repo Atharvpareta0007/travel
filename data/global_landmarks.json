@@ -1,0 +1,97 @@
+{
+  "paris": [
+    "Eiffel Tower",
+    "Louvre Museum",
+    "Notre-Dame Cathedral",
+    "Arc de Triomphe",
+    "Montmartre",
+    "Sacré-Cœur Basilica",
+    "Pantheon",
+    "Musée d'Orsay"
+  ],
+  "london": [
+    "Big Ben",
+    "Tower of London",
+    "Buckingham Palace",
+    "British Museum",
+    "Westminster Abbey",
+    "London Eye",
+    "St. Paul's Cathedral",
+    "Tower Bridge"
+  ],
+  "rome": [
+    "Colosseum",
+    "Roman Forum",
+    "Vatican City",
+    "Trevi Fountain",
+    "Pantheon",
+    "Sistine Chapel",
+    "Spanish Steps",
+    "Castel Sant'Angelo"
+  ],
+  "new york": [
+    "Statue of Liberty",
+    "Empire State Building",
+    "Times Square",
+    "Central Park",
+    "Brooklyn Bridge",
+    "One World Trade Center",
+    "Rockefeller Center",
+    "High Line",
+    "9/11 Memorial"
+  ],
+  "tokyo": [
+    "Tokyo Tower",
+    "Senso-ji Temple",
+    "Meiji Shrine",
+    "Imperial Palace",
+    "Shibuya Crossing",
+    "Tokyo Skytree",
+    "Mount Fuji",
+    "Tsukiji Market",
+    "Akihabara"
+  ],
+  "barcelona": [
+    "Sagrada Familia",
+    "Park Güell",
+    "Casa Batlló",
+    "Gothic Quarter",
+    "La Rambla",
+    "Montjuïc",
+    "Camp Nou",
+    "Barceloneta Beach"
+  ],
+  "dubai": [
+    "Burj Khalifa",
+    "Dubai Mall",
+    "Palm Jumeirah",
+    "Burj Al Arab",
+    "Dubai Fountain",
+    "Dubai Marina",
+    "Gold Souk",
+    "Dubai Frame",
+    "Miracle Garden"
+  ],
+  "istanbul": [
+    "Hagia Sophia",
+    "Blue Mosque",
+    "Topkapi Palace",
+    "Grand Bazaar",
+    "Basilica Cistern",
+    "Galata Tower",
+    "Dolmabahçe Palace",
+    "Spice Bazaar",
+    "Bosporus Bridge"
+  ],
+  "delhi": [
+    "Taj Mahal",
+    "Red Fort",
+    "India Gate",
+    "Qutub Minar",
+    "Lotus Temple",
+    "Humayun's Tomb",
+    "Jama Masjid",
+    "Chandni Chowk",
+    "Akshardham Temple"
+  ]
+}

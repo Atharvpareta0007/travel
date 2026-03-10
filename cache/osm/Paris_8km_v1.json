@@ -1,0 +1,6112 @@
+{
+  "timestamp": 1772695132.2549448,
+  "query": "Paris",
+  "radius_km": 8,
+  "pois": [
+    {
+      "id": "130102845",
+      "name": "Musée de l'Armée",
+      "lat": 48.8570374,
+      "lon": 2.3118779,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "129",
+        "addr:postcode": "75007",
+        "addr:street": "Rue de Grenelle",
+        "fee": "full:12;discount:10;free: under 26, handicap, press, unemployment",
+        "name": "Musée de l'Armée",
+        "name:de": "Armeemuseum",
+        "name:en": "The Army Museum",
+        "name:fr": "Musée de l'Armée (Les Invalides)",
+        "name:ru": "Музей Армии",
+        "name:zh": "军事博物馆",
+        "opening_hours": "Nov-Mar: Mo-Su 10:00-17:00; Apr-Oct: Mo-Su 10:00-18:00; Apr-Sep: Tu 21:00+; Jan 1 off; May 1 off; Dec 25 off",
+        "source": "survey",
+        "toilets:wheelchair": "yes",
+        "tourism": "museum",
+        "website": "http://www.musee-armee.fr/",
+        "wheelchair": "yes",
+        "wheelchair:description:de": "Barrierefreier Zugang nur über Avenue de Tourville möglich",
+        "wikidata": "Q1996069",
+        "wikipedia": "fr:Musée de l'Armée (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 130102845
+    },
+    {
+      "id": "191031796",
+      "name": "Point zéro des Routes de France",
+      "lat": 48.8534015,
+      "lon": 2.3487885,
+      "category": "attraction",
+      "tags": {
+        "historic": "milestone",
+        "latitude": "48.853402",
+        "longitude": "2.348785",
+        "man_made": "survey_point",
+        "name": "Point zéro des Routes de France",
+        "name:el": "Σημείο μηδέν για την μέτρηση αποστάσεων στην Γαλλία",
+        "name:en": "Point Zero for French Road Measurements",
+        "name:es": "Punto kilométrico cero de las carreteras francesas",
+        "name:fr": "Point zéro des Routes de France",
+        "name:sk": "Nulový kilometrovník francúzskych ciest",
+        "name:zh": "巴黎 原點",
+        "start_date": "1924",
+        "subject:wikidata": "Q329477",
+        "survey_point:structure": "medallion",
+        "tourism": "attraction",
+        "wheelchair": "yes",
+        "wikidata": "Q2467833",
+        "wikipedia": "fr:Point zéro des routes de France"
+      },
+      "osm_type": "node",
+      "osm_id": 191031796
+    },
+    {
+      "id": "237003117",
+      "name": "Musée de l'Assistance Publique Hôpitaux de Paris",
+      "lat": 48.8091747,
+      "lon": 2.3524371,
+      "category": "museum",
+      "tags": {
+        "addr:door": "Porte 36",
+        "addr:postcode": "94270",
+        "addr:street": "Avenue du Général Leclerc",
+        "email": "contact.musee@aphp.fr",
+        "name": "Musée de l'Assistance Publique Hôpitaux de Paris",
+        "phone": "+33140275005",
+        "short_name": "Musée de l'AP-HP",
+        "tourism": "museum",
+        "website": "https://www.aphp.fr/musee",
+        "wikidata": "Q1998638",
+        "wikipedia": "fr:Musée de l'AP-HP"
+      },
+      "osm_type": "node",
+      "osm_id": 237003117
+    },
+    {
+      "id": "247584452",
+      "name": "Musée des Arts Décoratifs",
+      "lat": 48.8631692,
+      "lon": 2.3329513,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "107",
+        "addr:postcode": "75001",
+        "addr:street": "Rue de Rivoli",
+        "level": "4",
+        "name": "Musée des Arts Décoratifs",
+        "name:ru": "Музей декоративного искусства",
+        "phone": "+33 1 44 55 57 50",
+        "ref:FR:museofile": "M5021",
+        "source": "Ministère de la Culture - Muséofile - 11/2020",
+        "tourism": "museum",
+        "website": "https://madparis.fr/musee-des-arts-decoratifs",
+        "wheelchair": "limited",
+        "wikidata": "Q1319378",
+        "wikipedia": "fr:Musée des Arts décoratifs de Paris"
+      },
+      "osm_type": "node",
+      "osm_id": 247584452
+    },
+    {
+      "id": "247618453",
+      "name": "Musée des Arts et Métiers",
+      "lat": 48.8660977,
+      "lon": 2.3554138,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "60",
+        "addr:postcode": "75003",
+        "addr:street": "Rue Réaumur",
+        "check_date": "2025-12-08",
+        "fax": "+33 1 53 01 82 01",
+        "fee": "yes",
+        "fee:conditional": "no @ age < 26; no @ Fr 18:00-21:00",
+        "name": "Musée des Arts et Métiers",
+        "name:en": "Museum of Arts et Métiers",
+        "name:ru": "Музей искусств и ремёсел",
+        "opening_hours": "Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa-Su 10:00-18:00",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+33 1 53 01 82 20",
+        "ref:FR:museofile": "M5065",
+        "source": "Ministère de la Culture - Muséofile - 09/2019",
+        "tourism": "museum",
+        "website": "https://www.arts-et-metiers.net",
+        "wheelchair": "yes",
+        "wikidata": "Q1538826",
+        "wikipedia": "fr:Musée des arts et métiers"
+      },
+      "osm_type": "node",
+      "osm_id": 247618453
+    },
+    {
+      "id": "251318666",
+      "name": "Musée national Gustave Moreau",
+      "lat": 48.8778955,
+      "lon": 2.3345468,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "14",
+        "addr:street": "Rue Catherine de La Rochefoucauld",
+        "alt_name": "Musée Gustave Moreau",
+        "name": "Musée national Gustave Moreau",
+        "official_name": "Musée Gustave Moreau",
+        "phone": "+33 1 48 74 38 50",
+        "ref:FR:museofile": "M5041",
+        "short_name": "Musée Moreau",
+        "source": "Ministère de la Culture - Muséofile - 09/2019",
+        "tourism": "museum",
+        "website": "https://musee-moreau.fr",
+        "wikidata": "Q2296362",
+        "wikipedia": "fr:Musée Gustave-Moreau"
+      },
+      "osm_type": "node",
+      "osm_id": 251318666
+    },
+    {
+      "id": "251851363",
+      "name": "Musée Grévin",
+      "lat": 48.8718365,
+      "lon": 2.3420974,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "10",
+        "addr:postcode": "75009",
+        "addr:street": "Boulevard Montmartre",
+        "fee": "yes",
+        "heritage": "3",
+        "heritage:operator": "mhs",
+        "mhs:inscription_date": "1964-11-23",
+        "name": "Musée Grévin",
+        "name:ru": "Музей Гревен",
+        "name:uk": "Музей Гревен",
+        "name:zh": "格雷万蜡像馆",
+        "opening_hours": "Mo-Fr 09:30-18:30; Sa,Su 09:30-19:00",
+        "phone": "+33 1 47 70 85 05",
+        "ref:mhs": "PA00088993",
+        "source:heritage": "Ministère de la Culture - 07/2018",
+        "tourism": "museum",
+        "website": "https://www.grevin.com/",
+        "wheelchair": "yes",
+        "wikidata": "Q1265070",
+        "wikipedia": "fr:Musée Grévin"
+      },
+      "osm_type": "node",
+      "osm_id": 251851363
+    },
+    {
+      "id": "252211317",
+      "name": "Musée Edith Piaf",
+      "lat": 48.8662368,
+      "lon": 2.3817367,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "5",
+        "addr:postcode": "75011",
+        "addr:street": "Rue Camille Crespin du Gast",
+        "charge": "10 EUR",
+        "check_date": "2025-03-23",
+        "description:opening_hours": "sur rendez-vous (mention affichée sur plaque à l'entrée)",
+        "fee": "yes",
+        "name": "Musée Edith Piaf",
+        "opening_hours": "Mo-We 13:00-18:00; Th 10:00-12:00 \"mandatory reservation by phone\"",
+        "operator": "Les Amis d'Édith Piaf",
+        "phone": "+33 1 43 55 52 72",
+        "reservation": "required",
+        "tourism": "museum",
+        "website": "https://www.parisinfo.com/musee-monument-paris/71402/Musee-Edith-Piaf",
+        "wikidata": "Q3055415",
+        "wikipedia": "fr:Musée Édith-Piaf"
+      },
+      "osm_type": "node",
+      "osm_id": 252211317
+    },
+    {
+      "id": "252970813",
+      "name": "Espace Dali",
+      "lat": 48.88648,
+      "lon": 2.3399022,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "11",
+        "addr:street": "Rue Poulbot",
+        "name": "Espace Dali",
+        "name:ja": "ダリ美術館",
+        "name:ru": "Музей Дали",
+        "name:zh": "达里空间",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "phone": "+33142644010",
+        "tourism": "museum",
+        "website": "https://www.daliparis.com",
+        "wikidata": "Q973216",
+        "wikipedia": "fr:Espace Dalí"
+      },
+      "osm_type": "node",
+      "osm_id": 252970813
+    },
+    {
+      "id": "253065826",
+      "name": "Cité des Sciences et de l'Industrie",
+      "lat": 48.8957518,
+      "lon": 2.3879761,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "30",
+        "addr:postcode": "75019",
+        "addr:street": "Avenue Corentin Cariou",
+        "fee": "yes",
+        "hazard": "robot",
+        "importance": "international",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "museum": "science",
+        "name": "Cité des Sciences et de l'Industrie",
+        "name:it": "Museo delle Scienze e dell'Industria",
+        "name:ru": "Городок науки и индустрии",
+        "opening_hours": "Tu-Sa 10:00-18:00; Su 10:00-19:00",
+        "phone": "+33 1 40 05 70 00",
+        "tourism": "museum",
+        "tourism:visitors": "3000000",
+        "website": "https://www.cite-sciences.fr/",
+        "wheelchair": "yes",
+        "wikidata": "Q1094338",
+        "wikipedia": "fr:Cité des sciences et de l'industrie"
+      },
+      "osm_type": "node",
+      "osm_id": 253065826
+    },
+    {
+      "id": "254033221",
+      "name": "Maison de Victor Hugo",
+      "lat": 48.854799,
+      "lon": 2.3661358,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:country": "FR",
+        "addr:housenumber": "6",
+        "addr:postcode": "75004",
+        "addr:street": "Place des Vosges",
+        "email": "maisonvictorhugo@paris.fr",
+        "fee": "no",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:operator": "Mairie de Paris",
+        "museum": "person",
+        "name": "Maison de Victor Hugo",
+        "name:ru": "Дом-музей Виктора Гюго",
+        "opening_hours": "Tu-Su 10:00-18:00",
+        "operator": "Ville de Paris",
+        "operator:type": "public",
+        "operator:wikidata": "Q3278478",
+        "phone": "+33 1 42 72 10 16",
+        "ref:FR:museofile": "M1114",
+        "source": "Ministère de la Culture - Muséofile - 11/2020",
+        "source:internet_access": "Paris Open Data",
+        "tourism": "museum",
+        "website": "https://www.maisonsvictorhugo.paris.fr/paris",
+        "wheelchair": "no",
+        "wikidata": "Q2599177",
+        "wikipedia": "fr:Maison de Victor Hugo"
+      },
+      "osm_type": "node",
+      "osm_id": 254033221
+    },
+    {
+      "id": "257746377",
+      "name": "Musée de la Carte à Jouer et Galerie d'Histoire de la Ville",
+      "lat": 48.8226911,
+      "lon": 2.2734484,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "16",
+        "addr:street": "Rue Auguste Gervais",
+        "check_date:opening_hours": "2025-07-20",
+        "contact:email": "musee@ville-issy.fr",
+        "contact:phone": "+33 1 41 23 83 60",
+        "contact:website": "https://www.museecarteajouer.com/",
+        "fee": "yes",
+        "name": "Musée de la Carte à Jouer et Galerie d'Histoire de la Ville",
+        "note": "Culture",
+        "opening_hours": "We-Fr 11:00-17:00, Su-Sa 14:00-18:00",
+        "source": "Open Data - Issy-les-Moulineaux - Lieux Culturels - Février2015",
+        "tourism": "museum",
+        "wheelchair": "yes",
+        "wikidata": "Q1530976",
+        "wikipedia": "en:Musée Français de la Carte à Jouer"
+      },
+      "osm_type": "node",
+      "osm_id": 257746377
+    },
+    {
+      "id": "299730585",
+      "name": "Vedettes de Paris",
+      "lat": 48.8588633,
+      "lon": 2.2918544,
+      "category": "attraction",
+      "tags": {
+        "name": "Vedettes de Paris",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 299730585
+    },
+    {
+      "id": "321830153",
+      "name": "Belvédère de la Sibylle",
+      "lat": 48.8810863,
+      "lon": 2.3830748,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Belvédère de la Sibylle",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 321830153
+    },
+    {
+      "id": "323911913",
+      "name": "Maison européenne de la Photographie",
+      "lat": 48.8551205,
+      "lon": 2.3589562,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "5-7",
+        "addr:postcode": "75004",
+        "addr:street": "Rue de Fourcy",
+        "alt_name": "MEP",
+        "amenity": "arts_centre",
+        "changing_table": "yes",
+        "check_date": "2024-11-08",
+        "fee": "yes",
+        "name": "Maison européenne de la Photographie",
+        "opening_hours": "We-Su 11:00-20:00",
+        "phone": "+33 1 44 78 75 00",
+        "tourism": "museum",
+        "website": "https://www.mep-fr.org/",
+        "wheelchair": "limited",
+        "wikidata": "Q3100297",
+        "wikipedia": "fr:Maison européenne de la photographie"
+      },
+      "osm_type": "node",
+      "osm_id": 323911913
+    },
+    {
+      "id": "326372977",
+      "name": "Robinier du square René Viviani",
+      "lat": 48.8521855,
+      "lon": 2.3472903,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Plus Vieil Arbre de Paris",
+        "circumference": "3.5",
+        "denotation": "natural_monument",
+        "description": "labellisé « Arbre remarquable de France » https://fr.wikipedia.org/wiki/Arbres_remarquables_de_France",
+        "genus": "Robinia",
+        "height": "15",
+        "leaf_type": "broadleaved",
+        "name": "Robinier du square René Viviani",
+        "natural": "tree",
+        "protected": "yes",
+        "ref:opendataparis:id": "124358.0",
+        "species": "Robinia pseudoacacia",
+        "start_date": "1601",
+        "tourism": "attraction",
+        "wikidata": "Q48755299",
+        "wikipedia": "fr:Robinier du square René-Viviani"
+      },
+      "osm_type": "node",
+      "osm_id": 326372977
+    },
+    {
+      "id": "410272989",
+      "name": "Cité des Enfants (5-12 ans)",
+      "lat": 48.8957352,
+      "lon": 2.3886935,
+      "category": "museum",
+      "tags": {
+        "check_date": "2025-03-29",
+        "fee": "yes",
+        "level": "0",
+        "name": "Cité des Enfants (5-12 ans)",
+        "tourism": "museum",
+        "website": "https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/la-cite-des-enfants",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 410272989
+    },
+    {
+      "id": "411633545",
+      "name": "Place du Carrousel",
+      "lat": 48.861633,
+      "lon": 2.3340447,
+      "category": "attraction",
+      "tags": {
+        "name": "Place du Carrousel",
+        "name:ar": "ساحة كاروسيل",
+        "name:en": "Carousel Square",
+        "name:ko": "카르젤개선문",
+        "name:ru": "Площадь Каррузель",
+        "name:zh": "卡鲁塞尔广场",
+        "tourism": "attraction",
+        "wheelchair": "yes",
+        "wikidata": "Q2723969",
+        "wikipedia": "fr:Place du Carrousel"
+      },
+      "osm_type": "node",
+      "osm_id": 411633545
+    },
+    {
+      "id": "493870538",
+      "name": "Catacombes de Paris",
+      "lat": 48.8337439,
+      "lon": 2.3322925,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "1",
+        "addr:postcode": "75014",
+        "addr:street": "Avenue du Colonel Henri Rol Tanguy",
+        "check_date": "2025-03-14",
+        "check_date:opening_hours": "2025-03-14",
+        "fee": "yes",
+        "name": "Catacombes de Paris",
+        "name:de": "Katakomben von Paris",
+        "name:en": "Catacombs of Paris",
+        "name:fr": "Les Catacombes de Paris",
+        "name:it": "Catacombe di Parigi",
+        "name:ja": "カタコンブ",
+        "name:ru": "Катакомбы Парижа",
+        "name:zh": "巴黎地下墓穴",
+        "opening_hours": "Tu-Su 09:45-20:30",
+        "phone": "+33 1 43224763",
+        "toilets": "yes",
+        "toilets:wheelchair": "yes",
+        "tourism": "museum",
+        "website": "https://www.catacombes.paris.fr",
+        "wheelchair": "no",
+        "wikidata": "Q28924",
+        "wikipedia": "fr:Catacombes de Paris"
+      },
+      "osm_type": "node",
+      "osm_id": 493870538
+    },
+    {
+      "id": "530585154",
+      "name": "Fontaine Cuvier",
+      "lat": 48.8439963,
+      "lon": 2.3550311,
+      "category": "attraction",
+      "tags": {
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "covered": "no",
+        "fee": "no",
+        "historic": "yes",
+        "indoor": "no",
+        "lit": "yes",
+        "mapillary": "1095600540961985",
+        "name": "Fontaine Cuvier",
+        "panoramax": "ffb26a2f-d486-44a5-be12-557ecbe6ef30",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2009",
+        "tourism": "attraction",
+        "wikidata": "Q3076018",
+        "wikipedia": "fr:Fontaine Cuvier"
+      },
+      "osm_type": "node",
+      "osm_id": 530585154
+    },
+    {
+      "id": "681283199",
+      "name": "Le Petit Bouillon Pharamond",
+      "lat": 48.8630052,
+      "lon": 2.3485011,
+      "category": "attraction",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:country": "FR",
+        "addr:floor": "0",
+        "addr:housenumber": "24",
+        "addr:postcode": "75001",
+        "addr:street": "Rue de la Grande Truanderie",
+        "amenity": "restaurant",
+        "check_date": "2025-06-06",
+        "cuisine": "french",
+        "email": "lepetitbouillonpharamond@gmail.com",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "Le Petit Bouillon Pharamond",
+        "opening_hours": "Mo-Su 12:00-24:00",
+        "outdoor_seating": "pedestrian_zone",
+        "phone": "+33 1 40 28 45 18",
+        "ref:FR:SIRET": "84924795200013",
+        "reservation": "no",
+        "smoking": "outside",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+        "tourism": "attraction",
+        "website": "https://www.petitbouillonpharamond.com/",
+        "wheelchair": "limited",
+        "wikidata": "Q15918460",
+        "wikipedia": "fr:Pharamond (restaurant)"
+      },
+      "osm_type": "node",
+      "osm_id": 681283199
+    },
+    {
+      "id": "782601793",
+      "name": "Fontaine Médicis",
+      "lat": 48.8480587,
+      "lon": 2.3392944,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Fontaine de Médicis",
+        "amenity": "fountain",
+        "fountain:type": "backed",
+        "heritage": "2",
+        "heritage:operator": "mhs",
+        "heritage:ref": "PA00088519",
+        "historic": "shieling",
+        "mapillary": "144890350863505",
+        "name": "Fontaine Médicis",
+        "survey:date": "2018-05-13",
+        "tourism": "attraction",
+        "website": "https://www.senat.fr/visite/jardin/fontaine_medicis/le_senat_restaure_la_fontaine_medicis.html",
+        "wheelchair": "yes",
+        "wikidata": "Q3076041",
+        "wikipedia": "fr:Fontaine Médicis"
+      },
+      "osm_type": "node",
+      "osm_id": 782601793
+    },
+    {
+      "id": "811784817",
+      "name": "Talus Hardenberg",
+      "lat": 48.799422,
+      "lon": 2.3374709,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Talus Hardenberg",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 811784817
+    },
+    {
+      "id": "910390736",
+      "name": "Conciergerie",
+      "lat": 48.8559492,
+      "lon": 2.3460263,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:postcode": "75001",
+        "addr:street": "Boulevard du Palais",
+        "fee": "yes",
+        "historic": "castle",
+        "name": "Conciergerie",
+        "name:el": "Κονσιερζερί",
+        "name:he": "הקונסיירז'רי",
+        "name:ko": "콩시에르쥬리",
+        "name:ru": "Консьержери",
+        "name:uk": "Консьєржері",
+        "name:zh": "巴黎古監獄",
+        "opening_hours": "Mo-Su 09:30-18:00",
+        "operator": "Centre des monuments nationaux",
+        "tourism": "museum",
+        "website": "https://www.paris-conciergerie.fr",
+        "wikidata": "Q138101",
+        "wikimedia_commons": "Category:Conciergerie",
+        "wikipedia": "fr:Conciergerie de Paris"
+      },
+      "osm_type": "node",
+      "osm_id": 910390736
+    },
+    {
+      "id": "968153548",
+      "name": "Brasserie Bofinger",
+      "lat": 48.8539095,
+      "lon": 2.3680433,
+      "category": "attraction",
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "french",
+        "cuisine:fr": "brasserie;alsacien",
+        "heritage": "3",
+        "heritage:operator": "mhs",
+        "mhs:inscription_date": "1989-03-13",
+        "name": "Brasserie Bofinger",
+        "opening_hours": "Mo-Sa 12:00-15:00, 18:30-00:00; Su 12:00-15:00, 18:30-23:00",
+        "phone": "+33 1 42 72 87 82",
+        "ref:mhs": "PA00086249",
+        "source:heritage": "data.gouv.fr:Ministère de la culture - 08/2017",
+        "takeaway": "yes",
+        "toilets:wheelchair": "yes",
+        "tourism": "attraction",
+        "website": "https://www.bofingerparis.com/",
+        "wheelchair": "yes",
+        "wikidata": "Q22921405"
+      },
+      "osm_type": "node",
+      "osm_id": 968153548
+    },
+    {
+      "id": "975987576",
+      "name": "Musée du Vin",
+      "lat": 48.8575222,
+      "lon": 2.284569,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "5",
+        "addr:postcode": "75016",
+        "addr:street": "Square Charles Dickens",
+        "fee": "yes",
+        "name": "Musée du Vin",
+        "phone": "+33145256326",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+        "tourism": "museum",
+        "website": "http://museeduvinparis.com",
+        "wikidata": "Q2561076",
+        "wikipedia": "fr:Musée du Vin (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 975987576
+    },
+    {
+      "id": "977193507",
+      "name": "Renard des Steppes",
+      "lat": 48.8453955,
+      "lon": 2.3614522,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Renard des Steppes",
+        "name:en": "Corsac fox",
+        "name:fr": "Renard des Steppes",
+        "species:wikidata": "Q187024",
+        "species:wikipedia": "fr:Vulpes corsac",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193507
+    },
+    {
+      "id": "977193689",
+      "name": "Takin",
+      "lat": 48.8449433,
+      "lon": 2.3611035,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Takin du Sichuan",
+        "attraction": "animal",
+        "name": "Takin",
+        "species:wikidata": "Q193469",
+        "species:wikipedia": "fr:Takin",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193689
+    },
+    {
+      "id": "977193735",
+      "name": "Markhor",
+      "lat": 48.8455992,
+      "lon": 2.3601919,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Markhor",
+        "species:wikidata": "Q187927",
+        "species:wikipedia": "fr:Markhor",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193735
+    },
+    {
+      "id": "977193908",
+      "name": "Cheval de Przewalski",
+      "lat": 48.8455987,
+      "lon": 2.3610025,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Cheval de Przewalski",
+        "name:en": "Przewalski's horse",
+        "name:fr": "Cheval de Przewalski",
+        "species:wikidata": "Q22712",
+        "species:wikipedia": "fr:Cheval de Przewalski",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193908
+    },
+    {
+      "id": "977193930",
+      "name": "Tapir malais",
+      "lat": 48.8460274,
+      "lon": 2.36141,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Tapir malais",
+        "species:wikidata": "Q192710",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193930
+    },
+    {
+      "id": "977193947",
+      "name": "Chèvres des montagnes rocheuses",
+      "lat": 48.845395,
+      "lon": 2.3600837,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Chèvres des montagnes rocheuses",
+        "name:en": "Mountain goat",
+        "name:fr": "Chèvres des montagnes rocheuses",
+        "species:wikidata": "Q242602",
+        "species:wikipedia": "fr:Chèvre des montagnes Rocheuses",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193947
+    },
+    {
+      "id": "977193965",
+      "name": "Flamant des Caraïbes",
+      "lat": 48.8451325,
+      "lon": 2.3585787,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Flamant des Caraïbes",
+        "name:en": "American flamingo",
+        "name:fr": "Flamant des Caraïbes",
+        "species:wikidata": "Q208004",
+        "species:wikipedia": "fr:Flamant des Caraïbes",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977193965
+    },
+    {
+      "id": "977194054",
+      "name": "Vigognes",
+      "lat": 48.8448648,
+      "lon": 2.3615333,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vigognes",
+        "name:en": "Vicuña",
+        "name:fr": "Vigognes",
+        "species:wikidata": "Q167797",
+        "species:wikipedia": "fr:Vigogne",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194054
+    },
+    {
+      "id": "977194140",
+      "name": "Casoars à casque",
+      "lat": 48.8461195,
+      "lon": 2.360275,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Casoars à casque",
+        "name:en": "Cassowary",
+        "name:lt": "Kazuariniai paukščiai",
+        "name:pl": "Kazuary",
+        "name:uk": "Казуароподібні",
+        "species:wikidata": "Q375790",
+        "species:wikipedia": "fr:Casoar à casque",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194140
+    },
+    {
+      "id": "977194246",
+      "name": "Oryx d'Arabie",
+      "lat": 48.8449788,
+      "lon": 2.3620536,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Oryx d'Arabie",
+        "species:wikidata": "Q237286",
+        "species:wikipedia": "fr:Oryx d'Arabie",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194246
+    },
+    {
+      "id": "977194357",
+      "name": "Gaur",
+      "lat": 48.8444306,
+      "lon": 2.35884,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Gaur",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194357
+    },
+    {
+      "id": "977194454",
+      "name": "Pademelons",
+      "lat": 48.8450246,
+      "lon": 2.3589585,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Pademelons",
+        "species:wikidata": "Q209167",
+        "species:wikipedia": "fr:Thylogale brunii",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194454
+    },
+    {
+      "id": "977194483",
+      "name": "Sanglier de Visayas",
+      "lat": 48.8448968,
+      "lon": 2.3592364,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Sanglier de Visayas",
+        "species:wikidata": "Q859200",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194483
+    },
+    {
+      "id": "977194543",
+      "name": "Chèvres du Sénégal",
+      "lat": 48.8445478,
+      "lon": 2.3594168,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Chèvres du Sénégal",
+        "name:en": "Pygmy goat",
+        "name:fr": "Chèvres du Sénégal",
+        "species": "Capra h. hircus",
+        "species:wikidata": "Q2934",
+        "species:wikipedia": "fr:Chèvre",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194543
+    },
+    {
+      "id": "977194662",
+      "name": "Wallaby de Bennett",
+      "lat": 48.844406,
+      "lon": 2.3578617,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Wallaby de Bennett",
+        "species:wikidata": "Q20902621",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194662
+    },
+    {
+      "id": "977194828",
+      "name": "Gaur",
+      "lat": 48.8446941,
+      "lon": 2.3581762,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Gaur",
+        "species:wikidata": "Q174296",
+        "species:wikipedia": "fr:Gayal",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194828
+    },
+    {
+      "id": "977194847",
+      "name": "Goral",
+      "lat": 48.8451002,
+      "lon": 2.3603422,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Goral",
+        "species:wikidata": "Q1370188",
+        "species:wikipedia": "fr:Goral",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194847
+    },
+    {
+      "id": "977194883",
+      "name": "Gaur",
+      "lat": 48.8443675,
+      "lon": 2.3593861,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Gaur",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977194883
+    },
+    {
+      "id": "977195099",
+      "name": "Potamochère roux",
+      "lat": 48.8446411,
+      "lon": 2.3605583,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Potamochère roux",
+        "name:en": "Red river hog",
+        "name:fr": "Potamochère roux",
+        "species:wikidata": "Q654370",
+        "species:wikipedia": "fr:Potamochoerus porcus",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977195099
+    },
+    {
+      "id": "977195237",
+      "name": "Ara",
+      "lat": 48.8457133,
+      "lon": 2.3599754,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Ara",
+        "species:wikidata": "Q219035",
+        "species:wikipedia": "fr:Ara (oiseau)",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 977195237
+    },
+    {
+      "id": "977195330",
+      "name": "Butte de Coupeaux",
+      "lat": 48.8431371,
+      "lon": 2.355922,
+      "category": "viewpoint",
+      "tags": {
+        "mapillary": "586512742314550",
+        "name": "Butte de Coupeaux",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 977195330
+    },
+    {
+      "id": "993828548",
+      "name": "Musée de la Poste",
+      "lat": 48.8414555,
+      "lon": 2.317219,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "34",
+        "addr:street": "Boulevard de Vaugirard",
+        "alt_name": "L’Adresse Musée de La Poste",
+        "charge": "3.50-5.00 EUR",
+        "fax": "+33 1 42 79 24 00",
+        "name": "Musée de la Poste",
+        "name:ru": "Музей почты",
+        "note": "Boutique 21 avenue du Maine",
+        "opening_hours": "Mo-Sa 10:00-18:00",
+        "phone": "+33 1 42 79 24 24",
+        "ref:FR:museofile": "M1116",
+        "tourism": "museum",
+        "website": "https://www.museedelaposte.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q2445818",
+        "wikipedia": "fr:Musée de La Poste (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 993828548
+    },
+    {
+      "id": "993828560",
+      "name": "Galerie-musée Baccarat",
+      "lat": 48.8677391,
+      "lon": 2.2936393,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "11",
+        "addr:street": "Place des États-Unis",
+        "charge": "3.50-5.00 EUR",
+        "email": "patrimoine@baccarat.fr",
+        "fixme": "Ce musée est-il remplacé pour une boutique Baccarat ? Site web inaccessible, aucune mention trouvée dans la presse ... gros doute (juillet 2025)",
+        "name": "Galerie-musée Baccarat",
+        "name:be": "Музей Бакара",
+        "name:ja": "バカラ美術館",
+        "name:ru": "Музей Баккара",
+        "opening_hours": "closed",
+        "phone": "+33 1 40 22 11 00",
+        "tourism": "museum",
+        "website": "https://www.baccarat.fr/fr/univers-baccarat/musees/gallery-opening-hours.htm",
+        "wheelchair": "yes",
+        "wikidata": "Q2992085",
+        "wikipedia": "fr:Musée Baccarat (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 993828560
+    },
+    {
+      "id": "1000763331",
+      "name": "Trompe-œil Bach",
+      "lat": 48.8307373,
+      "lon": 2.366252,
+      "category": "attraction",
+      "tags": {
+        "name": "Trompe-œil Bach",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1000763331
+    },
+    {
+      "id": "1107052608",
+      "name": "Himalaya",
+      "lat": 48.844063,
+      "lon": 2.3591577,
+      "category": "attraction",
+      "tags": {
+        "name": "Himalaya",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052608
+    },
+    {
+      "id": "1107052618",
+      "name": "Serre de Nouvelle-Calédonie",
+      "lat": 48.8431338,
+      "lon": 2.3572563,
+      "category": "attraction",
+      "tags": {
+        "name": "Serre de Nouvelle-Calédonie",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052618
+    },
+    {
+      "id": "1107052799",
+      "name": "Cévennes",
+      "lat": 48.8439327,
+      "lon": 2.3586581,
+      "category": "attraction",
+      "tags": {
+        "name": "Cévennes",
+        "name:de": "Cevennen",
+        "name:fr": "Cévennes",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052799
+    },
+    {
+      "id": "1107052804",
+      "name": "Maroc",
+      "lat": 48.8441742,
+      "lon": 2.3588085,
+      "category": "attraction",
+      "tags": {
+        "name": "Maroc",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052804
+    },
+    {
+      "id": "1107052847",
+      "name": "Corse",
+      "lat": 48.8441587,
+      "lon": 2.3590142,
+      "category": "attraction",
+      "tags": {
+        "name": "Corse",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052847
+    },
+    {
+      "id": "1107052875",
+      "name": "Forêts tropicales humides",
+      "lat": 48.8433054,
+      "lon": 2.3580196,
+      "category": "attraction",
+      "tags": {
+        "name": "Forêts tropicales humides",
+        "tourism": "attraction",
+        "wheelchair": "no",
+        "wheelchair:description": "Has a wheelchair lift that once worked, but looks like it has been out of action for a long time. 8 steps to get inside."
+      },
+      "osm_type": "node",
+      "osm_id": 1107052875
+    },
+    {
+      "id": "1107052881",
+      "name": "Rapaces diurnes",
+      "lat": 48.8458624,
+      "lon": 2.3599834,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Rapaces diurnes",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052881
+    },
+    {
+      "id": "1107052993",
+      "name": "Espagne",
+      "lat": 48.8441758,
+      "lon": 2.3585181,
+      "category": "attraction",
+      "tags": {
+        "name": "Espagne",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107052993
+    },
+    {
+      "id": "1107053051",
+      "name": "Balkans",
+      "lat": 48.8440565,
+      "lon": 2.3582832,
+      "category": "attraction",
+      "tags": {
+        "name": "Balkans",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053051
+    },
+    {
+      "id": "1107053257",
+      "name": "Provence",
+      "lat": 48.8441366,
+      "lon": 2.3586465,
+      "category": "attraction",
+      "tags": {
+        "name": "Provence",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053257
+    },
+    {
+      "id": "1107053281",
+      "name": "Préalpes",
+      "lat": 48.8439166,
+      "lon": 2.3585197,
+      "category": "attraction",
+      "tags": {
+        "name": "Préalpes",
+        "tourism": "attraction",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053281
+    },
+    {
+      "id": "1107053404",
+      "name": "USA",
+      "lat": 48.8440008,
+      "lon": 2.3589658,
+      "category": "attraction",
+      "tags": {
+        "name": "USA",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053404
+    },
+    {
+      "id": "1107053526",
+      "name": "Zone arides des déserts",
+      "lat": 48.8431839,
+      "lon": 2.3575411,
+      "category": "attraction",
+      "tags": {
+        "name": "Zone arides des déserts",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053526
+    },
+    {
+      "id": "1107053532",
+      "name": "Alpes",
+      "lat": 48.8439389,
+      "lon": 2.358275,
+      "category": "attraction",
+      "tags": {
+        "name": "Alpes",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053532
+    },
+    {
+      "id": "1107053598",
+      "name": "Histoire des Plantes",
+      "lat": 48.8429803,
+      "lon": 2.3568019,
+      "category": "attraction",
+      "tags": {
+        "name": "Histoire des Plantes",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053598
+    },
+    {
+      "id": "1107053909",
+      "name": "Caucase",
+      "lat": 48.8441665,
+      "lon": 2.359246,
+      "category": "attraction",
+      "tags": {
+        "name": "Caucase",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053909
+    },
+    {
+      "id": "1107053911",
+      "name": "La Galerie des Enfants",
+      "lat": 48.8425172,
+      "lon": 2.3561671,
+      "category": "attraction",
+      "tags": {
+        "fee": "full : 9; discount : 7",
+        "fee:currency": "euro",
+        "name": "La Galerie des Enfants",
+        "opening_hours": "We 10:00-18:00; Sa-Su 10:00-18:00; SH Mo 10:00-18:00; SH We-Su 10:00-18:00; May 01: off",
+        "tourism": "attraction",
+        "website": "http://www.galeriedesenfants.com/",
+        "website:booking": "http://billetterie.mnhn.fr/Offres.aspx"
+      },
+      "osm_type": "node",
+      "osm_id": 1107053911
+    },
+    {
+      "id": "1107054023",
+      "name": "Japon - Chine",
+      "lat": 48.8440975,
+      "lon": 2.3594894,
+      "category": "attraction",
+      "tags": {
+        "name": "Japon - Chine",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1107054023
+    },
+    {
+      "id": "1107054668",
+      "name": "Tourbière",
+      "lat": 48.8438012,
+      "lon": 2.3582264,
+      "category": "attraction",
+      "tags": {
+        "name": "Tourbière",
+        "species:wikidata": "Q1681353",
+        "species:wikipedia": "fr:Tourbière",
+        "tourism": "attraction",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 1107054668
+    },
+    {
+      "id": "1125739784",
+      "name": "Rapaces nocturnes",
+      "lat": 48.8445919,
+      "lon": 2.3612089,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Rapaces nocturnes",
+        "name:en": "Owl",
+        "name:fr": "Rapaces nocturnes",
+        "species:wikidata": "Q3419353",
+        "species:wikipedia": "fr:Rapaces nocturnes de France",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1125739784
+    },
+    {
+      "id": "1125740200",
+      "name": "Panda roux",
+      "lat": 48.8441801,
+      "lon": 2.3598139,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Panda roux",
+        "name:en": "Red panda",
+        "name:fr": "Panda roux",
+        "species:wikidata": "Q41960",
+        "species:wikipedia": "fr:Ailurus fulgens",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1125740200
+    },
+    {
+      "id": "1125740585",
+      "name": "Binturong",
+      "lat": 48.8442979,
+      "lon": 2.3601736,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Binturong",
+        "species:wikidata": "Q213141",
+        "species:wikipedia": "fr:Binturong",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1125740585
+    },
+    {
+      "id": "1142933435",
+      "name": "Musée du Service de Santé des Armées",
+      "lat": 48.8403652,
+      "lon": 2.3414281,
+      "category": "museum",
+      "tags": {
+        "contact:city": "Paris",
+        "contact:housenumber": "1",
+        "contact:postcode": "75005",
+        "contact:street": "Place Alphonse Laveran",
+        "contact:website": "http://www.ecole-valdegrace.sante.defense.gouv.fr/bibliotheque-musee/musee-du-service-de-sante-des-armees",
+        "name": "Musée du Service de Santé des Armées",
+        "opening_hours": "Jan-Jul,Sep-Dec: Tu-Su 12:00-18:00; Fr off; Jan 01,May 01,Dec 25 off",
+        "ref:FR:museofile": "M9024",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
+        "tourism": "museum",
+        "wikidata": "Q3330482"
+      },
+      "osm_type": "node",
+      "osm_id": 1142933435
+    },
+    {
+      "id": "1156167346",
+      "name": "Butte aux Canons",
+      "lat": 48.8276787,
+      "lon": 2.4357466,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Butte aux Canons",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 1156167346
+    },
+    {
+      "id": "1209893702",
+      "name": "Musée du chocolat",
+      "lat": 48.870585,
+      "lon": 2.3500955,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "28",
+        "addr:postcode": "75010",
+        "addr:street": "Boulevard de Bonne Nouvelle",
+        "check_date": "2025-06-18",
+        "email": "info@museeduchocolat.fr",
+        "fax": "+33 1 42 29 65 08",
+        "fee": "yes",
+        "name": "Musée du chocolat",
+        "opening_hours": "Mo-Su 10:00-18:00",
+        "phone": "+33 1 42 29 68 60",
+        "tourism": "museum",
+        "website": "https://www.museeduchocolat.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q3330333",
+        "wikipedia": "fr:Musée du chocolat (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 1209893702
+    },
+    {
+      "id": "1242504311",
+      "name": "Cabinet de curiosités",
+      "lat": 48.8733087,
+      "lon": 2.3423149,
+      "category": "attraction",
+      "tags": {
+        "addr:housenumber": "12",
+        "addr:street": "Passage Verdeau",
+        "name": "Cabinet de curiosités",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 1242504311
+    },
+    {
+      "id": "1296750671",
+      "name": "Cité de l'architecture et du patrimoine",
+      "lat": 48.8628901,
+      "lon": 2.288981,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "1",
+        "addr:postcode": "75016",
+        "addr:street": "Place du Trocadéro et du 11 Novembre 1918",
+        "fare": "full:8;discount:6;free:under 18, Paris Museum Pass, 1st sunday of month, 18/25 ans ressortissants et étudiants de l'UE, les enseignants des 1er et 2nd degré, minimaux sociaux, demandeurs d’emploi, ICOM, ICOMOS, ICAM",
+        "fare:currency": "euro",
+        "fee": "yes",
+        "fee:icom_member": "no",
+        "name": "Cité de l'architecture et du patrimoine",
+        "name:ar": "متحف_العمارة_و_التراث_(فرنسا)",
+        "name:en": "Architecture and Heritage City Museum",
+        "name:fr": "Cité de l'Architecture et du Patrimoine",
+        "name:pt": "Cidade da arquitetura e do patrimônio",
+        "name:zh": "法国建筑历史博物馆",
+        "opening_hours": "Mo,We,Fr,Sa,Su 11:00-19:00; Th 11:00-21:00",
+        "phone": "+33158515200",
+        "short_name": "CAP, Cité de l'archi",
+        "tourism": "museum",
+        "website": "https://www.citedelarchitecture.fr",
+        "wheelchair": "limited",
+        "wikidata": "Q537515",
+        "wikipedia": "fr:Cité de l'architecture et du patrimoine"
+      },
+      "osm_type": "node",
+      "osm_id": 1296750671
+    },
+    {
+      "id": "1296754169",
+      "name": "Musée de la Marine",
+      "lat": 48.8618163,
+      "lon": 2.2873421,
+      "category": "museum",
+      "tags": {
+        "check_date": "2025-10-23",
+        "contact:city": "Paris",
+        "contact:housenumber": "17",
+        "contact:postcode": "75116",
+        "contact:street": "Place du Trocadéro et du 11 Novembre 1918",
+        "email": "infos.publics@musee-marine.fr",
+        "fax": "+33153658103",
+        "fee": "yes",
+        "name": "Musée de la Marine",
+        "name:en": "National Museum of the Navy",
+        "name:fr": "Musée de la Marine",
+        "name:zh": "国立海洋博物馆",
+        "note:fr": "Fermeture des caisses 45 minutes avant",
+        "opening_hours": "Mo,We,Th,Fr 11:00-18:00; Sa,Su 11:00-19:00; May 1 off; Dec 25 off; Jan 1 off; Tu off",
+        "phone": "+33 1 53 65 69 69;+33 1 53 65 69 53",
+        "tourism": "museum",
+        "website": "http://www.musee-marine.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q1286709",
+        "wikipedia": "fr:Musée national de la Marine"
+      },
+      "osm_type": "node",
+      "osm_id": 1296754169
+    },
+    {
+      "id": "1336873192",
+      "name": "Musée de la Franc-Maçonnerie",
+      "lat": 48.8749151,
+      "lon": 2.3431481,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "16",
+        "addr:street": "Rue Cadet",
+        "check_date": "2023-04-29",
+        "fee": "yes",
+        "name": "Musée de la Franc-Maçonnerie",
+        "opening_hours": "Tu-Fr 10:00-12:30,14:00-18:00; Sa 10:00-13:00,14:00-19:00; Su 10:00-12:30,14:00-18:00",
+        "phone": "+33 1 45 23 20 92",
+        "ref:FR:museofile": "M0366",
+        "source": "Ministère de la Culture - Muséofile - 09/2019",
+        "tourism": "museum",
+        "website": "http://www.museefm.org",
+        "wheelchair": "yes",
+        "wikidata": "Q2597719",
+        "wikipedia": "fr:Musée de la franc-maçonnerie"
+      },
+      "osm_type": "node",
+      "osm_id": 1336873192
+    },
+    {
+      "id": "1367996793",
+      "name": "Espace des Sciences Pierre-Gilles de Gennes",
+      "lat": 48.8411575,
+      "lon": 2.3473052,
+      "category": "museum",
+      "tags": {
+        "facebook": "https://www.facebook.com/espgg/",
+        "fee": "no",
+        "name": "Espace des Sciences Pierre-Gilles de Gennes",
+        "opening_hours": "Tu-Sa 14:00-17:00",
+        "tourism": "museum",
+        "website": "https://www.espgg.org",
+        "wikidata": "Q40772746"
+      },
+      "osm_type": "node",
+      "osm_id": 1367996793
+    },
+    {
+      "id": "1399910027",
+      "name": "Fondation Le Corbusier",
+      "lat": 48.8519022,
+      "lon": 2.2652413,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "10",
+        "addr:postcode": "75016",
+        "addr:street": "Square du Docteur Blanche",
+        "fee": "yes",
+        "museum": "art",
+        "name": "Fondation Le Corbusier",
+        "opening_hours": "Tu-Sa 10:00-18:00; Mo 13:30-18:00",
+        "phone": "+33 1 42 88 41 53",
+        "tourism": "museum",
+        "website": "https://www.fondationlecorbusier.fr",
+        "wheelchair": "limited",
+        "wikidata": "Q1435661"
+      },
+      "osm_type": "node",
+      "osm_id": 1399910027
+    },
+    {
+      "id": "1399929421",
+      "name": "Musée de la Contrefaçon",
+      "lat": 48.8703234,
+      "lon": 2.2765175,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:postcode": "75116",
+        "addr:street": "Rue de la Faisanderie",
+        "contact:city": "Paris",
+        "contact:housenumber": "16",
+        "contact:phone": "+33 1 56 26 14 03",
+        "contact:postcode": "75116",
+        "contact:street": "Rue de la Faisanderie",
+        "contact:website": "https://musee-contrefacon.com",
+        "fee": "yes",
+        "name": "Musée de la Contrefaçon",
+        "name:ja": "贋造博物館",
+        "opening_hours": "Tu-Su 14:00-17:30",
+        "operator": "UNIFAB",
+        "operator:type": "association",
+        "tourism": "museum",
+        "wikidata": "Q2449709",
+        "wikipedia": "fr:Musée de la Contrefaçon"
+      },
+      "osm_type": "node",
+      "osm_id": 1399929421
+    },
+    {
+      "id": "1419519631",
+      "name": "Pavillons de Bercy",
+      "lat": 48.8327663,
+      "lon": 2.3893382,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "53",
+        "addr:postcode": "75012",
+        "addr:street": "Avenue des Terroirs de France",
+        "alt_name": "Musée des Arts Forains",
+        "email": "infos@pavillons-de-bercy.com",
+        "fee": "yes",
+        "name": "Pavillons de Bercy",
+        "note:fr": "Se visite sur rdv uniquement",
+        "phone": "+33143401622",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2011",
+        "time": "90",
+        "tourism": "museum",
+        "website": "https://arts-forains.com",
+        "wheelchair": "limited",
+        "wikidata": "Q899223",
+        "wikipedia": "Pavillons de Bercy"
+      },
+      "osm_type": "node",
+      "osm_id": 1419519631
+    },
+    {
+      "id": "1426016793",
+      "name": "Musée Adam Mickiewicz",
+      "lat": 48.8513494,
+      "lon": 2.355588,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:street": "Quai d'Orléans",
+        "fee": "no",
+        "name": "Musée Adam Mickiewicz",
+        "opening_hours": "Tu-Fr 14:00-18:00",
+        "phone": "+33 1 43 54 35 61",
+        "tourism": "museum",
+        "website": "https://www.bibliotheque-polonaise-paris-shlp.fr/",
+        "wikidata": "Q3051109"
+      },
+      "osm_type": "node",
+      "osm_id": 1426016793
+    },
+    {
+      "id": "1426089606",
+      "name": "Musée Clemenceau",
+      "lat": 48.8591945,
+      "lon": 2.285142,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "8",
+        "addr:postcode": "75016",
+        "addr:street": "Rue Benjamin Franklin",
+        "check_date": "2024-08-05",
+        "fee": "yes",
+        "name": "Musée Clemenceau",
+        "opening_hours": "Tu-Sa 14:00-17:30",
+        "phone": "+33 1 45 20 53 41",
+        "tourism": "museum",
+        "website": "https://musee-clemenceau.fr/",
+        "wikidata": "Q3329119",
+        "wikipedia": "fr:Musée Clemenceau"
+      },
+      "osm_type": "node",
+      "osm_id": 1426089606
+    },
+    {
+      "id": "1426093837",
+      "name": "Musée-Librairie du Compagnonnage",
+      "lat": 48.8522269,
+      "lon": 2.335005,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:street": "Rue Mabillon",
+        "fee": "no",
+        "name": "Musée-Librairie du Compagnonnage",
+        "opening_hours": "Tu-Fr 14:00-18:00",
+        "phone": "+33 1 43 26 25 03",
+        "tourism": "museum",
+        "website": "http://www.compagnons.org",
+        "wikidata": "Q3329030"
+      },
+      "osm_type": "node",
+      "osm_id": 1426093837
+    },
+    {
+      "id": "1426135888",
+      "name": "Musée Valentin Haüy",
+      "lat": 48.8476741,
+      "lon": 2.3140391,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "5",
+        "addr:street": "Rue Duroc",
+        "email": "museevalentinhauy@avh.asso.fr",
+        "name": "Musée Valentin Haüy",
+        "phone": "+331 44 49 27 27",
+        "tourism": "museum",
+        "website": "https://www.avh.asso.fr",
+        "wikidata": "Q3329379",
+        "wikipedia": "fr:Musée Valentin-Haüy"
+      },
+      "osm_type": "node",
+      "osm_id": 1426135888
+    },
+    {
+      "id": "1426176059",
+      "name": "Musée d'Histoire de la Médecine",
+      "lat": 48.8513247,
+      "lon": 2.3409022,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "12",
+        "addr:street": "Rue de l'École de Médecine",
+        "name": "Musée d'Histoire de la Médecine",
+        "opening_hours": "Mo-We,Fr,Sa 14:00-17:30",
+        "operator": "Université Paris Cité",
+        "tourism": "museum",
+        "website": "https://u-paris.fr/musee-de-lhistoire-de-la-medecine",
+        "wikidata": "Q3329671"
+      },
+      "osm_type": "node",
+      "osm_id": 1426176059
+    },
+    {
+      "id": "1426215340",
+      "name": "Musée Maillol",
+      "lat": 48.8547723,
+      "lon": 2.3249025,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "59-61",
+        "addr:postcode": "75007",
+        "addr:street": "Rue de Grenelle",
+        "fee": "yes",
+        "museum": "art",
+        "museum_type": "private",
+        "name": "Musée Maillol",
+        "phone": "+33 1 42 22 59 58",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:disposal": "flush",
+        "toilets:position": "seated;urinal",
+        "toilets:wheelchair": "designated",
+        "tourism": "museum",
+        "website": "https://www.museemaillol.com",
+        "wheelchair": "limited",
+        "wikidata": "Q946883"
+      },
+      "osm_type": "node",
+      "osm_id": 1426215340
+    },
+    {
+      "id": "1426245245",
+      "name": "Musée de Minéralogie",
+      "lat": 48.8453935,
+      "lon": 2.3394599,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "60",
+        "addr:street": "Boulevard Saint-Michel",
+        "fare": "full:6 discount:3",
+        "fee": "yes",
+        "name": "Musée de Minéralogie",
+        "name:de": "Museum für Mineralogie",
+        "name:en": "Mineralogy Museum",
+        "opening_hours": "Tu-Fr 13:30-18:00; Sa 10:00-12:30,14:00-17:00",
+        "phone": "+33140519290",
+        "source": "survey",
+        "tourism": "museum",
+        "website": "https://www.musee.minesparis.psl.eu",
+        "wheelchair": "limited",
+        "wikidata": "Q3330098"
+      },
+      "osm_type": "node",
+      "osm_id": 1426245245
+    },
+    {
+      "id": "1426245253",
+      "name": "Musée Moissan",
+      "lat": 48.8434624,
+      "lon": 2.3362665,
+      "category": "museum",
+      "tags": {
+        "access": "no",
+        "fee": "no",
+        "museum": "chimistry",
+        "name": "Musée Moissan",
+        "opening_hours": "\"Entrée sur Rdv ou durant les journées du patrimoine\"",
+        "tourism": "museum",
+        "wikidata": "Q3329289"
+      },
+      "osm_type": "node",
+      "osm_id": 1426245253
+    },
+    {
+      "id": "1426281644",
+      "name": "Bibliothèque-Musée de l'Opéra",
+      "lat": 48.871882,
+      "lon": 2.331212,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "8",
+        "addr:postcode": "75009",
+        "addr:street": "Rue Scribe",
+        "fee": "yes",
+        "name": "Bibliothèque-Musée de l'Opéra",
+        "name:ko": "오페라",
+        "opening_hours": "Mo-Su 10:00-17:00",
+        "phone": "+33153793747",
+        "tourism": "museum",
+        "website": "https://www.bnf.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q2717848",
+        "wikipedia": "fr:Bibliothèque-musée de l'Opéra"
+      },
+      "osm_type": "node",
+      "osm_id": 1426281644
+    },
+    {
+      "id": "1426816232",
+      "name": "Musée de la Préfecture de Police",
+      "lat": 48.8494311,
+      "lon": 2.3483534,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "4",
+        "addr:postcode": "75005",
+        "addr:street": "Rue de la Montagne Sainte-Geneviève",
+        "fee": "no",
+        "level": "3",
+        "name": "Musée de la Préfecture de Police",
+        "phone": "+33144415250",
+        "tourism": "museum",
+        "website": "https://www.prefecturedepolice.interieur.gouv.fr/musee",
+        "wikidata": "Q642825"
+      },
+      "osm_type": "node",
+      "osm_id": 1426816232
+    },
+    {
+      "id": "1440894897",
+      "name": "Square Georges Contenot",
+      "lat": 48.8373537,
+      "lon": 2.3964048,
+      "category": "park",
+      "tags": {
+        "leisure": "park",
+        "name": "Square Georges Contenot",
+        "name:etymology:wikidata": "Q20968301",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+        "wikidata": "Q3494594",
+        "wikipedia": "fr:Square Georges-Contenot"
+      },
+      "osm_type": "node",
+      "osm_id": 1440894897
+    },
+    {
+      "id": "1645352764",
+      "name": "Vue sur la tour Eiffel",
+      "lat": 48.8737978,
+      "lon": 2.3851825,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Vue sur la tour Eiffel",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 1645352764
+    },
+    {
+      "id": "1656250107",
+      "name": "Tours de Notre-Dame",
+      "lat": 48.8533658,
+      "lon": 2.3493036,
+      "category": "attraction",
+      "tags": {
+        "access": "no",
+        "alt_name": "Tours de la Cathédrale",
+        "charge": "full:10 EUR;discount:8 EUR",
+        "fee": "yes",
+        "name": "Tours de Notre-Dame",
+        "name:en": "Notre Dame",
+        "name:zh": "巴黎圣母院",
+        "note:en": "Last admission 45 min before closing, reservation required",
+        "note:fr": "Dernier accès 45 min avant la fermeture, réservation obligatoire",
+        "opening_hours": "Jan-Mar Mo-Su 10:00-17:30; Apr-Jun Mo-Su 10:00-18:30; Jul-Aug Mo-Th 10:00-18:30; Fr-Sa 10:00-23:00; Su 10:00-18:30; Sep-Oct Mo-Su 10:00-18:30; Nov-Dec Mo-Su 10:00-17:30; Jan 01 off; May 01 off; Dec 25 off",
+        "operator": "Centre des Monuments Nationaux",
+        "phone": "+33 1 53 40 60 80",
+        "tourism": "attraction",
+        "website:en": "http://notre-dame-de-paris.monuments-nationaux.fr/en/",
+        "website:es": "http://notre-dame-de-paris.monuments-nationaux.fr/es/",
+        "website:fr": "http://notre-dame-de-paris.monuments-nationaux.fr/fr/",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 1656250107
+    },
+    {
+      "id": "1697195692",
+      "name": "Montmartre",
+      "lat": 48.8861105,
+      "lon": 2.3431223,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Montmartre",
+        "name:ja": "サクレクール寺院",
+        "name:zh": "圣心堂",
+        "tourism": "viewpoint",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 1697195692
+    },
+    {
+      "id": "1697202142",
+      "name": "Esplanade du Trocadéro",
+      "lat": 48.8619948,
+      "lon": 2.2887325,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Esplanade du Trocadéro",
+        "name:en": "Esplanade of Trocadero",
+        "name:es": "Explanada de Trocadero",
+        "name:ko": "트로카데로 정원 (포토존)",
+        "name:pt": "Esplanada do Trocadéro",
+        "name:zh": "夏佑宮",
+        "tourism": "viewpoint",
+        "wheelchair": "limited",
+        "wikidata": "Q3367074",
+        "wikipedia": "fr:Parvis des droits de l'homme"
+      },
+      "osm_type": "node",
+      "osm_id": 1697202142
+    },
+    {
+      "id": "1804181114",
+      "name": "Le Belvédère Trans 305",
+      "lat": 48.8118207,
+      "lon": 2.3724833,
+      "category": "viewpoint",
+      "tags": {
+        "addr:city": "Ivry-sur-Seine",
+        "addr:housename": "TRANS 305",
+        "addr:housenumber": "14",
+        "addr:postcode": "94200",
+        "addr:street": "Passage Hoche",
+        "level": "3",
+        "name": "Le Belvédère Trans 305",
+        "source": "Prototype de démarche HQAC",
+        "tourism": "viewpoint",
+        "website": "http://trans305.org/",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 1804181114
+    },
+    {
+      "id": "1913411918",
+      "name": "Trésor de Notre-Dame",
+      "lat": 48.8526313,
+      "lon": 2.3500601,
+      "category": "museum",
+      "tags": {
+        "check_date": "2025-08-17",
+        "fee": "yes",
+        "name": "Trésor de Notre-Dame",
+        "name:en": "Notre Dame Treasure",
+        "name:es": "Tesoro de Notre Dame",
+        "name:fr": "Trésor de Notre-Dame",
+        "name:it": "Tesoro di Notre-Dame",
+        "opening_hours": "Mo-Fr 09:30-18:00; Sa 09:30-18:30; Su 13:30-18:30",
+        "tourism": "museum",
+        "website": "https://www.notredamedeparis.fr/visiter/visiter-le-tresor",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 1913411918
+    },
+    {
+      "id": "1986745614",
+      "name": "Le Lido",
+      "lat": 48.8724266,
+      "lon": 2.3008705,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Cabaret Le Lido",
+        "amenity": "theatre",
+        "contact:city": "Paris",
+        "contact:facebook": "https://www.facebook.com/lido2paris",
+        "contact:housenumber": "116",
+        "contact:instagram": "https://www.instagram.com/lidoparis/",
+        "contact:linkedin": "https://www.linkedin.com/company/lido2paris/mycompany/",
+        "contact:postcode": "75008",
+        "contact:street": "Avenue des Champs-Élysées",
+        "contact:twitter": "https://twitter.com/LidoParis",
+        "name": "Le Lido",
+        "name:en": "Cabaret Lido",
+        "name:fr": "Cabaret Le Lido",
+        "name:ru": "Кабаре Лидо",
+        "name:zh": "丽都夜总会",
+        "phone": "+33 1 40 76 56 10",
+        "ref:FR:NAF": "90.04Z",
+        "ref:FR:SIREN": "662029057",
+        "ref:FR:SIRET": "66202905700020",
+        "start_date": "1966-01-01",
+        "tourism": "attraction",
+        "website": "https://www.lido.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q1810868",
+        "wikipedia": "fr:Lido (cabaret)"
+      },
+      "osm_type": "node",
+      "osm_id": 1986745614
+    },
+    {
+      "id": "2088851929",
+      "name": "Chais et Entrepôts de Bercy",
+      "lat": 48.8327851,
+      "lon": 2.3883176,
+      "category": "attraction",
+      "tags": {
+        "heritage": "3",
+        "heritage:operator": "mhs",
+        "mhs:inscription_date": "1986",
+        "name": "Chais et Entrepôts de Bercy",
+        "ref:mhs": "PA00086565",
+        "source": "data.gouv.fr:Ministère de la Culture - 08/2011",
+        "tourism": "attraction",
+        "wheelchair": "limited",
+        "wikidata": "Q3055287",
+        "wikipedia": "fr:Entrepôt de Bercy"
+      },
+      "osm_type": "node",
+      "osm_id": 2088851929
+    },
+    {
+      "id": "2146085910",
+      "name": "Musée National d'Art Moderne",
+      "lat": 48.860324,
+      "lon": 2.3522598,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:postcode": "75004",
+        "addr:street": "Place Georges-Pompidou",
+        "check_date": "2023-05-13",
+        "fee": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "CentrePompidou",
+        "level": "4;5",
+        "museum": "art",
+        "museum_type": "national",
+        "name": "Musée National d'Art Moderne",
+        "name:zh": "国立现代艺术博物馆",
+        "nohousenumber": "yes",
+        "official_name": "Musée national d’art moderne - Centre de création industrielle",
+        "opening_hours": "Mo,We-Su 11:00-21:00",
+        "operator:type": "public",
+        "ref:FR:museofile": "M5050",
+        "short_name": "MNAM",
+        "tourism": "museum",
+        "tourism:visitors": "3800000",
+        "website": "https://www.centrepompidou.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q1895953",
+        "wikipedia": "en:Musée National d'Art Moderne"
+      },
+      "osm_type": "node",
+      "osm_id": 2146085910
+    },
+    {
+      "id": "2146848454",
+      "name": "Cité Florale",
+      "lat": 48.822703,
+      "lon": 2.3448195,
+      "category": "attraction",
+      "tags": {
+        "name": "Cité Florale",
+        "place": "neighbourhood",
+        "tourism": "attraction",
+        "wikidata": "Q2974809"
+      },
+      "osm_type": "node",
+      "osm_id": 2146848454
+    },
+    {
+      "id": "2183872370",
+      "name": "Tour de l'Horloge",
+      "lat": 48.856193,
+      "lon": 2.3462327,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Charles V Clock",
+        "amenity": "clock",
+        "display": "analog",
+        "faces": "1",
+        "historic": "clock",
+        "indoor": "no",
+        "name": "Tour de l'Horloge",
+        "start_date": "1370-1371",
+        "support": "wall_mounted",
+        "tourism": "attraction",
+        "visibility": "area",
+        "website": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/290363-did-you-know-this-is-the-oldest-clock-in-paris-and-its-fascinating-history",
+        "wikidata": "Q96745562",
+        "wikimedia_commons": "File:Charles V Clock - Clock Tower - Conciergerie, Paris 75001 2.jpg",
+        "wikipedia": "fr:Tour de l'Horloge du palais de la Cité"
+      },
+      "osm_type": "node",
+      "osm_id": 2183872370
+    },
+    {
+      "id": "2308337529",
+      "name": "Toit de l'Arc de Triomphe",
+      "lat": 48.8737846,
+      "lon": 2.2950252,
+      "category": "viewpoint",
+      "tags": {
+        "fee": "yes",
+        "layer": "1",
+        "name": "Toit de l'Arc de Triomphe",
+        "name:ar": "سقف قوس النصر",
+        "name:en": "Roof of the Triumphal Arch",
+        "tourism": "viewpoint",
+        "wheelchair": "limited",
+        "wikidata": "Q130285131"
+      },
+      "osm_type": "node",
+      "osm_id": 2308337529
+    },
+    {
+      "id": "2386545714",
+      "name": "Carrières souterraines des Capucins",
+      "lat": 48.8371564,
+      "lon": 2.3395284,
+      "category": "attraction",
+      "tags": {
+        "addr:postcode": "75014",
+        "description": "visite uniquement sur RdV",
+        "location": "underground",
+        "name": "Carrières souterraines des Capucins",
+        "name:de": "Museum der antiken Capucins-Steinbrüche",
+        "tourism": "attraction",
+        "website": "https://www.seadacc.com/",
+        "wikidata": "Q15431658",
+        "wikipedia": "fr:Carrières souterraines des Capucins"
+      },
+      "osm_type": "node",
+      "osm_id": 2386545714
+    },
+    {
+      "id": "2394097512",
+      "name": "Service historique de la Défense",
+      "lat": 48.8416174,
+      "lon": 2.4347476,
+      "category": "museum",
+      "tags": {
+        "government": "archive",
+        "name": "Service historique de la Défense",
+        "name:zh": "国防史部",
+        "office": "government",
+        "tourism": "museum",
+        "website": "https://www.servicehistorique.sga.defense.gouv.fr/",
+        "wikidata": "Q1340921",
+        "wikipedia": "fr:Service historique de la Défense"
+      },
+      "osm_type": "node",
+      "osm_id": 2394097512
+    },
+    {
+      "id": "2406131158",
+      "name": "Le Petit Train",
+      "lat": 48.8222506,
+      "lon": 2.3378888,
+      "category": "attraction",
+      "tags": {
+        "attraction": "train",
+        "name": "Le Petit Train",
+        "source": "survey",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2406131158
+    },
+    {
+      "id": "2446495467",
+      "name": "Maison de Madame Violet Trefusis",
+      "lat": 48.850924,
+      "lon": 2.328973,
+      "category": "attraction",
+      "tags": {
+        "addr:housename": "Maison Saint-Loup",
+        "name": "Maison de Madame Violet Trefusis",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2446495467
+    },
+    {
+      "id": "2448402214",
+      "name": "Canauxrama",
+      "lat": 48.8508544,
+      "lon": 2.3681264,
+      "category": "attraction",
+      "tags": {
+        "name": "Canauxrama",
+        "note": "Croisières sur les canaux parisiens, la Seine, la Marne",
+        "tourism": "attraction",
+        "website": "https://www.canauxrama.com/",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 2448402214
+    },
+    {
+      "id": "2486352415",
+      "name": "Art Ludique - Le Musée",
+      "lat": 48.8405179,
+      "lon": 2.3703276,
+      "category": "museum",
+      "tags": {
+        "email": "info@artludique.com",
+        "name": "Art Ludique - Le Musée",
+        "opening_hours": "Mo-Th 11:00-19:00; Fr 11:00-22:00; Sa,Su 10:00-20:00",
+        "tourism": "museum",
+        "website": "http://www.artludique.com",
+        "wikidata": "Q16303874"
+      },
+      "osm_type": "node",
+      "osm_id": 2486352415
+    },
+    {
+      "id": "2526898729",
+      "name": "Collection des minéraux",
+      "lat": 48.8475408,
+      "lon": 2.3548406,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:street": "Place Jussieu",
+        "charge": "6 EUR",
+        "contact:phone": "+33144275288",
+        "fee": "yes",
+        "name": "Collection des minéraux",
+        "opening_hours": "Tu-Sa 13:00-18:00; Su off;Mo off",
+        "operator": "Sorbonne Université",
+        "tourism": "museum",
+        "website": "http://collection-mineraux.sorbonne-universite.fr/fr/index.html"
+      },
+      "osm_type": "node",
+      "osm_id": 2526898729
+    },
+    {
+      "id": "2751882654",
+      "name": "Musée Fragonard",
+      "lat": 48.8127927,
+      "lon": 2.4233716,
+      "category": "museum",
+      "tags": {
+        "alt_name": "Musée de l’École nationale vétérinaire d’Alfort",
+        "charge": "8 EUR",
+        "contact:email": "musee@vet-alfort.fr",
+        "fee": "yes",
+        "name": "Musée Fragonard",
+        "official_name": "Musée Fragonard de l’École vétérinaire de Maisons-Alfort",
+        "opening_hours": "We-Su 14:00-18:00; Fr off",
+        "tourism": "museum",
+        "website": "https://www.vet-alfort.fr/domaine-d-alfort/musee-fragonard/infos-pratiques",
+        "wheelchair": "no",
+        "wikidata": "Q1631711",
+        "wikipedia": "fr:Musée Fragonard de l'École vétérinaire de Maisons-Alfort"
+      },
+      "osm_type": "node",
+      "osm_id": 2751882654
+    },
+    {
+      "id": "2845192366",
+      "name": "Babouin de Guinée",
+      "lat": 48.8332416,
+      "lon": 2.4198595,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Babouin de Guinée",
+        "species:wikidata": "Q748929",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192366
+    },
+    {
+      "id": "2845192370",
+      "name": "Capucin",
+      "lat": 48.8327665,
+      "lon": 2.4172099,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Capucin",
+        "name:nl": "Kapucijnaap",
+        "species:wikidata": "Q1061964",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192370
+    },
+    {
+      "id": "2845192371",
+      "name": "Capybara",
+      "lat": 48.8335185,
+      "lon": 2.4176311,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Capybara",
+        "name:nl": "Capybara",
+        "species:wikidata": "Q131538",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192371
+    },
+    {
+      "id": "2845192372",
+      "name": "Chien des buissons",
+      "lat": 48.8335694,
+      "lon": 2.4181101,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Chien des buissons",
+        "name:nl": "Boshond",
+        "species:wikidata": "Q191737",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192372
+    },
+    {
+      "id": "2845192373",
+      "name": "Girafe",
+      "lat": 48.8323403,
+      "lon": 2.4194524,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Girafe",
+        "name:nl": "Giraffe",
+        "species:wikidata": "Q15083",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192373
+    },
+    {
+      "id": "2845192374",
+      "name": "Glouton",
+      "lat": 48.8339227,
+      "lon": 2.4183487,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Glouton",
+        "name:nl": "Veelvraat",
+        "species:wikidata": "Q14334",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192374
+    },
+    {
+      "id": "2845192375",
+      "name": "Grand Koudou",
+      "lat": 48.8328776,
+      "lon": 2.4184285,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Grand Koudou",
+        "name:en": "Greater kudu",
+        "name:nl": "Grote kudu",
+        "species:wikidata": "Q139487",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192375
+    },
+    {
+      "id": "2845192376",
+      "name": "Guanaco",
+      "lat": 48.8317882,
+      "lon": 2.4168664,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Guanaco",
+        "species:wikidata": "Q172886",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192376
+    },
+    {
+      "id": "2845192377",
+      "name": "Jaguar",
+      "lat": 48.8334011,
+      "lon": 2.4180359,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Jaguar",
+        "name:nl": "Jaguar",
+        "species:wikidata": "Q35694",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192377
+    },
+    {
+      "id": "2845192380",
+      "name": "Lion d'Afrique",
+      "lat": 48.8310766,
+      "lon": 2.41959,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Lion d'Afrique",
+        "name:en": "African lion",
+        "name:nl": "Afrikaanse leeuw",
+        "species:wikidata": "Q140",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192380
+    },
+    {
+      "id": "2845192381",
+      "name": "Loup ibérique",
+      "lat": 48.8341311,
+      "lon": 2.4190277,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Loup ibérique",
+        "name:nl": "Iberische wolf",
+        "species:wikidata": "Q1068694",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192381
+    },
+    {
+      "id": "2845192382",
+      "name": "Lynx d'Europe",
+      "lat": 48.8338315,
+      "lon": 2.4180006,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Lynx d'Europe",
+        "name:nl": "Europese lynx",
+        "species:wikidata": "Q43375",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192382
+    },
+    {
+      "id": "2845192383",
+      "name": "Mara",
+      "lat": 48.8322148,
+      "lon": 2.416247,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Mara",
+        "name:nl": "Mara",
+        "species:wikidata": "Q194313",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192383
+    },
+    {
+      "id": "2845192384",
+      "name": "Marabout d'Afrique",
+      "lat": 48.8327121,
+      "lon": 2.4179368,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Marabout d'Afrique",
+        "name:en": "Marabou stork",
+        "name:nl": "Afrikaans maraboe",
+        "species:wikidata": "Q512737",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192384
+    },
+    {
+      "id": "2845192386",
+      "name": "Propithèque couronné",
+      "lat": 48.8328041,
+      "lon": 2.4159236,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Propithèque couronné",
+        "name:nl": "Kroonsifaka",
+        "species:wikidata": "Q179384",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192386
+    },
+    {
+      "id": "2845192387",
+      "name": "Poudou",
+      "lat": 48.8310245,
+      "lon": 2.4177516,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Poudou",
+        "species:wikidata": "Q927065",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192387
+    },
+    {
+      "id": "2845192388",
+      "name": "Singe laineux",
+      "lat": 48.8329881,
+      "lon": 2.4174663,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Singe laineux",
+        "species:wikidata": "Q1061113",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192388
+    },
+    {
+      "id": "2845192389",
+      "name": "Tapir terrestre",
+      "lat": 48.8333984,
+      "lon": 2.417529,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Tapir terrestre",
+        "name:nl": "Laaglandtapir",
+        "species:wikidata": "Q220271",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192389
+    },
+    {
+      "id": "2845192390",
+      "name": "Vautour fauve",
+      "lat": 48.8343102,
+      "lon": 2.419898,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vautour fauve",
+        "species:wikidata": "Q177856",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192390
+    },
+    {
+      "id": "2845192391",
+      "name": "Zèbre de Grévy",
+      "lat": 48.8316935,
+      "lon": 2.4183734,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Zèbre de Grévy",
+        "name:nl": "Grévy zebra",
+        "species:wikidata": "Q219565",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2845192391
+    },
+    {
+      "id": "2846035531",
+      "name": "Autruche",
+      "lat": 48.8325853,
+      "lon": 2.4182148,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Autruche",
+        "name:nl": "Struisvogel",
+        "species:wikidata": "Q2576337",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846035531
+    },
+    {
+      "id": "2846149302",
+      "name": "Addax",
+      "lat": 48.8321129,
+      "lon": 2.4185267,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Addax",
+        "species:wikidata": "Q190154",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149302
+    },
+    {
+      "id": "2846149304",
+      "name": "Grand Calao terrestre",
+      "lat": 48.8313143,
+      "lon": 2.4186572,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Grand Calao terrestre",
+        "species:wikidata": "Q685074",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149304
+    },
+    {
+      "id": "2846149305",
+      "name": "Grue couronnée",
+      "lat": 48.8326179,
+      "lon": 2.4184909,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Grue couronnée",
+        "name:en": "Crowned crane",
+        "name:nl": "Kroonkraanvogel",
+        "species:wikidata": "Q379761",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149305
+    },
+    {
+      "id": "2846149306",
+      "name": "Manchot de Humboldt",
+      "lat": 48.8317571,
+      "lon": 2.4175394,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Manchot de Humboldt",
+        "name:nl": "Humboldtpinguïn",
+        "species:wikidata": "Q224151",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149306
+    },
+    {
+      "id": "2846149307",
+      "name": "Vigogne",
+      "lat": 48.8326251,
+      "lon": 2.415763,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vigogne",
+        "name:nl": "Darwins nandoe",
+        "species:wikidata": "Q733120",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149307
+    },
+    {
+      "id": "2846149308",
+      "name": "Otarie à crinière",
+      "lat": 48.8320654,
+      "lon": 2.4172845,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Otarie à crinière",
+        "species:wikidata": "Q333649",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149308
+    },
+    {
+      "id": "2846149310",
+      "name": "Puma",
+      "lat": 48.831296,
+      "lon": 2.4179519,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Puma",
+        "name:nl": "Poema",
+        "species:wikidata": "Q35255",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149310
+    },
+    {
+      "id": "2846149311",
+      "name": "Rhinocéros blanc",
+      "lat": 48.8315124,
+      "lon": 2.4188586,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Rhinocéros blanc",
+        "name:nl": "Witte neushoorn",
+        "species:wikidata": "Q159918",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846149311
+    },
+    {
+      "id": "2846511622",
+      "name": "Aigrette garzette",
+      "lat": 48.833723,
+      "lon": 2.418647,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Aigrette garzette",
+        "name:nl": "Koereiger",
+        "species:wikidata": "Q131709",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511622
+    },
+    {
+      "id": "2846511623",
+      "name": "Ara hyacinthe",
+      "lat": 48.8333367,
+      "lon": 2.4172979,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Ara hyacinthe",
+        "name:nl": "Hyacinthara",
+        "species:wikidata": "Q463154",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511623
+    },
+    {
+      "id": "2846511624",
+      "name": "Avocette élégante",
+      "lat": 48.833656,
+      "lon": 2.41868,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Avocette élégante",
+        "species:wikidata": "Q26147",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511624
+    },
+    {
+      "id": "2846511625",
+      "name": "Calao trompette",
+      "lat": 48.8336347,
+      "lon": 2.4185416,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Calao trompette",
+        "species:wikidata": "Q1262205",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511625
+    },
+    {
+      "id": "2846511627",
+      "name": "Chevalier gambette",
+      "lat": 48.8335914,
+      "lon": 2.4187338,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Chevalier gambette",
+        "species:wikidata": "Q18859",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511627
+    },
+    {
+      "id": "2846511628",
+      "name": "Cigogne d'Abdim",
+      "lat": 48.8337427,
+      "lon": 2.4188073,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Cigogne d'Abdim",
+        "name:nl": "Abdims ooievaar",
+        "species:wikidata": "Q308199",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511628
+    },
+    {
+      "id": "2846511629",
+      "name": "Dendrocygne fauve",
+      "lat": 48.833559,
+      "lon": 2.4186222,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Dendrocygne fauve",
+        "name:nl": "Rosse fluiteend",
+        "species:wikidata": "Q740741",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511629
+    },
+    {
+      "id": "2846511630",
+      "name": "Echasse blanche",
+      "lat": 48.8335487,
+      "lon": 2.4188435,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Echasse blanche",
+        "species:wikidata": "Q178821",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511630
+    },
+    {
+      "id": "2846511631",
+      "name": "Flamant rose",
+      "lat": 48.8335036,
+      "lon": 2.4187406,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Flamant rose",
+        "name:nl": "Gewone flamingo",
+        "species:wikidata": "Q179863",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511631
+    },
+    {
+      "id": "2846511633",
+      "name": "Fossa",
+      "lat": 48.833464,
+      "lon": 2.415708,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Fossa",
+        "name:nl": "Fossa",
+        "species:wikidata": "Q183330",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511633
+    },
+    {
+      "id": "2846511634",
+      "name": "Lémuriens",
+      "lat": 48.8331122,
+      "lon": 2.4160451,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Lémuriens",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511634
+    },
+    {
+      "id": "2846511635",
+      "name": "Héron garde-bœuf",
+      "lat": 48.8336902,
+      "lon": 2.4187471,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Héron garde-bœuf",
+        "species:wikidata": "Q132669",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511635
+    },
+    {
+      "id": "2846511636",
+      "name": "Ibis chauve",
+      "lat": 48.8337317,
+      "lon": 2.4187481,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Ibis chauve",
+        "species:wikidata": "Q245414",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511636
+    },
+    {
+      "id": "2846511637",
+      "name": "Ibis falcinelle",
+      "lat": 48.8337548,
+      "lon": 2.4187199,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Ibis falcinelle",
+        "species:wikidata": "Q178811",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511637
+    },
+    {
+      "id": "2846511638",
+      "name": "Loutre d'Europe",
+      "lat": 48.8338687,
+      "lon": 2.4201002,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Loutre d'Europe",
+        "name:nl": "Europese otter",
+        "species:wikidata": "Q29995",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511638
+    },
+    {
+      "id": "2846511643",
+      "name": "Milan royal",
+      "lat": 48.8340761,
+      "lon": 2.4198391,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Milan royal",
+        "species:wikidata": "Q156250",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511643
+    },
+    {
+      "id": "2846511644",
+      "name": "Ombrette",
+      "lat": 48.8336728,
+      "lon": 2.418609,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Ombrette",
+        "species:wikidata": "Q652151",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511644
+    },
+    {
+      "id": "2846511645",
+      "name": "Pigeon de Guinée",
+      "lat": 48.833626,
+      "lon": 2.4188171,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Pigeon de Guinée",
+        "name:nl": "Guineaduif",
+        "species:wikidata": "Q855618",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511645
+    },
+    {
+      "id": "2846511646",
+      "name": "Roussette paillée africaine",
+      "lat": 48.83363,
+      "lon": 2.4167909,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Roussette paillée africaine",
+        "name:nl": "Palmvleerhond",
+        "species:wikidata": "Q33108",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511646
+    },
+    {
+      "id": "2846511647",
+      "name": "Sarcelle hottentote",
+      "lat": 48.8335077,
+      "lon": 2.4186125,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Sarcelle hottentote",
+        "species:wikidata": "Q937142",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511647
+    },
+    {
+      "id": "2846511648",
+      "name": "Souchet d'Europe",
+      "lat": 48.8335388,
+      "lon": 2.4186801,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Souchet d'Europe",
+        "species:wikidata": "Q25940",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511648
+    },
+    {
+      "id": "2846511649",
+      "name": "Spatule d'Afrique",
+      "lat": 48.833693,
+      "lon": 2.418539,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Spatule d'Afrique",
+        "name:nl": "Afrikaanse lepelaar",
+        "species:wikidata": "Q512348",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511649
+    },
+    {
+      "id": "2846511650",
+      "name": "Tantale ibis",
+      "lat": 48.8336694,
+      "lon": 2.4188689,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Tantale ibis",
+        "species:wikidata": "Q655510",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511650
+    },
+    {
+      "id": "2846511651",
+      "name": "Tortue rayonnée",
+      "lat": 48.8327045,
+      "lon": 2.4163472,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Tortue rayonnée",
+        "name:nl": "Stralenschildpad",
+        "species:wikidata": "Q630954",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511651
+    },
+    {
+      "id": "2846511652",
+      "name": "Touraco violet",
+      "lat": 48.8335913,
+      "lon": 2.4185543,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Touraco violet",
+        "name:nl": "Violetschildtoerako",
+        "species:wikidata": "Q667395",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511652
+    },
+    {
+      "id": "2846511653",
+      "name": "Vanneau armé",
+      "lat": 48.8336099,
+      "lon": 2.4188822,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vanneau armé",
+        "species:wikidata": "Q931114",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511653
+    },
+    {
+      "id": "2846511654",
+      "name": "Vautour moine",
+      "lat": 48.8342155,
+      "lon": 2.4199097,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vautour moine",
+        "species:wikidata": "Q168677",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511654
+    },
+    {
+      "id": "2846511655",
+      "name": "Vautour percnoptère",
+      "lat": 48.8341778,
+      "lon": 2.4198114,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vautour percnoptère",
+        "species:wikidata": "Q33504",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511655
+    },
+    {
+      "id": "2846511656",
+      "name": "Vivarium européen",
+      "lat": 48.8338149,
+      "lon": 2.4198954,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Vivarium européen",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 2846511656
+    },
+    {
+      "id": "2871805621",
+      "name": "Grille du Coq",
+      "lat": 48.8684576,
+      "lon": 2.3152392,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Porte du Coq",
+        "barrier": "gate",
+        "name": "Grille du Coq",
+        "tourism": "attraction",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 2871805621
+    },
+    {
+      "id": "3134285383",
+      "name": "Bureau de Gustave Eiffel",
+      "lat": 48.8582685,
+      "lon": 2.2945812,
+      "category": "attraction",
+      "tags": {
+        "fixme": "position estimated",
+        "level": "3",
+        "min_height": "276.13",
+        "name": "Bureau de Gustave Eiffel",
+        "name:en": "Gustave Eiffel's Office",
+        "tourism": "attraction",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 3134285383
+    },
+    {
+      "id": "3199739161",
+      "name": "Pavillon de Musique",
+      "lat": 48.883409,
+      "lon": 2.258756,
+      "category": "attraction",
+      "tags": {
+        "fixme": "Monument historique",
+        "name": "Pavillon de Musique",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 3199739161
+    },
+    {
+      "id": "3220614071",
+      "name": "Belvédère",
+      "lat": 48.8684965,
+      "lon": 2.2469852,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Belvédère",
+        "tourism": "viewpoint",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 3220614071
+    },
+    {
+      "id": "3303412973",
+      "name": "Musée de l'Ordre de la Libération",
+      "lat": 48.8556933,
+      "lon": 2.311332,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "129",
+        "addr:postcode": "75007",
+        "addr:street": "Rue de Grenelle",
+        "fee": "full:12;discount:10;free: under 26, handicap, press, unemployment",
+        "name": "Musée de l'Ordre de la Libération",
+        "name:ar": "متحف وسام التحرير",
+        "name:en": "Museum of the Order of the Liberation",
+        "name:ru": "Музей Ордена Освобождение",
+        "name:zh": "法国解放勋章博物馆",
+        "opening_hours": "Apr 01-Oct 31: Mo-Su 10:00-18:00; Nov 01,Mar 31: Mo-Su 10:00-17:00",
+        "source": "knowledge",
+        "tourism": "museum",
+        "website": "https://www.ordredelaliberation.fr/fr_doc/musee.html",
+        "wheelchair": "yes",
+        "wikidata": "Q2920606",
+        "wikipedia": "fr:Musée de l'Ordre de la Libération"
+      },
+      "osm_type": "node",
+      "osm_id": 3303412973
+    },
+    {
+      "id": "3303412974",
+      "name": "Musée des Plans-Reliefs",
+      "lat": 48.8564589,
+      "lon": 2.3132374,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "129",
+        "addr:postcode": "75007",
+        "addr:street": "Rue de Grenelle",
+        "fee": "full:9.5;discount:7.5",
+        "level": "4",
+        "name": "Musée des Plans-Reliefs",
+        "name:ar": "متحف الخرائط النحتية",
+        "name:en": "Museum of Relief Maps",
+        "name:ru": "Музей планов и рельефов",
+        "name:zh": "微缩建筑模型博物馆",
+        "opening_hours": "Oct-Mar: Mo-Su 10:00-17:00; Apr-Sep: Mo-Su 10:00-18:00; Mo[1] off; Jan 1 off; May 1 off; Nov 1 off; Dec 25 off",
+        "phone": "+33 1 45 51 95 05",
+        "ref:FR:museofile": "M5071",
+        "source": "survey",
+        "tourism": "museum",
+        "website": "https://www.museedesplansreliefs.culture.fr/",
+        "wheelchair": "yes",
+        "wikidata": "Q2915606",
+        "wikipedia": "fr:Musée des Plans-reliefs"
+      },
+      "osm_type": "node",
+      "osm_id": 3303412974
+    },
+    {
+      "id": "3462104314",
+      "name": "Palais Garnier",
+      "lat": 48.8714332,
+      "lon": 2.3319654,
+      "category": "viewpoint",
+      "tags": {
+        "direction": "165",
+        "fee": "yes",
+        "name": "Palais Garnier",
+        "name:ar": "قصر غارنييه",
+        "name:es": "Ópera Garnier",
+        "name:ja": "ガルニエ宮",
+        "name:ko": "가르니에 궁",
+        "name:zh": "巴黎歌剧院",
+        "operator": "Opéra Garnier",
+        "tourism": "viewpoint",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 3462104314
+    },
+    {
+      "id": "3611517346",
+      "name": "Cour de l'Etoile d'Or",
+      "lat": 48.8522054,
+      "lon": 2.3749353,
+      "category": "attraction",
+      "tags": {
+        "heritage": "3",
+        "heritage:operator": "mhs",
+        "mhs:inscription_date": "1997",
+        "name": "Cour de l'Etoile d'Or",
+        "ref:mhs": "PA00086541",
+        "source:heritage": "data.gouv.fr:Ministère de la Culture - 08/2011",
+        "tourism": "attraction",
+        "wikidata": "Q3001019",
+        "wikipedia": "fr:Cour de l'Étoile d'or"
+      },
+      "osm_type": "node",
+      "osm_id": 3611517346
+    },
+    {
+      "id": "3787532339",
+      "name": "Musée de l'Homme",
+      "lat": 48.8620467,
+      "lon": 2.2876525,
+      "category": "museum",
+      "tags": {
+        "contact:city": "Paris",
+        "contact:email": "contact.mdh@mnhn.fr",
+        "contact:housenumber": "17",
+        "contact:phone": "+33 1 44 05 72 72",
+        "contact:postcode": "75116",
+        "contact:street": "Place du Trocadéro et du 11 Novembre 1918",
+        "contact:website": "http://www.museedelhomme.fr/",
+        "fee": "yes",
+        "name": "Musée de l'Homme",
+        "name:en": "Museum of Mankind",
+        "name:es": "Museo del Hombre",
+        "name:fr": "Musée de l'Homme",
+        "name:it": "Museo dell'Uomo",
+        "name:zh": "人类博物馆",
+        "opening_hours": "We-Mo,PH 10:00-18:00",
+        "tourism": "museum",
+        "wheelchair": "yes",
+        "wikidata": "Q670268",
+        "wikipedia": "fr:Musée de l'Homme"
+      },
+      "osm_type": "node",
+      "osm_id": 3787532339
+    },
+    {
+      "id": "3882655722",
+      "name": "Cité des Enfants (2-7 ans)",
+      "lat": 48.8961521,
+      "lon": 2.3880996,
+      "category": "museum",
+      "tags": {
+        "check_date": "2025-03-29",
+        "fee": "yes",
+        "level": "0",
+        "name": "Cité des Enfants (2-7 ans)",
+        "source": "survey",
+        "tourism": "museum",
+        "website": "https://www.cite-sciences.fr/fr/au-programme/expos-permanentes/la-cite-des-enfants"
+      },
+      "osm_type": "node",
+      "osm_id": 3882655722
+    },
+    {
+      "id": "4249899936",
+      "name": "Musée en Herbe",
+      "lat": 48.8601457,
+      "lon": 2.3421021,
+      "category": "museum",
+      "tags": {
+        "check_date": "2024-10-31",
+        "contact:city": "Paris",
+        "contact:housenumber": "23",
+        "contact:postcode": "75001",
+        "contact:street": "Rue de l'Arbre Sec",
+        "contact:website": "http://www.musee-en-herbe.com",
+        "fee": "yes",
+        "name": "Musée en Herbe",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "toilets:wheelchair": "yes",
+        "tourism": "museum",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 4249899936
+    },
+    {
+      "id": "4376593595",
+      "name": "Fontaine du Fellah",
+      "lat": 48.84879,
+      "lon": 2.3210687,
+      "category": "attraction",
+      "tags": {
+        "amenity": "fountain",
+        "name": "Fontaine du Fellah",
+        "tourism": "attraction",
+        "wheelchair": "yes",
+        "wikidata": "Q3076272"
+      },
+      "osm_type": "node",
+      "osm_id": 4376593595
+    },
+    {
+      "id": "4471577804",
+      "name": "Rue des Eaux",
+      "lat": 48.8575654,
+      "lon": 2.28408,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Rue des Eaux",
+        "name": "Rue des Eaux",
+        "name:fr": "Rue des Eaux",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4471577804
+    },
+    {
+      "id": "4533627787",
+      "name": "Champs Élysées",
+      "lat": 48.8707573,
+      "lon": 2.3053312,
+      "category": "attraction",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:place": "Champs-Elysées",
+        "alt_name": "Шанзелизе",
+        "alt_name:sr": "Шанзелизе",
+        "name": "Champs Élysées",
+        "name:hi": "शॉन्ज़-एलिसीज़ मार्ग",
+        "name:ru": "Шанзелизе",
+        "name:sr": "Јелисејска поља",
+        "tourism": "attraction",
+        "website": "https://en.parisinfo.com/transport/73130/Avenue-des-Champs-Elysees",
+        "wikidata": "Q550",
+        "wikipedia": "en:Champs-Élysées"
+      },
+      "osm_type": "node",
+      "osm_id": 4533627787
+    },
+    {
+      "id": "4551075167",
+      "name": "Pont des Arts",
+      "lat": 48.8585951,
+      "lon": 2.3376989,
+      "category": "viewpoint",
+      "tags": {
+        "fee": "no",
+        "name": "Pont des Arts",
+        "name:fr": "Pont des Arts",
+        "name:ru": "Мост искусств",
+        "name:zh": "艺术桥",
+        "source": "local knowledge",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 4551075167
+    },
+    {
+      "id": "4551082413",
+      "name": "Terrasse du Printemps",
+      "lat": 48.8738978,
+      "lon": 2.3276106,
+      "category": "viewpoint",
+      "tags": {
+        "fee": "no",
+        "level": "9",
+        "name": "Terrasse du Printemps",
+        "operator": "Printemps",
+        "source": "local knowledge",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 4551082413
+    },
+    {
+      "id": "4664509356",
+      "name": "Musée des Archives nationales",
+      "lat": 48.8604503,
+      "lon": 2.3578119,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "60",
+        "addr:postcode": "75003",
+        "addr:street": "Rue des Francs Bourgeois",
+        "check_date": "2024-04-17",
+        "contact:email": "infomusee.archivesnationales@culture.gouv.fr",
+        "contact:phone": "+33140276096",
+        "fee": "no",
+        "name": "Musée des Archives nationales",
+        "name:zh": "国家档案馆博物馆",
+        "opening_hours": "Mo,We-Fr 10:00-17:30, Sa,Su 14:00-17:30",
+        "tourism": "museum",
+        "website": "https://www.archives-nationales.culture.gouv.fr/le-musee-des-archives-nationales",
+        "wikidata": "Q3330111"
+      },
+      "osm_type": "node",
+      "osm_id": 4664509356
+    },
+    {
+      "id": "4679772363",
+      "name": "Musée Boleslas Biegas",
+      "lat": 48.8513131,
+      "lon": 2.35562,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "6",
+        "addr:street": "Quai d'Orléans",
+        "fee": "no",
+        "name": "Musée Boleslas Biegas",
+        "phone": "+33 1 43 54 35 61",
+        "tourism": "museum",
+        "website": "https://www.bibliotheque-polonaise-paris-shlp.fr/",
+        "wikidata": "Q2383302"
+      },
+      "osm_type": "node",
+      "osm_id": 4679772363
+    },
+    {
+      "id": "4679772364",
+      "name": "Le Génie de la Liberté",
+      "lat": 48.8531664,
+      "lon": 2.3691393,
+      "category": "park",
+      "tags": {
+        "artist_name": "Auguste Dumont",
+        "leisure": "park",
+        "name": "Le Génie de la Liberté",
+        "name:en": "The Genius of Liberty",
+        "name:ru": "Июльская колонна",
+        "start_date": "2720",
+        "wikidata": "Q15726563",
+        "wikipedia": "fr:Le Génie de la Liberté"
+      },
+      "osm_type": "node",
+      "osm_id": 4679772364
+    },
+    {
+      "id": "4679984492",
+      "name": "Les Cormailles",
+      "lat": 48.8167038,
+      "lon": 2.3866914,
+      "category": "attraction",
+      "tags": {
+        "name": "Les Cormailles",
+        "name:fr": "Les Cormailles",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4679984492
+    },
+    {
+      "id": "4705551552",
+      "name": "Anoa",
+      "lat": 48.845316,
+      "lon": 2.3624736,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Anoa",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551552
+    },
+    {
+      "id": "4705551553",
+      "name": "Tortue géante des Seychelles",
+      "lat": 48.8445932,
+      "lon": 2.3596855,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Tortue géante des Seychelles",
+        "name:en": "Aldabra giant tortoise",
+        "name:fr": "Tortue géante des Seychelles",
+        "species:wikidata": "Q16104368",
+        "species:wikipedia": "fr:Tortue des Seychelles",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551553
+    },
+    {
+      "id": "4705551570",
+      "name": "Porcs-épics",
+      "lat": 48.8454834,
+      "lon": 2.3595762,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Porcs-épics",
+        "name:en": "Porcupine",
+        "name:fr": "Porcs-épics",
+        "species:wikidata": "Q1223829",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551570
+    },
+    {
+      "id": "4705551571",
+      "name": "Outardes Houbara",
+      "lat": 48.8463094,
+      "lon": 2.3605176,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Outardes Houbara",
+        "name:en": "Houbara bustard",
+        "species:wikidata": "Q290871",
+        "species:wikipedia": "fr:Outarde houbara",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551571
+    },
+    {
+      "id": "4705551572",
+      "name": "Bharal",
+      "lat": 48.8456281,
+      "lon": 2.3605739,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Bharal",
+        "species:wikidata": "Q1004741",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551572
+    },
+    {
+      "id": "4705551573",
+      "name": "Chat de Pallas",
+      "lat": 48.8447297,
+      "lon": 2.3618426,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Chat de Pallas",
+        "name:en": "Pallas's cat",
+        "name:fr": "Chat de Pallas",
+        "species:wikidata": "Q166794",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551573
+    },
+    {
+      "id": "4705551574",
+      "name": "Martre à gorge jaune",
+      "lat": 48.8447668,
+      "lon": 2.362017,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Martre à gorge jaune",
+        "name:en": "Yellow-throated marten",
+        "name:fr": "Martre à gorge jaune",
+        "species:wikidata": "Q220248",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551574
+    },
+    {
+      "id": "4705551575",
+      "name": "Arkal",
+      "lat": 48.8443683,
+      "lon": 2.3597438,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Arkal",
+        "species:wikidata": "Q839513",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551575
+    },
+    {
+      "id": "4705551578",
+      "name": "Nilgaut",
+      "lat": 48.8449237,
+      "lon": 2.3606068,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Nilgaut",
+        "name:en": "Nilgai",
+        "name:fr": "Nilgaut",
+        "species:wikidata": "Q200444",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551578
+    },
+    {
+      "id": "4705551579",
+      "name": "Nandou",
+      "lat": 48.8447013,
+      "lon": 2.3610306,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Nandou",
+        "species:wikidata": "Q19171",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4705551579
+    },
+    {
+      "id": "4755897334",
+      "name": "Versalles",
+      "lat": 48.8324071,
+      "lon": 2.2880076,
+      "category": "attraction",
+      "tags": {
+        "name": "Versalles",
+        "name:fr": "Versalles",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4755897334
+    },
+    {
+      "id": "4784086421",
+      "name": "pont pisserot",
+      "lat": 48.8440867,
+      "lon": 2.4175448,
+      "category": "attraction",
+      "tags": {
+        "name": "pont pisserot",
+        "name:fr": "pont pisserot",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4784086421
+    },
+    {
+      "id": "4790157523",
+      "name": "Pont d'léna",
+      "lat": 48.8597755,
+      "lon": 2.2919945,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Pont d'léna",
+        "name:es": "Puente de Jena",
+        "name:fr": "Pont d'léna",
+        "name:ja": "イエナ橋",
+        "name:zh": "耶拿桥",
+        "tourism": "viewpoint",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 4790157523
+    },
+    {
+      "id": "4816418121",
+      "name": "Sortie des Catacombes",
+      "lat": 48.8295257,
+      "lon": 2.3345327,
+      "category": "attraction",
+      "tags": {
+        "addr:housenumber": "21 bis",
+        "addr:postcode": "75014",
+        "addr:street": "Avenue René Coty",
+        "fee": "no",
+        "name": "Sortie des Catacombes",
+        "name:en": "Catacombs exit",
+        "name:fr": "Sortie des Catacombes",
+        "opening_hours": "Tu-Su 10:00-20:30",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4816418121
+    },
+    {
+      "id": "4844461628",
+      "name": "Montparnasse",
+      "lat": 48.8424217,
+      "lon": 2.3286868,
+      "category": "attraction",
+      "tags": {
+        "name": "Montparnasse",
+        "name:fr": "Montparnasse",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 4844461628
+    },
+    {
+      "id": "4893981921",
+      "name": "Terrass'' Hôtel",
+      "lat": 48.8865996,
+      "lon": 2.3328662,
+      "category": "viewpoint",
+      "tags": {
+        "addr:postcode": "75018",
+        "amenity": "restaurant",
+        "name": "Terrass'' Hôtel",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 4893981921
+    },
+    {
+      "id": "4908819676",
+      "name": "Musée National de l'Histoire de l'Immigration",
+      "lat": 48.8351424,
+      "lon": 2.4093613,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "293",
+        "addr:postcode": "75012",
+        "addr:street": "Avenue Daumesnil",
+        "contact:facebook": "MNHIParis",
+        "contact:twitter": "MNHIParis",
+        "fee": "yes",
+        "name": "Musée National de l'Histoire de l'Immigration",
+        "opening_hours": "Tu-Fr 10:00-17:30; Sa-Su 10:00-19:00",
+        "phone": "+33 1 53 59 58 60",
+        "tourism": "museum",
+        "website": "https://www.histoire-immigration.fr",
+        "wikidata": "Q1094332",
+        "wikipedia": "fr:Musée de l’histoire de l’immigration"
+      },
+      "osm_type": "node",
+      "osm_id": 4908819676
+    },
+    {
+      "id": "5163691221",
+      "name": "Pont Saint-Louis",
+      "lat": 48.8527673,
+      "lon": 2.3527629,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Pont Saint-Louis",
+        "tourism": "viewpoint",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 5163691221
+    },
+    {
+      "id": "5164114322",
+      "name": "Pont Alexandre III",
+      "lat": 48.8637333,
+      "lon": 2.3135623,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Pont Alexandre III",
+        "name:pt": "Ponte Alexandre III",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 5164114322
+    },
+    {
+      "id": "5192389258",
+      "name": "Plaque commémorant la première frappe du canon allemand « Pariser Kanonen », le 23 mars 1918",
+      "lat": 48.8847546,
+      "lon": 2.3708845,
+      "category": "attraction",
+      "tags": {
+        "historic": "memorial",
+        "image": "https://live.staticflickr.com/4078/4932346082_01f671e313_b.jpg",
+        "inscription": "LE 23 MARS 1918 À 7h20 DU MATIN LE PREMIER OBUS DE LA BERTHA EST TOMBÉ DEVANT CET IMMEUBLE",
+        "material": "bronze",
+        "memorial": "plaque",
+        "name": "Plaque commémorant la première frappe du canon allemand « Pariser Kanonen », le 23 mars 1918",
+        "name:de": "Gedenktafel zum Gedenken an den ersten Schlag der „Pariser Kanone“, 23. März 1918",
+        "name:en": "Plaque commemorating the first strike of the \"Paris Gun\", 23ᵗʰ March, 1918",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5192389258
+    },
+    {
+      "id": "5221190419",
+      "name": "Barthélémy",
+      "lat": 48.8544952,
+      "lon": 2.3255993,
+      "category": "attraction",
+      "tags": {
+        "alt_name": "Nicole Barthelemy Fromager",
+        "check_date": "2025-05-01",
+        "name": "Barthélémy",
+        "opening_hours": "Tu-Th 08:30-13:30,15:30-19:15; Fr-Sa 08:30-19:00",
+        "ref:FR:SIREN": "395147267",
+        "ref:FR:SIRET": "39514726700011",
+        "shop": "cheese",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5221190419
+    },
+    {
+      "id": "5304864568",
+      "name": "Musée de la Musique",
+      "lat": 48.8901928,
+      "lon": 2.393712,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "221",
+        "addr:postcode": "75019",
+        "addr:street": "Avenue Jean Jaurès",
+        "check_date": "2025-09-20",
+        "contact:website": "https://philharmoniedeparis.fr/fr/musee-de-la-musique",
+        "fee": "yes",
+        "name": "Musée de la Musique",
+        "name:en": "Museum of Music",
+        "opening_hours": "Tu-Fr 12:00-18:00; Sa,Su 10:00-18:00",
+        "ref:FR:museofile": "M5057",
+        "source": "Ministère de la Culture - Muséofile - 09/2019",
+        "tourism": "museum",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 5304864568
+    },
+    {
+      "id": "5426450579",
+      "name": "Gnomon astronomique",
+      "lat": 48.8512608,
+      "lon": 2.3349582,
+      "category": "attraction",
+      "tags": {
+        "name": "Gnomon astronomique",
+        "tourism": "attraction",
+        "wikidata": "Q5574377",
+        "wikipedia": "fr:Méridienne de l'église Saint-Sulpice"
+      },
+      "osm_type": "node",
+      "osm_id": 5426450579
+    },
+    {
+      "id": "5504182322",
+      "name": "Musée de la psychiatrie et des neurosciences",
+      "lat": 48.8297287,
+      "lon": 2.3400182,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:postcode": "75014",
+        "addr:street": "Rue Cabanis",
+        "email": "musee@mahhsa.fr",
+        "name": "Musée de la psychiatrie et des neurosciences",
+        "official_name": "Musée d’art et d’histoire de l’hôpital Sainte-Anne",
+        "operator": "GHU Paris Psychiatrie & neurosciences",
+        "operator:type": "public",
+        "phone": "+33145658696",
+        "ref:FR:museofile": "M1202",
+        "source": "Ministère de la Culture - Muséofile - 2019-06",
+        "tourism": "museum",
+        "website": "https://musee.mahhsa.fr",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 5504182322
+    },
+    {
+      "id": "5504190026",
+      "name": "Pont du Carroussel",
+      "lat": 48.8592971,
+      "lon": 2.3328879,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Pont du Carrousel",
+        "name": "Pont du Carroussel",
+        "tourism": "attraction",
+        "wikidata": "Q589000"
+      },
+      "osm_type": "node",
+      "osm_id": 5504190026
+    },
+    {
+      "id": "5504204621",
+      "name": "Pont Morland",
+      "lat": 48.8471128,
+      "lon": 2.3659914,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Pont Morland",
+        "name": "Pont Morland",
+        "name:zh": "莫兰桥",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5504204621
+    },
+    {
+      "id": "5504243422",
+      "name": "Angle des rues des Saules et Francœur",
+      "lat": 48.8908314,
+      "lon": 2.3405192,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Rue des Saules",
+        "name": "Angle des rues des Saules et Francœur",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5504243422
+    },
+    {
+      "id": "5504405621",
+      "name": "Rue des Rosiers",
+      "lat": 48.8577892,
+      "lon": 2.3581374,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Rue des Rosiers",
+        "name": "Rue des Rosiers",
+        "tourism": "attraction",
+        "wikidata": "Q3176233",
+        "wikipedia": "fr:Rue des Rosiers (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 5504405621
+    },
+    {
+      "id": "5504419522",
+      "name": "Square de Montsouris",
+      "lat": 48.8236132,
+      "lon": 2.3336268,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Square de Montsouris",
+        "name": "Square de Montsouris",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5504419522
+    },
+    {
+      "id": "5504419523",
+      "name": "Rue Lamarck",
+      "lat": 48.8888739,
+      "lon": 2.3438778,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Rue Lamarck",
+        "name": "Rue Lamarck",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5504419523
+    },
+    {
+      "id": "5504421021",
+      "name": "Rue de l'Abreuvoir",
+      "lat": 48.8882109,
+      "lon": 2.3389711,
+      "category": "attraction",
+      "tags": {
+        "addr:street": "Rue de l'Abreuvoir",
+        "name": "Rue de l'Abreuvoir",
+        "name:zh": "饮水槽街",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5504421021
+    },
+    {
+      "id": "5510786921",
+      "name": "Gare Abandonnée - Ateliers d’Avron",
+      "lat": 48.8535156,
+      "lon": 2.4076479,
+      "category": "attraction",
+      "tags": {
+        "name": "Gare Abandonnée - Ateliers d’Avron",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5510786921
+    },
+    {
+      "id": "5550058515",
+      "name": "Belvédère",
+      "lat": 48.8334937,
+      "lon": 2.3857673,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Belvédère",
+        "source:name": "survey",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 5550058515
+    },
+    {
+      "id": "5597383623",
+      "name": "L'acieroïd",
+      "lat": 48.856368,
+      "lon": 2.4252149,
+      "category": "attraction",
+      "tags": {
+        "name": "L'acieroïd",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5597383623
+    },
+    {
+      "id": "5615809866",
+      "name": "La Petite Alsace",
+      "lat": 48.8278467,
+      "lon": 2.3463423,
+      "category": "attraction",
+      "tags": {
+        "name": "La Petite Alsace",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 5615809866
+    },
+    {
+      "id": "5880925982",
+      "name": "Musée du papillon",
+      "lat": 48.8651689,
+      "lon": 2.4076338,
+      "category": "museum",
+      "tags": {
+        "contact:city": "Paris",
+        "contact:housenumber": "4",
+        "contact:phone": "+33 1 44 87 00 44",
+        "contact:postcode": "75020",
+        "contact:street": "Rue Géo Chavez",
+        "contact:website": "https://www.musee-du-papillon.fr/",
+        "name": "Musée du papillon",
+        "tourism": "museum"
+      },
+      "osm_type": "node",
+      "osm_id": 5880925982
+    },
+    {
+      "id": "6053950795",
+      "name": "Marché aux Timbres",
+      "lat": 48.8687721,
+      "lon": 2.3144686,
+      "category": "attraction",
+      "tags": {
+        "name": "Marché aux Timbres",
+        "name:en": "stamp market",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 6053950795
+    },
+    {
+      "id": "6126650985",
+      "name": "Passerelle Debilly",
+      "lat": 48.8625825,
+      "lon": 2.2969084,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Passerelle Debilly",
+        "tourism": "viewpoint",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 6126650985
+    },
+    {
+      "id": "6139635385",
+      "name": "old Toulouse-Lautrec's studio",
+      "lat": 48.887505,
+      "lon": 2.3332331,
+      "category": "attraction",
+      "tags": {
+        "name": "old Toulouse-Lautrec's studio",
+        "name:en": "old Toulouse-Lautrec's studio",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 6139635385
+    },
+    {
+      "id": "6139648385",
+      "name": "Theo and Jo (Van Gogh bro)",
+      "lat": 48.8802266,
+      "lon": 2.3337623,
+      "category": "attraction",
+      "tags": {
+        "name": "Theo and Jo (Van Gogh bro)",
+        "name:en": "Theo and Jo (Van Gogh bro)",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 6139648385
+    },
+    {
+      "id": "6193948586",
+      "name": "Appartement de Ernest Hemingway",
+      "lat": 48.8448459,
+      "lon": 2.3495962,
+      "category": "attraction",
+      "tags": {
+        "addr:housenumber": "74",
+        "addr:street": "Rue du Cardinal Lemoine",
+        "name": "Appartement de Ernest Hemingway",
+        "name:fr": "Appartement de Ernest Hemingway",
+        "name:zh": "海明威故居",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 6193948586
+    },
+    {
+      "id": "6193953285",
+      "name": "Résidence Rollin",
+      "lat": 48.8448083,
+      "lon": 2.350314,
+      "category": "attraction",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "14",
+        "addr:postcode": "75005",
+        "addr:street": "Rue Rollin",
+        "name": "Résidence Rollin",
+        "name:fr": "Résidence Rollin",
+        "name:zh": "笛卡尔故居",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 6193953285
+    },
+    {
+      "id": "6239517889",
+      "name": "Rue Mouffetard",
+      "lat": 48.8398068,
+      "lon": 2.3498169,
+      "category": "attraction",
+      "tags": {
+        "name": "Rue Mouffetard",
+        "tourism": "attraction",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 6239517889
+    },
+    {
+      "id": "6244621290",
+      "name": "Musée Rodin",
+      "lat": 48.8146963,
+      "lon": 2.2517826,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Meudon",
+        "addr:housenumber": "19",
+        "addr:postcode": "92190",
+        "addr:street": "Avenue Auguste Rodin",
+        "email": "culturel@musee-rodin.fr",
+        "fee": "no",
+        "name": "Musée Rodin",
+        "opening_hours": "Sa-Su 10:00-18:00",
+        "phone": "+33 1 41 14 35 00",
+        "tourism": "museum",
+        "website": "https://www.meudon.musee-rodin.fr",
+        "wikidata": "Q14912870"
+      },
+      "osm_type": "node",
+      "osm_id": 6244621290
+    },
+    {
+      "id": "6260601885",
+      "name": "One Hour",
+      "lat": 48.8558602,
+      "lon": 2.3883293,
+      "category": "attraction",
+      "tags": {
+        "addr:housenumber": "24",
+        "addr:postcode": "75011",
+        "addr:street": "Rue Émile Lepeu",
+        "email": "contact@one-hour.fr",
+        "name": "One Hour",
+        "phone": "+33 972545043",
+        "tourism": "attraction",
+        "website": "https://www.one-hour.fr/"
+      },
+      "osm_type": "node",
+      "osm_id": 6260601885
+    },
+    {
+      "id": "6284208779",
+      "name": "Maison du Patrimoine",
+      "lat": 48.8010978,
+      "lon": 2.2899633,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "13",
+        "addr:street": "Rue de la Gare",
+        "email": "amisdechatillon92@orange.fr",
+        "fee": "no",
+        "name": "Maison du Patrimoine",
+        "opening_hours": "We-Th 14:00-18:00; Fr 14:00-17:00",
+        "operator": "Ville de Châtillon",
+        "operator:type": "public",
+        "phone": "+33146577816",
+        "source": "survey 2019-02",
+        "tourism": "museum",
+        "website": "https://maisondupatrimoine-chatillon92.fr"
+      },
+      "osm_type": "node",
+      "osm_id": 6284208779
+    },
+    {
+      "id": "6318502554",
+      "name": "Le paradis des enfants",
+      "lat": 48.8323777,
+      "lon": 2.3253244,
+      "category": "attraction",
+      "tags": {
+        "attraction": "carousel",
+        "name": "Le paradis des enfants",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 6318502554
+    },
+    {
+      "id": "6447395923",
+      "name": "PILI RATP",
+      "lat": 48.8617098,
+      "lon": 2.3148081,
+      "category": "attraction",
+      "tags": {
+        "name": "PILI RATP",
+        "tourism": "attraction",
+        "wheelchair": "yes",
+        "wikipedia": "fr:Aménagement des stations du métro de Paris#Les plans indicateurs lumineux d’itinéraires"
+      },
+      "osm_type": "node",
+      "osm_id": 6447395923
+    },
+    {
+      "id": "6548929685",
+      "name": "Cité de l'Économie",
+      "lat": 48.8818908,
+      "lon": 2.3106965,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "1",
+        "addr:postcode": "75017",
+        "addr:street": "Place du Général Catroux",
+        "charge": "12 EUR",
+        "description": "Horaires du mardi au dimanche de 10h à 18h le samedi jusqu’à 19h nocturne le premier jeudi du mois jusqu’à 22h (tarification spéciale) Ouverture exceptionnelle les lundis des petites vacances de la zone C, de 10h à 18h Fermé les 1er mai, 25/12 et 01/01",
+        "fee": "yes",
+        "name": "Cité de l'Économie",
+        "official_name": "Cité de l'Économie et de la Monnaie",
+        "opening_hours": "Tu-Fr,Su 10:00-18:00, Sa 10:00-19:00",
+        "operator": "Banque de France",
+        "short_name": "Citeco",
+        "tourism": "museum",
+        "website": "https://www.citeco.fr/",
+        "wikidata": "Q2974758",
+        "wikipedia": "fr:Cité de l'Économie"
+      },
+      "osm_type": "node",
+      "osm_id": 6548929685
+    },
+    {
+      "id": "6687746775",
+      "name": "Maillot",
+      "lat": 48.8773674,
+      "lon": 2.2775542,
+      "category": "attraction",
+      "tags": {
+        "name": "Maillot",
+        "public_transport": "stop_position",
+        "railway": "halt",
+        "tactile_paving": "no",
+        "tourism": "attraction",
+        "train": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 6687746775
+    },
+    {
+      "id": "6688088379",
+      "name": "Sablons",
+      "lat": 48.878026,
+      "lon": 2.2687544,
+      "category": "attraction",
+      "tags": {
+        "name": "Sablons",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "tactile_paving": "no",
+        "tourism": "attraction",
+        "train": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 6688088379
+    },
+    {
+      "id": "6860970815",
+      "name": "Le Musée du Fumeur",
+      "lat": 48.8586455,
+      "lon": 2.382222,
+      "category": "museum",
+      "tags": {
+        "check_date": "2024-09-13",
+        "fee": "yes",
+        "name": "Le Musée du Fumeur",
+        "opening_hours": "Mo-Sa 12:30-19:30",
+        "phone": "+33146590551",
+        "shop": "tobacco",
+        "tourism": "museum",
+        "website": "https://www.museedufumeur.net/",
+        "wheelchair": "limited",
+        "wikidata": "Q3330353"
+      },
+      "osm_type": "node",
+      "osm_id": 6860970815
+    },
+    {
+      "id": "7064900146",
+      "name": "History Group Store",
+      "lat": 48.8579648,
+      "lon": 2.2993451,
+      "category": "attraction",
+      "tags": {
+        "name": "History Group Store",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 7064900146
+    },
+    {
+      "id": "7243243931",
+      "name": "Musée du flipper",
+      "lat": 48.8973362,
+      "lon": 2.3467198,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "141",
+        "addr:postcode": "75018",
+        "addr:street": "Rue du Mont Cenis",
+        "contact:facebook": "https://www.facebook.com/ParisPinballMuseum",
+        "email": "pinballmuseumparis@wanadoo.fr",
+        "fee": "yes",
+        "museum": "history",
+        "name": "Musée du flipper",
+        "name:en": "Paris Pinball Museum",
+        "official_name": "Musée historique du flipper",
+        "opening_hours": "Sa-Su 14:30",
+        "operator:type": "private",
+        "phone": "+33 1 42 59 95 38",
+        "tourism": "museum",
+        "website": "http://pinball-gallery.com"
+      },
+      "osm_type": "node",
+      "osm_id": 7243243931
+    },
+    {
+      "id": "7552537853",
+      "name": "Musée de la Magie",
+      "lat": 48.8531207,
+      "lon": 2.361167,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "11",
+        "addr:street": "Rue Saint-Paul",
+        "alt_name": "Académie de Magie",
+        "check_date": "2024-01-23",
+        "level": "0",
+        "name": "Musée de la Magie",
+        "tourism": "museum",
+        "website": "http://www.museedelamagie.com",
+        "wikidata": "Q3329918",
+        "wikipedia": "fr:Musée de la Magie"
+      },
+      "osm_type": "node",
+      "osm_id": 7552537853
+    },
+    {
+      "id": "7693067994",
+      "name": "Théâtre de Verdure",
+      "lat": 48.877012,
+      "lon": 2.2429323,
+      "category": "park",
+      "tags": {
+        "addr:city": "Puteaux",
+        "leisure": "park",
+        "name": "Théâtre de Verdure"
+      },
+      "osm_type": "node",
+      "osm_id": 7693067994
+    },
+    {
+      "id": "7883928585",
+      "name": "Notre Dame",
+      "lat": 48.8532381,
+      "lon": 2.3470464,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Notre Dame",
+        "name:en": "Notre Dame",
+        "tourism": "viewpoint",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 7883928585
+    },
+    {
+      "id": "8100021822",
+      "name": "Mundolingua",
+      "lat": 48.8501854,
+      "lon": 2.3346494,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:street": "Rue Servandoni",
+        "fee": "no",
+        "museum": "language",
+        "name": "Mundolingua",
+        "tourism": "museum",
+        "website": "https://www.mundolingua.org",
+        "wikidata": "Q24931083"
+      },
+      "osm_type": "node",
+      "osm_id": 8100021822
+    },
+    {
+      "id": "8101192510",
+      "name": "Little Villette",
+      "lat": 48.8906392,
+      "lon": 2.3898159,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "221",
+        "addr:postcode": "75019",
+        "addr:street": "Avenue Jean Jaurès",
+        "check_date:opening_hours": "2025-06-29",
+        "contact:website": "https://lavillette.com/hub/little-villette",
+        "fee": "no",
+        "name": "Little Villette",
+        "opening_hours": "Sa 14:30-18:30; Su 14:30-18:30",
+        "tourism": "museum"
+      },
+      "osm_type": "node",
+      "osm_id": 8101192510
+    },
+    {
+      "id": "8555209092",
+      "name": "Musée de l'illusion",
+      "lat": 48.863307,
+      "lon": 2.3499796,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "98",
+        "addr:postcode": "75001",
+        "addr:street": "Rue Saint-Denis",
+        "check_date": "2025-09-17",
+        "email": "info@museedelillusion.fr",
+        "fee": "yes",
+        "museum": "art",
+        "name": "Musée de l'illusion",
+        "official_name": "Musée de l'illusion Paris",
+        "opening_hours": "Mo-We,Su 10:00-21:00; Th-Sa 10:00-22:00",
+        "phone": "+33 9 73 67 01 27",
+        "tourism": "museum",
+        "website": "https://museedelillusion.fr",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 8555209092
+    },
+    {
+      "id": "8598711605",
+      "name": "cour du Bon conseil",
+      "lat": 48.8488403,
+      "lon": 2.3080453,
+      "category": "park",
+      "tags": {
+        "leisure": "park",
+        "name": "cour du Bon conseil"
+      },
+      "osm_type": "node",
+      "osm_id": 8598711605
+    },
+    {
+      "id": "8609870337",
+      "name": "Les Choux de Créteil",
+      "lat": 48.7846947,
+      "lon": 2.4455847,
+      "category": "attraction",
+      "tags": {
+        "architect": "Gérard Grandval",
+        "name": "Les Choux de Créteil",
+        "tourism": "attraction",
+        "wikidata": "Q3221329",
+        "wikipedia": "en:Choux de Créteil"
+      },
+      "osm_type": "node",
+      "osm_id": 8609870337
+    },
+    {
+      "id": "8733838013",
+      "name": "Observatoire de la Butte aux Papillons",
+      "lat": 48.8564162,
+      "lon": 2.4531789,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Observatoire de la Butte aux Papillons",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 8733838013
+    },
+    {
+      "id": "8733838014",
+      "name": "Observatoire des Pâtres",
+      "lat": 48.857554,
+      "lon": 2.454002,
+      "category": "viewpoint",
+      "tags": {
+        "name": "Observatoire des Pâtres",
+        "tourism": "viewpoint"
+      },
+      "osm_type": "node",
+      "osm_id": 8733838014
+    },
+    {
+      "id": "8960507017",
+      "name": "Rivoli 59",
+      "lat": 48.8592267,
+      "lon": 2.3456573,
+      "category": "attraction",
+      "tags": {
+        "check_date": "2024-04-05",
+        "name": "Rivoli 59",
+        "tourism": "attraction",
+        "wheelchair": "limited"
+      },
+      "osm_type": "node",
+      "osm_id": 8960507017
+    },
+    {
+      "id": "9212188092",
+      "name": "Fondation Azzedine Alaïa",
+      "lat": 48.8575225,
+      "lon": 2.3550725,
+      "category": "museum",
+      "tags": {
+        "changing_table": "no",
+        "museum": "art",
+        "name": "Fondation Azzedine Alaïa",
+        "toilets": "no",
+        "tourism": "museum",
+        "website": "https://fondationazzedinealaia.org",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 9212188092
+    },
+    {
+      "id": "9220884629",
+      "name": "Jardin Espérance",
+      "lat": 48.9055057,
+      "lon": 2.3856873,
+      "category": "park",
+      "tags": {
+        "addr:city": "Aubervilliers",
+        "addr:housenumber": "39",
+        "addr:postcode": "93300",
+        "addr:street": "Rue des Écoles",
+        "leisure": "park",
+        "name": "Jardin Espérance",
+        "operator": "Vergers Urbains"
+      },
+      "osm_type": "node",
+      "osm_id": 9220884629
+    },
+    {
+      "id": "9386410836",
+      "name": "Magic mirror",
+      "lat": 48.8327962,
+      "lon": 2.3881581,
+      "category": "attraction",
+      "tags": {
+        "changing_table": "no",
+        "fee": "yes",
+        "name": "Magic mirror",
+        "toilets": "no",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 9386410836
+    },
+    {
+      "id": "9610301944",
+      "name": "The Walled Off Hotel",
+      "lat": 48.8746674,
+      "lon": 2.3416609,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "44",
+        "addr:street": "Rue du Faubourg Montmartre",
+        "contact:phone": "+33 1 87 04 19 63",
+        "fee": "yes",
+        "name": "The Walled Off Hotel",
+        "note": "Ce n'est pas un hôtel mais un musée",
+        "short_name": "The Walled Off",
+        "tourism": "museum",
+        "website": "https://www.walledoffhotel.paris"
+      },
+      "osm_type": "node",
+      "osm_id": 9610301944
+    },
+    {
+      "id": "9610343418",
+      "name": "Musée Banksy",
+      "lat": 48.8746285,
+      "lon": 2.3417156,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "44",
+        "addr:street": "Rue du Faubourg Montmartre",
+        "check_date": "2024-09-06",
+        "fee": "yes",
+        "museum": "art",
+        "name": "Musée Banksy",
+        "name:en": "The world of Banksy",
+        "opening_hours": "Mo-Fr 12:00-20:15, Sa 10:00-20:15, Su 10:00-18:15",
+        "phone": "+33 1 82 83 28 55",
+        "ref:FR:SIREN": "805397726",
+        "ref:FR:SIRET": "80539772600037",
+        "ref:vatin": "FR14805397726",
+        "subject": "Q133600",
+        "tourism": "museum",
+        "website": "https://museebanksy.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q126281470"
+      },
+      "osm_type": "node",
+      "osm_id": 9610343418
+    },
+    {
+      "id": "9793127612",
+      "name": "Europa Expérience",
+      "lat": 48.8707339,
+      "lon": 2.3258194,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "28",
+        "addr:street": "Place de la Madeleine",
+        "check_date": "2025-11-13",
+        "fee": "no",
+        "name": "Europa Expérience",
+        "official_name": "Europa Expérience Paris",
+        "opening_hours": "We-Mo 10:00-18:00",
+        "operator_type": "public",
+        "tourism": "museum",
+        "website": "https://visiting.europarl.europa.eu/fr/visitor-offer/other-locations/europa-experience/paris",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 9793127612
+    },
+    {
+      "id": "10073581805",
+      "name": "Square des moineaux",
+      "lat": 48.8539643,
+      "lon": 2.4373041,
+      "category": "park",
+      "tags": {
+        "addr:city": "Montreuil",
+        "addr:housenumber": "58",
+        "addr:postcode": "93100",
+        "addr:street": "Rue de la Fédération",
+        "leisure": "park",
+        "name": "Square des moineaux"
+      },
+      "osm_type": "node",
+      "osm_id": 10073581805
+    },
+    {
+      "id": "10745189106",
+      "name": "Jacques Offenbach",
+      "lat": 48.8894063,
+      "lon": 2.3290814,
+      "category": "attraction",
+      "tags": {
+        "buried:wikidata": "Q41555",
+        "historic": "tomb",
+        "name": "Jacques Offenbach",
+        "name:de": "Jacques Offenbach",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 10745189106
+    },
+    {
+      "id": "10844713782",
+      "name": "Pendule de Foucault",
+      "lat": 48.8461929,
+      "lon": 2.3461361,
+      "category": "attraction",
+      "tags": {
+        "indoor": "yes",
+        "name": "Pendule de Foucault",
+        "tourism": "attraction",
+        "wheelchair": "yes",
+        "wikidata": "Q178841",
+        "wikipedia": "fr:Pendule de Foucault"
+      },
+      "osm_type": "node",
+      "osm_id": 10844713782
+    },
+    {
+      "id": "10844713783",
+      "name": "Pendule de Foucault",
+      "lat": 48.8659656,
+      "lon": 2.3550493,
+      "category": "attraction",
+      "tags": {
+        "name": "Pendule de Foucault",
+        "tourism": "attraction",
+        "wikidata": "Q178841",
+        "wikipedia": "fr:Pendule de Foucault"
+      },
+      "osm_type": "node",
+      "osm_id": 10844713783
+    },
+    {
+      "id": "10941387207",
+      "name": "Grand Palais immersif",
+      "lat": 48.8512072,
+      "lon": 2.3704445,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "110",
+        "addr:street": "Rue de Lyon",
+        "fee": "yes",
+        "museum": "art",
+        "name": "Grand Palais immersif",
+        "opening_hours": "Mo-Su 10:00-19:00",
+        "operator": "Réunion des musées nationaux – Grand Palais",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:wheelchair": "designated",
+        "tourism": "museum",
+        "website": "https://grandpalais-immersif.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q125729763"
+      },
+      "osm_type": "node",
+      "osm_id": 10941387207
+    },
+    {
+      "id": "10951534609",
+      "name": "Jardin des papillons",
+      "lat": 48.8396348,
+      "lon": 2.4425604,
+      "category": "attraction",
+      "tags": {
+        "name": "Jardin des papillons",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 10951534609
+    },
+    {
+      "id": "11077424018",
+      "name": "Rex Studio",
+      "lat": 48.8705976,
+      "lon": 2.3472734,
+      "category": "attraction",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "5",
+        "addr:postcode": "75002",
+        "addr:street": "Boulevard Poissonnière",
+        "contact:website": "https://www.legrandrex.com/rexstudios",
+        "name": "Rex Studio",
+        "operator": "Le Grand Rex",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 11077424018
+    },
+    {
+      "id": "11081169654",
+      "name": "Maison Gainsbourg",
+      "lat": 48.8574457,
+      "lon": 2.3311429,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "14",
+        "addr:street": "Rue de Verneuil",
+        "fee": "yes",
+        "museum": "person",
+        "name": "Maison Gainsbourg",
+        "start_date": "2023-09-20",
+        "tourism": "museum",
+        "website": "https://www.maisongainsbourg.fr",
+        "wikidata": "Q59680518",
+        "wikipedia": "fr:Maison Gainsbourg"
+      },
+      "osm_type": "node",
+      "osm_id": 11081169654
+    },
+    {
+      "id": "11102867807",
+      "name": "Maison Traditionnelle Japonaise",
+      "lat": 48.8664875,
+      "lon": 2.2940497,
+      "category": "attraction",
+      "tags": {
+        "access": "private",
+        "name": "Maison Traditionnelle Japonaise",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11102867807
+    },
+    {
+      "id": "11126996661",
+      "name": "Paradox Museum",
+      "lat": 48.8712146,
+      "lon": 2.3344291,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "30",
+        "addr:street": "Boulevard des Italiens",
+        "check_date": "2025-10-17",
+        "fee": "yes",
+        "name": "Paradox Museum",
+        "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-21:00",
+        "tourism": "museum",
+        "website": "https://www.paradoxmuseumparis.com"
+      },
+      "osm_type": "node",
+      "osm_id": 11126996661
+    },
+    {
+      "id": "11148144370",
+      "name": "Musée des égouts",
+      "lat": 48.8626334,
+      "lon": 2.3025814,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:postcode": "75007",
+        "addr:street": "Esplanade Habib Bourguiba",
+        "description": "Une exposition permanente revisitée, de nouvelles activités, des ateliers pédagogiques ... C’est un Musée des Égouts de Paris flambant neuf qui rouvre ses portes en 2021.",
+        "email": "musee-des-egouts@paris.fr",
+        "fee": "yes",
+        "name": "Musée des égouts",
+        "name:zh": "巴黎下水道博物馆",
+        "nohousenumber": "yes",
+        "opening_hours": "Tu-Su 10:00-17:00; Dec 25,Jan 01-Jan 15 closed",
+        "operator": "Mairie de Paris",
+        "operator:type": "public",
+        "phone": "+33 1 53 68 27 84",
+        "tourism": "museum",
+        "website": "https://musee-egouts.paris.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q2654419"
+      },
+      "osm_type": "node",
+      "osm_id": 11148144370
+    },
+    {
+      "id": "11209951498",
+      "name": "Musée social",
+      "lat": 48.8578592,
+      "lon": 2.321811,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "5",
+        "addr:postcode": "75007",
+        "addr:street": "Rue Las Cases",
+        "email": "cedias@cedias.org",
+        "name": "Musée social",
+        "official_name": "Cédias - Musée social",
+        "opening_hours": "Mo-Th 09:00-12:00, 14:00-18:00; Fr 09:00-12:00, 14:00-17:00",
+        "phone": "+33 1 45 51 99 51",
+        "tourism": "museum",
+        "website": "https://www.cedias.org/",
+        "wikidata": "Q3330804",
+        "wikipedia": "fr:Musée social"
+      },
+      "osm_type": "node",
+      "osm_id": 11209951498
+    },
+    {
+      "id": "11229782554",
+      "name": "Maison Poincaré",
+      "lat": 48.8441489,
+      "lon": 2.3439751,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "11",
+        "addr:postcode": "75005",
+        "addr:street": "Rue Pierre et Marie Curie",
+        "fee": "no",
+        "museum": "science",
+        "name": "Maison Poincaré",
+        "operator": "Institut Henri Poincaré",
+        "operator:type": "public",
+        "tourism": "museum",
+        "website": "https://www.ihp.fr/fr/musee-maison-poincare"
+      },
+      "osm_type": "node",
+      "osm_id": 11229782554
+    },
+    {
+      "id": "11259580512",
+      "name": "Musée Curie",
+      "lat": 48.8442383,
+      "lon": 2.3447906,
+      "category": "museum",
+      "tags": {
+        "fee": "no",
+        "name": "Musée Curie",
+        "name:etymology:wikidata": "Q7186;Q37463",
+        "opening_hours": "We-Sa 13:00-17:00",
+        "phone": "+33156245533",
+        "tourism": "museum",
+        "website": "https://musee.curie.fr/",
+        "wikidata": "Q589336",
+        "wikipedia": "fr:Musée Curie"
+      },
+      "osm_type": "node",
+      "osm_id": 11259580512
+    },
+    {
+      "id": "11586646324",
+      "name": "Tombeau de Napoleon Ier",
+      "lat": 48.855027,
+      "lon": 2.3125378,
+      "category": "attraction",
+      "tags": {
+        "historic": "memorial",
+        "level": "-1",
+        "name": "Tombeau de Napoleon Ier",
+        "name:ar": "قبر نابليون",
+        "name:en": "Tomb of Napoleon",
+        "tourism": "attraction",
+        "wikidata": "Q59210966"
+      },
+      "osm_type": "node",
+      "osm_id": 11586646324
+    },
+    {
+      "id": "11627285426",
+      "name": "Animaponey",
+      "lat": 48.8783161,
+      "lon": 2.3098907,
+      "category": "attraction",
+      "tags": {
+        "description": "tour de poney pour enfants",
+        "name": "Animaponey",
+        "operator": "Centre Equestre-Poney-Club de Rambouillet",
+        "permanent": "no",
+        "tourism": "attraction",
+        "website": "https://animaponey.com/"
+      },
+      "osm_type": "node",
+      "osm_id": 11627285426
+    },
+    {
+      "id": "11684342542",
+      "name": "Voiture RATP",
+      "lat": 48.8428105,
+      "lon": 2.3720181,
+      "category": "attraction",
+      "tags": {
+        "level": "0",
+        "name": "Voiture RATP",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11684342542
+    },
+    {
+      "id": "11733634750",
+      "name": "Ancienne Légation de Lituanie (1925-40)",
+      "lat": 48.8827946,
+      "lon": 2.3111548,
+      "category": "attraction",
+      "tags": {
+        "name": "Ancienne Légation de Lituanie (1925-40)",
+        "name:en": "Former Lithuanian Legation (1925-40)",
+        "name:fr": "Ancienne Légation de Lituanie  (1925-40)",
+        "name:pl": "Dawne poselstwo Republiki Litewskiej (1925-40)",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11733634750
+    },
+    {
+      "id": "11734681980",
+      "name": "Suricate",
+      "lat": 48.8333918,
+      "lon": 2.4191471,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Suricate",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681980
+    },
+    {
+      "id": "11734681981",
+      "name": "Pécari",
+      "lat": 48.833814,
+      "lon": 2.4174714,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Pécari",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681981
+    },
+    {
+      "id": "11734681983",
+      "name": "Ouistiti",
+      "lat": 48.8331903,
+      "lon": 2.4170601,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Ouistiti",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681983
+    },
+    {
+      "id": "11734681984",
+      "name": "Nandou de Darwin",
+      "lat": 48.832124,
+      "lon": 2.4167573,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Nandou de Darwin",
+        "name:nl": "Darwins nandoe",
+        "species:wikidata": "Q733120",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681984
+    },
+    {
+      "id": "11734681985",
+      "name": "Gazelle de Mhorr",
+      "lat": 48.8327389,
+      "lon": 2.4183429,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Gazelle de Mhorr",
+        "name:en": "Greater kudu",
+        "name:nl": "Grote kudu",
+        "species:wikidata": "Q139487",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681985
+    },
+    {
+      "id": "11734681986",
+      "name": "Hippotrague",
+      "lat": 48.8316359,
+      "lon": 2.4195937,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Hippotrague",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681986
+    },
+    {
+      "id": "11734681987",
+      "name": "Aquarium",
+      "lat": 48.8333192,
+      "lon": 2.4165249,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Aquarium",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681987
+    },
+    {
+      "id": "11734681988",
+      "name": "Caméléon",
+      "lat": 48.8334197,
+      "lon": 2.4165534,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Caméléon",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681988
+    },
+    {
+      "id": "11734681989",
+      "name": "Lamantin",
+      "lat": 48.833401,
+      "lon": 2.4169031,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Lamantin",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681989
+    },
+    {
+      "id": "11734681990",
+      "name": "Serpents",
+      "lat": 48.8336079,
+      "lon": 2.4172073,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Serpents",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681990
+    },
+    {
+      "id": "11734681992",
+      "name": "Fourmi",
+      "lat": 48.8336574,
+      "lon": 2.4169327,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Fourmi",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734681992
+    },
+    {
+      "id": "11734703759",
+      "name": "Lémuriens",
+      "lat": 48.8332408,
+      "lon": 2.4158162,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Lémuriens",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 11734703759
+    },
+    {
+      "id": "11951514275",
+      "name": "Repère de crue 1910",
+      "lat": 48.8429972,
+      "lon": 2.2794193,
+      "category": "attraction",
+      "tags": {
+        "flood_date": "1910-01-28",
+        "high_water:waterway": "Seine",
+        "highwater_mark:type": "official_highest",
+        "historic": "highwater_mark",
+        "inscription": "1910 plus hautes eaux connues Seine",
+        "location": "outdoor",
+        "name": "Repère de crue 1910",
+        "support": "wall_mounted",
+        "tourism": "attraction",
+        "wikimedia_commons": "File:Repere_de_crue_1910.jpg"
+      },
+      "osm_type": "node",
+      "osm_id": 11951514275
+    },
+    {
+      "id": "11975430068",
+      "name": "Église Saint Antoine",
+      "lat": 48.8486784,
+      "lon": 2.3742707,
+      "category": "attraction",
+      "tags": {
+        "flood_date": "1910-01-28",
+        "high_water:waterway": "Seine",
+        "historic": "highwater_mark",
+        "inscription": "Crue Janvier 1910",
+        "location": "outdoor",
+        "memorial": "plaque",
+        "name": "Église Saint Antoine",
+        "support": "wall_mounted",
+        "tourism": "attraction",
+        "wikimedia_commons": "File:Repère de Crue 1910 - Eglise des Quinze-Vingt.jpg"
+      },
+      "osm_type": "node",
+      "osm_id": 11975430068
+    },
+    {
+      "id": "12127746270",
+      "name": "La Maison Elysée",
+      "lat": 48.8708455,
+      "lon": 2.3170121,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "88",
+        "addr:street": "Rue du Faubourg Saint-Honoré",
+        "museum": "local",
+        "name": "La Maison Elysée",
+        "opening_hours": "Tu-Sa 11:00-18:30",
+        "tourism": "museum",
+        "website": "https://www.elysee.fr/maison-elysee.fr"
+      },
+      "osm_type": "node",
+      "osm_id": 12127746270
+    },
+    {
+      "id": "12139277959",
+      "name": "Musée du Parfum Fragonard",
+      "lat": 48.8715287,
+      "lon": 2.330216,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "9",
+        "addr:street": "Rue Scribe",
+        "alt_name": "Musée des Capucines",
+        "check_date": "2025-11-13",
+        "fee": "no",
+        "name": "Musée du Parfum Fragonard",
+        "opening_hours": "Mo-Sa 09:00-17:30; Su 09:00-17:00",
+        "phone": "+33 1 47 42 04 56",
+        "tourism": "museum",
+        "website": "https://musee-parfum-paris.fragonard.com/le-musee",
+        "wikidata": "Q4820646",
+        "wikipedia": "fr:Musée du Parfum (Paris)"
+      },
+      "osm_type": "node",
+      "osm_id": 12139277959
+    },
+    {
+      "id": "12272813918",
+      "name": "Musée français de la radiologie et de l'imagerie médicale",
+      "lat": 48.8242959,
+      "lon": 2.3481253,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "47",
+        "addr:postcode": "75013",
+        "addr:street": "Rue de la Colonie",
+        "email": "sfr@sfradiologie.org",
+        "name": "Musée français de la radiologie et de l'imagerie médicale",
+        "operator": "Société Française de Radiologie",
+        "phone": "+33 1 53 59 59 69",
+        "tourism": "museum",
+        "website": "https://www.radiologie.fr/musee-radiologie",
+        "wikidata": "Q135684893"
+      },
+      "osm_type": "node",
+      "osm_id": 12272813918
+    },
+    {
+      "id": "12424734601",
+      "name": "Musée Méliès",
+      "lat": 48.8368258,
+      "lon": 2.3823836,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "51",
+        "addr:street": "Rue de Bercy",
+        "check_date": "2025-09-26",
+        "fee": "yes",
+        "name": "Musée Méliès",
+        "tourism": "museum",
+        "website": "https://www.cinematheque.fr/musee-melies-la-magie-du-cinema.html"
+      },
+      "osm_type": "node",
+      "osm_id": 12424734601
+    },
+    {
+      "id": "12424857994",
+      "name": "Musée de l'Arc de Triomphe",
+      "lat": 48.8739094,
+      "lon": 2.2952454,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:postcode": "75008",
+        "addr:street": "Place Charles de Gaulle",
+        "fee": "yes",
+        "fixme": "à positionner plus précisément dans l'arc de Triomphe",
+        "name": "Musée de l'Arc de Triomphe",
+        "name:ar": "متحف قوس النصر",
+        "name:en": "Museum of the Triumphal Arch",
+        "nohousenumber": "yes",
+        "tourism": "museum",
+        "website": "https://www.paris-arc-de-triomphe.fr",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 12424857994
+    },
+    {
+      "id": "12424871812",
+      "name": "Salle des traditions de la Garde républicaine",
+      "lat": 48.8513463,
+      "lon": 2.3638643,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "18",
+        "addr:street": "Boulevard Henri IV",
+        "name": "Salle des traditions de la Garde républicaine",
+        "tourism": "museum",
+        "website": "https://www.gendarmerie.interieur.gouv.fr"
+      },
+      "osm_type": "node",
+      "osm_id": 12424871812
+    },
+    {
+      "id": "12424873849",
+      "name": "Maison d'Auguste Comte",
+      "lat": 48.851041,
+      "lon": 2.3393342,
+      "category": "museum",
+      "tags": {
+        "fee": "yes",
+        "name": "Maison d'Auguste Comte",
+        "tourism": "museum",
+        "website": "https://augustecomte.org/"
+      },
+      "osm_type": "node",
+      "osm_id": 12424873849
+    },
+    {
+      "id": "12529997517",
+      "name": "Mémorial du bombardement de Paris du 20 janvier 1918 et de la libération de Paris le 15 août 1944",
+      "lat": 48.8455769,
+      "lon": 2.3396519,
+      "category": "attraction",
+      "tags": {
+        "direction": "110",
+        "historic": "memorial",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Plaque_Bombardements_allemands_1918%2C_81_boulevard_Saint-Michel%2C_Paris_5.jpg/1280px-Plaque_Bombardements_allemands_1918%2C_81_boulevard_Saint-Michel%2C_Paris_5.jpg",
+        "inscription": "BOMBARDEMENT DE PARIS 20 JANVIER1918 COMBATS DE LA LIBERATION DE PARIS 15 AOUT 1944",
+        "material": "stone",
+        "memorial": "plaque",
+        "name": "Mémorial du bombardement de Paris du 20 janvier 1918 et de la libération de Paris le 15 août 1944",
+        "name:de": "Denkmal für die Bombardierung von Paris am 20 Januar 1918 und die Befreiung von Paris am 15 August 1944",
+        "name:en": "Memorial to the 20 January 1918 Bombardment of Paris and the Liberation of Paris, 15 August 1944",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 12529997517
+    },
+    {
+      "id": "12565341501",
+      "name": "Le Donjon - Escape The Room",
+      "lat": 48.8674366,
+      "lon": 2.3641835,
+      "category": "attraction",
+      "tags": {
+        "addr:postcode": "75011",
+        "addr:street": "Place de la République",
+        "name": "Le Donjon - Escape The Room",
+        "opening_hours": "Mo-Su 09:30-00:30",
+        "phone": "+33 1 87 65 33 66",
+        "tourism": "attraction",
+        "website": "https://ledonjon.fr/"
+      },
+      "osm_type": "node",
+      "osm_id": 12565341501
+    },
+    {
+      "id": "12628923043",
+      "name": "Square",
+      "lat": 48.8774594,
+      "lon": 2.4567045,
+      "category": "park",
+      "tags": {
+        "leisure": "park",
+        "name": "Square"
+      },
+      "osm_type": "node",
+      "osm_id": 12628923043
+    },
+    {
+      "id": "12717907542",
+      "name": "Alley Concept Street",
+      "lat": 48.8857206,
+      "lon": 2.3385525,
+      "category": "attraction",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:postcode": "75018",
+        "name": "Alley Concept Street",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 12717907542
+    },
+    {
+      "id": "12770227249",
+      "name": "Musée national Jean-Jacques Henner",
+      "lat": 48.8830349,
+      "lon": 2.3076969,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "43",
+        "addr:street": "Avenue de Villiers",
+        "fee": "yes",
+        "name": "Musée national Jean-Jacques Henner",
+        "official_name": "Musée Jean-Jacques Henner",
+        "opening_hours": "We-Mo,PH 11:00-18:00",
+        "phone": "+33 1 47 63 42 73",
+        "ref:FR:museofile": "M5039",
+        "tourism": "museum",
+        "website": "https://musee-henner.fr",
+        "wheelchair": "yes",
+        "wikidata": "Q1955698",
+        "wikimedia_commons": "File:Henner museum facade.jpg",
+        "wikipedia": "fr:Musée national Jean-Jacques Henner"
+      },
+      "osm_type": "node",
+      "osm_id": 12770227249
+    },
+    {
+      "id": "12977566999",
+      "name": "Musée de la Légion d'Honneur et des Ordres de Chevalerie",
+      "lat": 48.8602946,
+      "lon": 2.3247235,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Rue de la Légion d'Honneur",
+        "fax": "+33 1 40 62 84 96",
+        "fee": "no",
+        "museum": "history",
+        "museum_type": "national",
+        "name": "Musée de la Légion d'Honneur et des Ordres de Chevalerie",
+        "name:ru": "Музей Почетного легиона и рыцарских орденов",
+        "name:zh": "荣誉军团博物馆",
+        "official_name": "Musée national de la Légion d'Honneur et des Ordres de Chevalerie",
+        "opening_hours": "We-Su 13:00-18:00; Jan 01,May 01,Aug 15,Nov 01,Dec 25 off",
+        "phone": "+33 1 40 62 84 25",
+        "ref:FR:museofile": "M5059",
+        "source": "Ministère de la Culture - Muséofile - 11/2020",
+        "tourism": "museum",
+        "website": "https://www.legiondhonneur.fr/fr",
+        "wikidata": "Q3329915",
+        "wikipedia": "fr:Musée de la Légion d'honneur"
+      },
+      "osm_type": "node",
+      "osm_id": 12977566999
+    },
+    {
+      "id": "13015583493",
+      "name": "Phono Museum",
+      "lat": 48.8820921,
+      "lon": 2.3413277,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "53",
+        "addr:postcode": "75009",
+        "addr:street": "Boulevard de Rochechouart",
+        "email": "phonomp@gmail.com",
+        "fee": "yes",
+        "museum": "technology,history",
+        "name": "Phono Museum",
+        "note": "La grande aventure du son enregistré : histoire sonore de 1857 à nos jours",
+        "opening_hours": "Th-Su 14:00-18:00",
+        "phone": "+33 680615937",
+        "source": "survey 09/2018",
+        "subject": "phonograph",
+        "tourism": "museum",
+        "website": "https://phonomuseum.fr"
+      },
+      "osm_type": "node",
+      "osm_id": 13015583493
+    },
+    {
+      "id": "13020383327",
+      "name": "Musée Hector Guimard",
+      "lat": 48.8506221,
+      "lon": 2.2708181,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "60",
+        "addr:postcode": "75016",
+        "addr:street": "Rue Jean de la Fontaine",
+        "name": "Musée Hector Guimard",
+        "opening_date": "2027",
+        "proposed:tourism": "museum",
+        "source": "https://www.lemonde.fr/culture/article/2025/06/25/l-hotel-mezzara-a-paris-va-devenir-le-musee-guimard_6615757_3246.html",
+        "tourism": "museum"
+      },
+      "osm_type": "node",
+      "osm_id": 13020383327
+    },
+    {
+      "id": "13081265277",
+      "name": "Pagoda Paris",
+      "lat": 48.8766896,
+      "lon": 2.3076952,
+      "category": "museum",
+      "tags": {
+        "addr:housenumber": "48",
+        "addr:street": "Rue de Courcelles",
+        "contact:housenumber": "48",
+        "contact:street": "Rue de Courcelles",
+        "museum": "art",
+        "name": "Pagoda Paris",
+        "operator": "CTLoo & Cie",
+        "operator:type": "private",
+        "phone": "+33 1 45 61 06 93",
+        "source:architect": "data.gouv.fr:Ministère de la culture et de la communication - 05/2016",
+        "tourism": "museum",
+        "website": "http://www.pagodaparis.com/",
+        "wheelchair": "no"
+      },
+      "osm_type": "node",
+      "osm_id": 13081265277
+    },
+    {
+      "id": "13093313338",
+      "name": "Plaque commémorative du bombardement de Paris par l'avions allemands, le 30 janvier 1918",
+      "lat": 48.8456575,
+      "lon": 2.3401335,
+      "category": "attraction",
+      "tags": {
+        "direction": "290",
+        "historic": "memorial",
+        "inscription": "30 JANVIER 1918\nBOMBARDEMENT PAR AVIONS ALLEMEANDS",
+        "material": "stone",
+        "memorial": "plaque",
+        "name": "Plaque commémorative du bombardement de Paris par l'avions allemands, le 30 janvier 1918",
+        "name:de": "Gedenktafel zur Erinnerung an die Bombardierung von Paris durch deutsche Flugzeuge am 30. Januar 1918",
+        "name:en": "Plaque commemorating the bombing of Paris by German aircraft on January 30, 1918",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13093313338
+    },
+    {
+      "id": "13093906614",
+      "name": "Plaque commémorant le bombardement du allemand «  canons parisiens » le 12 avril 1918",
+      "lat": 48.8555965,
+      "lon": 2.3599315,
+      "category": "attraction",
+      "tags": {
+        "direction": "196",
+        "historic": "memorial",
+        "inscription": "BOMBARDEMENT DU 12 AVRIL 1918\nTORPILLES ALLEMANDES\n27 MORTS - 72 BLESSÉS",
+        "material": "brass",
+        "memorial": "plaque",
+        "name": "Plaque commémorant le bombardement du allemand «  canons parisiens » le 12 avril 1918",
+        "name:de": "Gedenktafel zum Gedenken an den Beschuss der deutschen „Pariser Kanone“ am 12. April 1918",
+        "name:en": "Plaque commemorating the bombardment of the German \"Paris Gun\" on April 12, 1918",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13093906614
+    },
+    {
+      "id": "13107824309",
+      "name": "Espace Krajcberg",
+      "lat": 48.84353,
+      "lon": 2.3216046,
+      "category": "museum",
+      "tags": {
+        "name": "Espace Krajcberg",
+        "opening_hours": "Tu-Sa 14:00-18:00",
+        "tourism": "museum",
+        "website": "https://www.espacekrajcberg.fr/"
+      },
+      "osm_type": "node",
+      "osm_id": 13107824309
+    },
+    {
+      "id": "13204344422",
+      "name": "Astrolabe ESA HQ Visitor Center and Space Shop",
+      "lat": 48.8484072,
+      "lon": 2.3041079,
+      "category": "museum",
+      "tags": {
+        "addr:floor": "0",
+        "addr:housenumber": "6",
+        "addr:postcode": "75015",
+        "addr:street": "Rue Mario Nikis",
+        "check_date": "2025-10-09",
+        "level": "0",
+        "museum": "aerospace",
+        "name": "Astrolabe ESA HQ Visitor Center and Space Shop",
+        "opening_hours": "Mo-Th 10:00-18:00; Fr-Sa 10:00-14:00; Su off",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "tourism": "museum",
+        "website": "https://www.esa.int/ESA_Multimedia/Images/2024/01/Inside_the_Astrolabe_exhibition_at_ESA_s_Paris_headquarters",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 13204344422
+    },
+    {
+      "id": "13232394792",
+      "name": "Appartement-atelier de Le Corbusier",
+      "lat": 48.8433936,
+      "lon": 2.2512812,
+      "category": "museum",
+      "tags": {
+        "contact:city": "Paris",
+        "contact:housenumber": "24",
+        "contact:postcode": "75016",
+        "contact:street": "Rue Nungesser et Coli",
+        "email": "reservation@fondationlecorbusier.fr",
+        "fee": "yes",
+        "heritage": "2",
+        "heritage:operator": "mhs",
+        "museum": "art",
+        "name": "Appartement-atelier de Le Corbusier",
+        "opening_hours": "Sa 10:00-13:00, 13:30-17:00",
+        "operator": "Fondation Le Corbusier",
+        "operator:wikipedia": "Fondation Le Corbusier",
+        "phone": "+33 1 42 88 75 72",
+        "tourism": "museum",
+        "website": "https://www.fondationlecorbusier.fr/visite/appartement-le-corbusier-paris",
+        "wikidata": "Q55065447"
+      },
+      "osm_type": "node",
+      "osm_id": 13232394792
+    },
+    {
+      "id": "13255571238",
+      "name": "Oryx d'ArabiÉmeu",
+      "lat": 48.845196,
+      "lon": 2.3619188,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Oryx d'ArabiÉmeu",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255571238
+    },
+    {
+      "id": "13255598991",
+      "name": "Certopithèque de l'Hoest",
+      "lat": 48.8451526,
+      "lon": 2.3611224,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Certopithèque de l'Hoest",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255598991
+    },
+    {
+      "id": "13255598992",
+      "name": "Mangabey couronné",
+      "lat": 48.845225,
+      "lon": 2.3611956,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Mangabey couronné",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255598992
+    },
+    {
+      "id": "13255598993",
+      "name": "Mangabey couronné",
+      "lat": 48.8452637,
+      "lon": 2.3608992,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Mangabey couronné",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255598993
+    },
+    {
+      "id": "13255598994",
+      "name": "Mangabey noir",
+      "lat": 48.8453205,
+      "lon": 2.360942,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Mangabey noir",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255598994
+    },
+    {
+      "id": "13255598996",
+      "name": "Panthère de Chine du Nord",
+      "lat": 48.8458278,
+      "lon": 2.3608576,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Panthère de Chine du Nord",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255598996
+    },
+    {
+      "id": "13255598997",
+      "name": "Orang-outan de Bornéo",
+      "lat": 48.8451744,
+      "lon": 2.3609946,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Orang-outan de Bornéo",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13255598997
+    },
+    {
+      "id": "13260320434",
+      "name": "La maison des histoires",
+      "lat": 48.8547976,
+      "lon": 2.3742376,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "7",
+        "addr:postcode": "75011",
+        "addr:street": "Cité de la Roquette",
+        "baby": "yes",
+        "changing_table": "yes",
+        "highchair": "yes",
+        "museum": "children",
+        "name": "La maison des histoires",
+        "operator": "La Maison des histoires",
+        "tourism": "museum",
+        "website": "https://www.lamaisondeshistoires.com/bastille",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 13260320434
+    },
+    {
+      "id": "13260353506",
+      "name": "Fondation Cartier pour l'art contemporain",
+      "lat": 48.8621189,
+      "lon": 2.3382323,
+      "category": "museum",
+      "tags": {
+        "museum": "art",
+        "name": "Fondation Cartier pour l'art contemporain",
+        "name:zh": "卡地亚当代艺术基金会",
+        "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010",
+        "start_date": "2025-10-24",
+        "tourism": "museum",
+        "website": "https://www.fondationcartier.com",
+        "wikidata": "Q1284688",
+        "wikipedia": "fr:Fondation Cartier pour l'art contemporain"
+      },
+      "osm_type": "node",
+      "osm_id": 13260353506
+    },
+    {
+      "id": "13282724866",
+      "name": "Amazone à joues vertes",
+      "lat": 48.845857,
+      "lon": 2.3602594,
+      "category": "attraction",
+      "tags": {
+        "attraction": "animal",
+        "name": "Amazone à joues vertes",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13282724866
+    },
+    {
+      "id": "13290684561",
+      "name": "Musée du jeu vidéo",
+      "lat": 48.8060715,
+      "lon": 2.336811,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Arcueil",
+        "addr:housenumber": "10",
+        "addr:postcode": "94110",
+        "addr:street": "Avenue Paul Doumer",
+        "fee": "yes",
+        "museum": "videogames",
+        "name": "Musée du jeu vidéo",
+        "opening_hours": "We,Sa,Su 14:00-18:00; SH Mo-Su 14:00-18:00",
+        "operator": "MO5",
+        "operator:type": "association",
+        "operator:website": "https://mo5.com",
+        "start_date": "2025-12-13",
+        "tourism": "museum",
+        "website": "https://museedujeuvideo.org"
+      },
+      "osm_type": "node",
+      "osm_id": 13290684561
+    },
+    {
+      "id": "13300634601",
+      "name": "Jurassic Island",
+      "lat": 48.8781433,
+      "lon": 2.2655118,
+      "category": "attraction",
+      "tags": {
+        "name": "Jurassic Island",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13300634601
+    },
+    {
+      "id": "13397808355",
+      "name": "La Maison des histoires",
+      "lat": 48.8516688,
+      "lon": 2.3283045,
+      "category": "museum",
+      "tags": {
+        "addr:city": "Paris",
+        "addr:housenumber": "13",
+        "addr:postcode": "75006",
+        "addr:street": "Rue de Sèvres",
+        "amenity:cafe": "yes",
+        "baby": "yes",
+        "changing_table": "yes",
+        "highchair": "yes",
+        "name": "La Maison des histoires",
+        "opening_hours": "We-Su 09:30-18:30",
+        "operator": "La Maison des histoires",
+        "tourism": "museum",
+        "website": "https://www.lamaisondeshistoires.com/chantelivre",
+        "wheelchair": "yes"
+      },
+      "osm_type": "node",
+      "osm_id": 13397808355
+    },
+    {
+      "id": "13453761643",
+      "name": "Hall d'honneur",
+      "lat": 48.8430301,
+      "lon": 2.3356999,
+      "category": "attraction",
+      "tags": {
+        "level": "0",
+        "name": "Hall d'honneur",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13453761643
+    },
+    {
+      "id": "13530053211",
+      "name": "Parcours Biodiversité",
+      "lat": 48.830918,
+      "lon": 2.4182107,
+      "category": "attraction",
+      "tags": {
+        "amenity": "barefootpath",
+        "description": "Un parcours pieds-nus pour ressentir physiquement la texture des sols sur lesquels marchent les animaux du Parc Zoologique de Paris dans les différents écosystèmes…",
+        "leisure": "barefoot",
+        "name": "Parcours Biodiversité",
+        "tourism": "attraction"
+      },
+      "osm_type": "node",
+      "osm_id": 13530053211
+    },
+    {
+      "id": "13577206759",
+      "name": "Bassin de rétention",
+      "lat": 48.8018389,
+      "lon": 2.3892862,
+      "category": "attraction",
+      "tags": {
+        "covered": "no",
+        "emergency": "water_tank",
+        "name": "Bassin de rétention",
+        "natural": "water",
+        "water": "reservoir"
+      },
+      "osm_type": "node",
+      "osm_id": 13577206759
+    }
+  ]
+}
